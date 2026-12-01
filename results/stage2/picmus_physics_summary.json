@@ -1,0 +1,1189 @@
+{
+  "n_scans": 6,
+  "scans": [
+    "contrast_speckle_expe_dataset_rf.hdf5",
+    "resolution_distorsion_expe_dataset_rf.hdf5",
+    "contrast_speckle_simu_dataset_rf.hdf5",
+    "resolution_distorsion_simu_dataset_rf.hdf5",
+    "carotid_cross_expe_dataset_rf.hdf5",
+    "carotid_long_expe_dataset_rf.hdf5"
+  ],
+  "models": {
+    "C1_DAS": {
+      "summary": {
+        "model": "C1_DAS",
+        "n_seeds": 1,
+        "picmus_psnr_mean": 18.2461,
+        "picmus_psnr_std": 0.0,
+        "picmus_coh_mean": 0.2154,
+        "picmus_coh_std": 0.0,
+        "picmus_carotid_psnr_mean": 17.9818,
+        "picmus_carotid_psnr_std": 0.0,
+        "picmus_cyst_gcnr_mean": 0.4709,
+        "picmus_cyst_gcnr_std": 0.0,
+        "picmus_cyst_cnr_mean": 0.5458,
+        "picmus_cyst_cnr_std": 0.0,
+        "picmus_cyst_cr_db_mean": 9.2344,
+        "picmus_cyst_cr_db_std": 0.0,
+        "picmus_lat_fwhm_mm_mean": 1.2513,
+        "picmus_lat_fwhm_mm_std": 0.0,
+        "picmus_ax_fwhm_mm_mean": 0.771,
+        "picmus_ax_fwhm_mm_std": 0.0
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "picmus_psnr": 18.24610760916219,
+          "picmus_coh": 0.21540749818086624,
+          "picmus_carotid_psnr": 17.981790468227565,
+          "picmus_cyst_gcnr": 0.4708768933360125,
+          "picmus_cyst_cnr": 0.5457524761608833,
+          "picmus_cyst_cr_db": 9.23440678914388,
+          "picmus_lat_fwhm_mm": 1.2513238597191478,
+          "picmus_ax_fwhm_mm": 0.7710406664903713
+        }
+      ]
+    },
+    "C2_DMAS": {
+      "summary": {
+        "model": "C2_DMAS",
+        "n_seeds": 1,
+        "picmus_psnr_mean": 13.7906,
+        "picmus_psnr_std": 0.0,
+        "picmus_coh_mean": 0.1494,
+        "picmus_coh_std": 0.0,
+        "picmus_carotid_psnr_mean": 11.7967,
+        "picmus_carotid_psnr_std": 0.0,
+        "picmus_cyst_gcnr_mean": 0.4693,
+        "picmus_cyst_gcnr_std": 0.0,
+        "picmus_cyst_cnr_mean": 0.5821,
+        "picmus_cyst_cnr_std": 0.0,
+        "picmus_cyst_cr_db_mean": 10.7086,
+        "picmus_cyst_cr_db_std": 0.0,
+        "picmus_lat_fwhm_mm_mean": 1.082,
+        "picmus_lat_fwhm_mm_std": 0.0,
+        "picmus_ax_fwhm_mm_mean": 0.9918,
+        "picmus_ax_fwhm_mm_std": 0.0
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "picmus_psnr": 13.79058979780383,
+          "picmus_coh": 0.14936322097977003,
+          "picmus_carotid_psnr": 11.796666803033347,
+          "picmus_cyst_gcnr": 0.4692700947215789,
+          "picmus_cyst_cnr": 0.5820814680324742,
+          "picmus_cyst_cr_db": 10.708574453989664,
+          "picmus_lat_fwhm_mm": 1.0820340239280712,
+          "picmus_ax_fwhm_mm": 0.9918269154300698
+        }
+      ]
+    },
+    "B0a_PooledFixedRFUNet": {
+      "summary": {
+        "model": "B0a_PooledFixedRFUNet",
+        "n_seeds": 5,
+        "picmus_psnr_mean": 7.2921,
+        "picmus_psnr_std": 0.344,
+        "picmus_coh_mean": 0.0261,
+        "picmus_coh_std": 0.0057,
+        "picmus_carotid_psnr_mean": 5.5323,
+        "picmus_carotid_psnr_std": 0.2224,
+        "picmus_cyst_gcnr_mean": 0.6115,
+        "picmus_cyst_gcnr_std": 0.0468,
+        "picmus_cyst_cnr_mean": 0.4568,
+        "picmus_cyst_cnr_std": 0.0644,
+        "picmus_cyst_cr_db_mean": 2.1202,
+        "picmus_cyst_cr_db_std": 1.142,
+        "picmus_lat_fwhm_mm_mean": 7.151,
+        "picmus_lat_fwhm_mm_std": 0.4553,
+        "picmus_ax_fwhm_mm_mean": 4.0848,
+        "picmus_ax_fwhm_mm_std": 1.0072
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "picmus_psnr": 7.5749669253455165,
+          "picmus_coh": 0.02212306026679774,
+          "picmus_carotid_psnr": 5.6499382723055,
+          "picmus_cyst_gcnr": 0.5674900882465391,
+          "picmus_cyst_cnr": 0.5661340331214054,
+          "picmus_cyst_cr_db": 4.376186688741048,
+          "picmus_lat_fwhm_mm": 7.523809523809524,
+          "picmus_ax_fwhm_mm": 2.5873828326403157
+        },
+        {
+          "seed": 123,
+          "picmus_psnr": 7.087936384395875,
+          "picmus_coh": 0.02695213087523977,
+          "picmus_carotid_psnr": 5.225336168216945,
+          "picmus_cyst_gcnr": 0.6951402171061813,
+          "picmus_cyst_cnr": 0.4055121676474993,
+          "picmus_cyst_cr_db": 1.8540568749109905,
+          "picmus_lat_fwhm_mm": 7.386991014110071,
+          "picmus_ax_fwhm_mm": 5.1929434952937665
+        },
+        {
+          "seed": 2025,
+          "picmus_psnr": 7.0736264507838635,
+          "picmus_coh": 0.03681953717023134,
+          "picmus_carotid_psnr": 5.445877888706505,
+          "picmus_cyst_gcnr": 0.6040149686120545,
+          "picmus_cyst_cnr": 0.4791679862337909,
+          "picmus_cyst_cr_db": 1.579068660736084,
+          "picmus_lat_fwhm_mm": 7.523809523809524,
+          "picmus_ax_fwhm_mm": 5.149694449270365
+        },
+        {
+          "seed": 2026,
+          "picmus_psnr": 7.816176291580947,
+          "picmus_coh": 0.020969159280260403,
+          "picmus_carotid_psnr": 5.886598989668768,
+          "picmus_cyst_gcnr": 0.6222138086231694,
+          "picmus_cyst_cnr": 0.3817881740678475,
+          "picmus_cyst_cr_db": 1.491498311360677,
+          "picmus_lat_fwhm_mm": 6.993009627857473,
+          "picmus_ax_fwhm_mm": 3.401084434415387
+        },
+        {
+          "seed": 3407,
+          "picmus_psnr": 6.908035551100703,
+          "picmus_coh": 0.023393206220741074,
+          "picmus_carotid_psnr": 5.453528965540369,
+          "picmus_cyst_gcnr": 0.5684783429929824,
+          "picmus_cyst_cnr": 0.4514766896197228,
+          "picmus_cyst_cr_db": 1.300000508626302,
+          "picmus_lat_fwhm_mm": 6.327618864538868,
+          "picmus_ax_fwhm_mm": 4.0930209214284705
+        }
+      ]
+    },
+    "B0b_FamilySpecRFUNet": {
+      "summary": {
+        "model": "B0b_FamilySpecRFUNet",
+        "n_seeds": 5,
+        "picmus_psnr_mean": 7.9238,
+        "picmus_psnr_std": 0.7201,
+        "picmus_coh_mean": 0.0252,
+        "picmus_coh_std": 0.0077,
+        "picmus_carotid_psnr_mean": 7.436,
+        "picmus_carotid_psnr_std": 1.2297,
+        "picmus_cyst_gcnr_mean": 0.5773,
+        "picmus_cyst_gcnr_std": 0.0837,
+        "picmus_cyst_cnr_mean": 0.3984,
+        "picmus_cyst_cnr_std": 0.1477,
+        "picmus_cyst_cr_db_mean": 1.2638,
+        "picmus_cyst_cr_db_std": 0.6158,
+        "picmus_lat_fwhm_mm_mean": 7.1239,
+        "picmus_lat_fwhm_mm_std": 0.3722,
+        "picmus_ax_fwhm_mm_mean": 3.6457,
+        "picmus_ax_fwhm_mm_std": 0.885
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "picmus_psnr": 8.457406617686372,
+          "picmus_coh": 0.03174471703823656,
+          "picmus_carotid_psnr": 8.069199775831393,
+          "picmus_cyst_gcnr": 0.4313717944911242,
+          "picmus_cyst_cnr": 0.3622925271479276,
+          "picmus_cyst_cr_db": 0.3694922129313151,
+          "picmus_lat_fwhm_mm": 6.9279725283315,
+          "picmus_ax_fwhm_mm": 4.682747452004705
+        },
+        {
+          "seed": 123,
+          "picmus_psnr": 8.717980504258897,
+          "picmus_coh": 0.02661559885988633,
+          "picmus_carotid_psnr": 7.136313925602938,
+          "picmus_cyst_gcnr": 0.6377987232275901,
+          "picmus_cyst_cnr": 0.6802791617240672,
+          "picmus_cyst_cr_db": 1.6665212313334148,
+          "picmus_lat_fwhm_mm": 7.523809523809524,
+          "picmus_ax_fwhm_mm": 2.7328170980568047
+        },
+        {
+          "seed": 2025,
+          "picmus_psnr": 8.005745099301294,
+          "picmus_coh": 0.010885815368965268,
+          "picmus_carotid_psnr": 8.406167834448276,
+          "picmus_cyst_gcnr": 0.5609148399671678,
+          "picmus_cyst_cnr": 0.37211722497886773,
+          "picmus_cyst_cr_db": 2.0742942492167153,
+          "picmus_lat_fwhm_mm": 7.619047619047619,
+          "picmus_ax_fwhm_mm": 4.7426445491440505
+        },
+        {
+          "seed": 2026,
+          "picmus_psnr": 6.637089186008378,
+          "picmus_coh": 0.024606984574347734,
+          "picmus_carotid_psnr": 5.159411118175316,
+          "picmus_cyst_gcnr": 0.5800534123870836,
+          "picmus_cyst_cnr": 0.24694120099101127,
+          "picmus_cyst_cr_db": 0.7682194709777832,
+          "picmus_lat_fwhm_mm": 6.72523083703701,
+          "picmus_ax_fwhm_mm": 3.2062606577528876
+        },
+        {
+          "seed": 3407,
+          "picmus_psnr": 7.800880943645212,
+          "picmus_coh": 0.03220702366282543,
+          "picmus_carotid_psnr": 8.408866069290324,
+          "picmus_cyst_gcnr": 0.6763875805131554,
+          "picmus_cyst_cnr": 0.3301720904173852,
+          "picmus_cyst_cr_db": 1.4406665960947673,
+          "picmus_lat_fwhm_mm": 6.823636436536404,
+          "picmus_ax_fwhm_mm": 2.8642612473350106
+        }
+      ]
+    },
+    "S1_FiLM2610": {
+      "summary": {
+        "model": "S1_FiLM2610",
+        "n_seeds": 5,
+        "picmus_psnr_mean": 13.8363,
+        "picmus_psnr_std": 0.4752,
+        "picmus_coh_mean": 0.1958,
+        "picmus_coh_std": 0.009,
+        "picmus_carotid_psnr_mean": 15.7254,
+        "picmus_carotid_psnr_std": 0.6971,
+        "picmus_cyst_gcnr_mean": 0.3709,
+        "picmus_cyst_gcnr_std": 0.0168,
+        "picmus_cyst_cnr_mean": 0.2964,
+        "picmus_cyst_cnr_std": 0.0543,
+        "picmus_cyst_cr_db_mean": 2.993,
+        "picmus_cyst_cr_db_std": 0.6437,
+        "picmus_lat_fwhm_mm_mean": 1.4308,
+        "picmus_lat_fwhm_mm_std": 0.2082,
+        "picmus_ax_fwhm_mm_mean": 0.7345,
+        "picmus_ax_fwhm_mm_std": 0.0681
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "picmus_psnr": 14.15718653482656,
+          "picmus_coh": 0.19534402464826903,
+          "picmus_carotid_psnr": 15.899238125800856,
+          "picmus_cyst_gcnr": 0.38788415203184406,
+          "picmus_cyst_cnr": 0.3071243525544834,
+          "picmus_cyst_cr_db": 3.3325427373250327,
+          "picmus_lat_fwhm_mm": 1.195530946364219,
+          "picmus_ax_fwhm_mm": 0.763874920528574
+        },
+        {
+          "seed": 123,
+          "picmus_psnr": 13.176555613572246,
+          "picmus_coh": 0.18070395787556967,
+          "picmus_carotid_psnr": 14.449126519455458,
+          "picmus_cyst_gcnr": 0.3415392087721664,
+          "picmus_cyst_cnr": 0.20156570823146872,
+          "picmus_cyst_cr_db": 1.9077595074971516,
+          "picmus_lat_fwhm_mm": 1.1639690931677664,
+          "picmus_ax_fwhm_mm": 0.7887964780230442
+        },
+        {
+          "seed": 2025,
+          "picmus_psnr": 13.356427689362071,
+          "picmus_coh": 0.20536904161175093,
+          "picmus_carotid_psnr": 15.599739142614135,
+          "picmus_cyst_gcnr": 0.3713177163613836,
+          "picmus_cyst_cnr": 0.2785707070186237,
+          "picmus_cyst_cr_db": 2.6859437624613443,
+          "picmus_lat_fwhm_mm": 1.6613439645348058,
+          "picmus_ax_fwhm_mm": 0.6038820993760642
+        },
+        {
+          "seed": 2026,
+          "picmus_psnr": 14.358973567354797,
+          "picmus_coh": 0.1932214411596457,
+          "picmus_carotid_psnr": 16.31920335225894,
+          "picmus_cyst_gcnr": 0.3865652392633668,
+          "picmus_cyst_cnr": 0.35486055121059484,
+          "picmus_cyst_cr_db": 3.7745254834493003,
+          "picmus_lat_fwhm_mm": 1.5577787275333292,
+          "picmus_ax_fwhm_mm": 0.7334572311567193
+        },
+        {
+          "seed": 3407,
+          "picmus_psnr": 14.132283458254193,
+          "picmus_coh": 0.2045581229031086,
+          "picmus_carotid_psnr": 16.359511204146294,
+          "picmus_cyst_gcnr": 0.36743347016383554,
+          "picmus_cyst_cnr": 0.34012150920592027,
+          "picmus_cyst_cr_db": 3.263998826344808,
+          "picmus_lat_fwhm_mm": 1.575609769260111,
+          "picmus_ax_fwhm_mm": 0.782265313767584
+        }
+      ]
+    },
+    "S2_IQJEPA2607": {
+      "summary": {
+        "model": "S2_IQJEPA2607",
+        "n_seeds": 5,
+        "picmus_psnr_mean": 18.1892,
+        "picmus_psnr_std": 0.1004,
+        "picmus_coh_mean": 0.2154,
+        "picmus_coh_std": 0.0,
+        "picmus_carotid_psnr_mean": 17.9652,
+        "picmus_carotid_psnr_std": 0.0226,
+        "picmus_cyst_gcnr_mean": 0.4697,
+        "picmus_cyst_gcnr_std": 0.0019,
+        "picmus_cyst_cnr_mean": 0.5436,
+        "picmus_cyst_cnr_std": 0.004,
+        "picmus_cyst_cr_db_mean": 9.1689,
+        "picmus_cyst_cr_db_std": 0.1082,
+        "picmus_lat_fwhm_mm_mean": 1.2513,
+        "picmus_lat_fwhm_mm_std": 0.0001,
+        "picmus_ax_fwhm_mm_mean": 0.771,
+        "picmus_ax_fwhm_mm_std": 0.0
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "picmus_psnr": 18.2202412240993,
+          "picmus_coh": 0.2154441699385643,
+          "picmus_carotid_psnr": 17.960721781288036,
+          "picmus_cyst_gcnr": 0.47248741165915514,
+          "picmus_cyst_cnr": 0.5448617227010837,
+          "picmus_cyst_cr_db": 9.184374491373697,
+          "picmus_lat_fwhm_mm": 1.2513236552906912,
+          "picmus_ax_fwhm_mm": 0.7710421252802689
+        },
+        {
+          "seed": 123,
+          "picmus_psnr": 18.24490008977236,
+          "picmus_coh": 0.2154062812527021,
+          "picmus_carotid_psnr": 17.9817901268011,
+          "picmus_cyst_gcnr": 0.4708768933360125,
+          "picmus_cyst_cnr": 0.5457521434141989,
+          "picmus_cyst_cr_db": 9.234402179718018,
+          "picmus_lat_fwhm_mm": 1.2513254652064538,
+          "picmus_ax_fwhm_mm": 0.7710410041693614
+        },
+        {
+          "seed": 2025,
+          "picmus_psnr": 17.989376937144396,
+          "picmus_coh": 0.2153925597667694,
+          "picmus_carotid_psnr": 17.922897601362045,
+          "picmus_cyst_gcnr": 0.46674069863513723,
+          "picmus_cyst_cnr": 0.5356699192856555,
+          "picmus_cyst_cr_db": 8.956069946289062,
+          "picmus_lat_fwhm_mm": 1.25132479285258,
+          "picmus_ax_fwhm_mm": 0.7710420819826627
+        },
+        {
+          "seed": 2026,
+          "picmus_psnr": 18.245315489343003,
+          "picmus_coh": 0.21541174004475275,
+          "picmus_carotid_psnr": 17.979005898061576,
+          "picmus_cyst_gcnr": 0.46873187259621457,
+          "picmus_cyst_cnr": 0.5457584228794897,
+          "picmus_cyst_cr_db": 9.235514799753824,
+          "picmus_lat_fwhm_mm": 1.2511157404871218,
+          "picmus_ax_fwhm_mm": 0.7710481737497338
+        },
+        {
+          "seed": 3407,
+          "picmus_psnr": 18.24623331705326,
+          "picmus_coh": 0.2154091869791349,
+          "picmus_carotid_psnr": 17.981719765850652,
+          "picmus_cyst_gcnr": 0.4695301903245898,
+          "picmus_cyst_cnr": 0.5457283811710951,
+          "picmus_cyst_cr_db": 9.234296480814615,
+          "picmus_lat_fwhm_mm": 1.2513431559779613,
+          "picmus_ax_fwhm_mm": 0.7710530387261696
+        }
+      ]
+    },
+    "S3_RFInterp2609": {
+      "summary": {
+        "model": "S3_RFInterp2609",
+        "n_seeds": 5,
+        "picmus_psnr_mean": 18.2407,
+        "picmus_psnr_std": 0.0057,
+        "picmus_coh_mean": 0.2154,
+        "picmus_coh_std": 0.0001,
+        "picmus_carotid_psnr_mean": 17.988,
+        "picmus_carotid_psnr_std": 0.0055,
+        "picmus_cyst_gcnr_mean": 0.4672,
+        "picmus_cyst_gcnr_std": 0.0038,
+        "picmus_cyst_cnr_mean": 0.5461,
+        "picmus_cyst_cnr_std": 0.0003,
+        "picmus_cyst_cr_db_mean": 9.2351,
+        "picmus_cyst_cr_db_std": 0.0063,
+        "picmus_lat_fwhm_mm_mean": 1.2708,
+        "picmus_lat_fwhm_mm_std": 0.0141,
+        "picmus_ax_fwhm_mm_mean": 0.7582,
+        "picmus_ax_fwhm_mm_std": 0.011
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "picmus_psnr": 18.24654991218247,
+          "picmus_coh": 0.21544348200162253,
+          "picmus_carotid_psnr": 17.99647767844981,
+          "picmus_cyst_gcnr": 0.4744861958306768,
+          "picmus_cyst_cnr": 0.5461219775892167,
+          "picmus_cyst_cr_db": 9.239876429239908,
+          "picmus_lat_fwhm_mm": 1.2839843385117837,
+          "picmus_ax_fwhm_mm": 0.7493943962781981
+        },
+        {
+          "seed": 123,
+          "picmus_psnr": 18.24627500111568,
+          "picmus_coh": 0.2154039666056633,
+          "picmus_carotid_psnr": 17.987138573651293,
+          "picmus_cyst_gcnr": 0.46413261598394895,
+          "picmus_cyst_cnr": 0.545675208629393,
+          "picmus_cyst_cr_db": 9.226442495981852,
+          "picmus_lat_fwhm_mm": 1.254769305949282,
+          "picmus_ax_fwhm_mm": 0.7716411856780637
+        },
+        {
+          "seed": 2025,
+          "picmus_psnr": 18.23620921780013,
+          "picmus_coh": 0.215410182873408,
+          "picmus_carotid_psnr": 17.99074137160284,
+          "picmus_cyst_gcnr": 0.4646432828526727,
+          "picmus_cyst_cnr": 0.5463352387694796,
+          "picmus_cyst_cr_db": 9.237809499104818,
+          "picmus_lat_fwhm_mm": 1.2820167355285477,
+          "picmus_ax_fwhm_mm": 0.7495502305172265
+        },
+        {
+          "seed": 2026,
+          "picmus_psnr": 18.242228538757065,
+          "picmus_coh": 0.21524632225433984,
+          "picmus_carotid_psnr": 17.985606229858234,
+          "picmus_cyst_gcnr": 0.46682170121556704,
+          "picmus_cyst_cnr": 0.5464804478211067,
+          "picmus_cyst_cr_db": 9.242403189341227,
+          "picmus_lat_fwhm_mm": 1.252298539654025,
+          "picmus_ax_fwhm_mm": 0.7716420777453791
+        },
+        {
+          "seed": 3407,
+          "picmus_psnr": 18.232103971321788,
+          "picmus_coh": 0.21536158273617426,
+          "picmus_carotid_psnr": 17.98000860312718,
+          "picmus_cyst_gcnr": 0.4657085364642099,
+          "picmus_cyst_cnr": 0.5460753835176247,
+          "picmus_cyst_cr_db": 9.22888469696045,
+          "picmus_lat_fwhm_mm": 1.2808970884509931,
+          "picmus_ax_fwhm_mm": 0.7488554175427722
+        }
+      ]
+    },
+    "S4_DomainAlign26": {
+      "summary": {
+        "model": "S4_DomainAlign26",
+        "n_seeds": 5,
+        "picmus_psnr_mean": 14.8527,
+        "picmus_psnr_std": 0.7038,
+        "picmus_coh_mean": 0.1834,
+        "picmus_coh_std": 0.0098,
+        "picmus_carotid_psnr_mean": 15.7308,
+        "picmus_carotid_psnr_std": 0.5347,
+        "picmus_cyst_gcnr_mean": 0.4245,
+        "picmus_cyst_gcnr_std": 0.0112,
+        "picmus_cyst_cnr_mean": 0.4055,
+        "picmus_cyst_cnr_std": 0.0276,
+        "picmus_cyst_cr_db_mean": 4.6289,
+        "picmus_cyst_cr_db_std": 0.7354,
+        "picmus_lat_fwhm_mm_mean": 1.3833,
+        "picmus_lat_fwhm_mm_std": 0.2689,
+        "picmus_ax_fwhm_mm_mean": 0.7919,
+        "picmus_ax_fwhm_mm_std": 0.0985
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "picmus_psnr": 15.465603388241762,
+          "picmus_coh": 0.18336971600850424,
+          "picmus_carotid_psnr": 15.987035935499033,
+          "picmus_cyst_gcnr": 0.43116168989016085,
+          "picmus_cyst_cnr": 0.4389180443972244,
+          "picmus_cyst_cr_db": 5.417333602905273,
+          "picmus_lat_fwhm_mm": 1.878670271267365,
+          "picmus_ax_fwhm_mm": 0.9312002691537511
+        },
+        {
+          "seed": 123,
+          "picmus_psnr": 15.062168622083538,
+          "picmus_coh": 0.17809976264834404,
+          "picmus_carotid_psnr": 15.972530993692025,
+          "picmus_cyst_gcnr": 0.4242532337539184,
+          "picmus_cyst_cnr": 0.4305829778210411,
+          "picmus_cyst_cr_db": 5.161938667297363,
+          "picmus_lat_fwhm_mm": 1.166711273162002,
+          "picmus_ax_fwhm_mm": 0.7785713067781928
+        },
+        {
+          "seed": 2025,
+          "picmus_psnr": 13.673761033090054,
+          "picmus_coh": 0.1692058083911737,
+          "picmus_carotid_psnr": 14.734012646408107,
+          "picmus_cyst_gcnr": 0.4413060572279733,
+          "picmus_cyst_cnr": 0.3632932564308025,
+          "picmus_cyst_cr_db": 3.679179032643636,
+          "picmus_lat_fwhm_mm": 1.4321415831162807,
+          "picmus_ax_fwhm_mm": 0.6252037439221759
+        },
+        {
+          "seed": 2026,
+          "picmus_psnr": 14.481309176237398,
+          "picmus_coh": 0.19875494266549745,
+          "picmus_carotid_psnr": 15.674184689480082,
+          "picmus_cyst_gcnr": 0.4093267573894323,
+          "picmus_cyst_cnr": 0.3890209308587942,
+          "picmus_cyst_cr_db": 3.800065199534098,
+          "picmus_lat_fwhm_mm": 1.138245570090651,
+          "picmus_ax_fwhm_mm": 0.8001837106791119
+        },
+        {
+          "seed": 3407,
+          "picmus_psnr": 15.580471512523353,
+          "picmus_coh": 0.1875717987616857,
+          "picmus_carotid_psnr": 16.286399787000782,
+          "picmus_cyst_gcnr": 0.41640947726845196,
+          "picmus_cyst_cnr": 0.4054526139721064,
+          "picmus_cyst_cr_db": 5.086211045583089,
+          "picmus_lat_fwhm_mm": 1.300715091645523,
+          "picmus_ax_fwhm_mm": 0.8243575961973558
+        }
+      ]
+    },
+    "S5_BINN25": {
+      "summary": {
+        "model": "S5_BINN25",
+        "n_seeds": 5,
+        "picmus_psnr_mean": 16.2668,
+        "picmus_psnr_std": 0.2464,
+        "picmus_coh_mean": 0.1487,
+        "picmus_coh_std": 0.0057,
+        "picmus_carotid_psnr_mean": 14.4268,
+        "picmus_carotid_psnr_std": 0.6099,
+        "picmus_cyst_gcnr_mean": 0.4915,
+        "picmus_cyst_gcnr_std": 0.0129,
+        "picmus_cyst_cnr_mean": 0.5073,
+        "picmus_cyst_cnr_std": 0.0133,
+        "picmus_cyst_cr_db_mean": 7.6621,
+        "picmus_cyst_cr_db_std": 0.2345,
+        "picmus_lat_fwhm_mm_mean": 1.178,
+        "picmus_lat_fwhm_mm_std": 0.1562,
+        "picmus_ax_fwhm_mm_mean": 1.0052,
+        "picmus_ax_fwhm_mm_std": 0.2482
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "picmus_psnr": 16.380147181066018,
+          "picmus_coh": 0.15528542920947075,
+          "picmus_carotid_psnr": 15.011031968966659,
+          "picmus_cyst_gcnr": 0.47758480500120576,
+          "picmus_cyst_cnr": 0.5041969669823969,
+          "picmus_cyst_cr_db": 7.752810001373291,
+          "picmus_lat_fwhm_mm": 1.263933985933428,
+          "picmus_ax_fwhm_mm": 0.8623822986839451
+        },
+        {
+          "seed": 123,
+          "picmus_psnr": 16.23591801930008,
+          "picmus_coh": 0.13802790765961012,
+          "picmus_carotid_psnr": 13.941036135625502,
+          "picmus_cyst_gcnr": 0.5160514184426963,
+          "picmus_cyst_cnr": 0.5244806713833805,
+          "picmus_cyst_cr_db": 7.84209664662679,
+          "picmus_lat_fwhm_mm": 1.242532493598906,
+          "picmus_ax_fwhm_mm": 1.4587299179444397
+        },
+        {
+          "seed": 2025,
+          "picmus_psnr": 16.057899001867852,
+          "picmus_coh": 0.1499338112771511,
+          "picmus_carotid_psnr": 14.613215993215366,
+          "picmus_cyst_gcnr": 0.48861370047344604,
+          "picmus_cyst_cnr": 0.48966786875420265,
+          "picmus_cyst_cr_db": 7.327512423197429,
+          "picmus_lat_fwhm_mm": 1.26459788587555,
+          "picmus_ax_fwhm_mm": 1.0688834538031389
+        },
+        {
+          "seed": 2026,
+          "picmus_psnr": 15.984914072862551,
+          "picmus_coh": 0.14998184144496918,
+          "picmus_carotid_psnr": 13.507408977711695,
+          "picmus_cyst_gcnr": 0.4867357580091736,
+          "picmus_cyst_cnr": 0.5207173931155714,
+          "picmus_cyst_cr_db": 7.939327398935954,
+          "picmus_lat_fwhm_mm": 1.2530533648121125,
+          "picmus_ax_fwhm_mm": 0.8810046552604316
+        },
+        {
+          "seed": 3407,
+          "picmus_psnr": 16.675054542406475,
+          "picmus_coh": 0.15039086838563284,
+          "picmus_carotid_psnr": 15.061218448722085,
+          "picmus_cyst_gcnr": 0.48873909795822734,
+          "picmus_cyst_cnr": 0.4976143405880867,
+          "picmus_cyst_cr_db": 7.448963165283203,
+          "picmus_lat_fwhm_mm": 0.8659812757065565,
+          "picmus_ax_fwhm_mm": 0.7552312466526641
+        }
+      ]
+    },
+    "S6_ModGaborINR2510": {
+      "summary": {
+        "model": "S6_ModGaborINR2510",
+        "n_seeds": 5,
+        "picmus_psnr_mean": 17.3373,
+        "picmus_psnr_std": 0.4173,
+        "picmus_coh_mean": 0.2281,
+        "picmus_coh_std": 0.0007,
+        "picmus_carotid_psnr_mean": 17.9622,
+        "picmus_carotid_psnr_std": 0.156,
+        "picmus_cyst_gcnr_mean": 0.4571,
+        "picmus_cyst_gcnr_std": 0.0109,
+        "picmus_cyst_cnr_mean": 0.4801,
+        "picmus_cyst_cnr_std": 0.028,
+        "picmus_cyst_cr_db_mean": 6.4088,
+        "picmus_cyst_cr_db_std": 0.8826,
+        "picmus_lat_fwhm_mm_mean": 1.195,
+        "picmus_lat_fwhm_mm_std": 0.0547,
+        "picmus_ax_fwhm_mm_mean": 0.7455,
+        "picmus_ax_fwhm_mm_std": 0.0058
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "picmus_psnr": 17.14026004525542,
+          "picmus_coh": 0.228489783902963,
+          "picmus_carotid_psnr": 18.081371755980484,
+          "picmus_cyst_gcnr": 0.4577252381858535,
+          "picmus_cyst_cnr": 0.47312666019448857,
+          "picmus_cyst_cr_db": 5.865677833557129,
+          "picmus_lat_fwhm_mm": 1.2676076314003915,
+          "picmus_ax_fwhm_mm": 0.747883322220519
+        },
+        {
+          "seed": 123,
+          "picmus_psnr": 17.710252408690497,
+          "picmus_coh": 0.22686895976463953,
+          "picmus_carotid_psnr": 18.01825013244656,
+          "picmus_cyst_gcnr": 0.4652372897152688,
+          "picmus_cyst_cnr": 0.5016336302689487,
+          "picmus_cyst_cr_db": 7.125648021697998,
+          "picmus_lat_fwhm_mm": 1.2343384455423974,
+          "picmus_ax_fwhm_mm": 0.7420686520994848
+        },
+        {
+          "seed": 2025,
+          "picmus_psnr": 17.688021421214376,
+          "picmus_coh": 0.2290017455816269,
+          "picmus_carotid_psnr": 17.985115243910045,
+          "picmus_cyst_gcnr": 0.46068774048747424,
+          "picmus_cyst_cnr": 0.5065988318469913,
+          "picmus_cyst_cr_db": 7.3995208740234375,
+          "picmus_lat_fwhm_mm": 1.1253966857672135,
+          "picmus_ax_fwhm_mm": 0.7463488791258499
+        },
+        {
+          "seed": 2026,
+          "picmus_psnr": 16.609773278264274,
+          "picmus_coh": 0.22778705755869547,
+          "picmus_carotid_psnr": 17.657969626999424,
+          "picmus_cyst_gcnr": 0.4359889372960677,
+          "picmus_cyst_cnr": 0.42897122325920506,
+          "picmus_cyst_cr_db": 4.982074737548828,
+          "picmus_lat_fwhm_mm": 1.1391232456659854,
+          "picmus_ax_fwhm_mm": 0.7369129725580352
+        },
+        {
+          "seed": 3407,
+          "picmus_psnr": 17.538282904643278,
+          "picmus_coh": 0.22820194562276205,
+          "picmus_carotid_psnr": 18.06806688827806,
+          "picmus_cyst_gcnr": 0.4656211106654153,
+          "picmus_cyst_cnr": 0.48997521975090325,
+          "picmus_cyst_cr_db": 6.671190102895101,
+          "picmus_lat_fwhm_mm": 1.2085901811762911,
+          "picmus_ax_fwhm_mm": 0.7543992719017455
+        }
+      ]
+    },
+    "S7_JointRFImgTCI25": {
+      "summary": {
+        "model": "S7_JointRFImgTCI25",
+        "n_seeds": 5,
+        "picmus_psnr_mean": 17.8919,
+        "picmus_psnr_std": 0.0064,
+        "picmus_coh_mean": 0.2234,
+        "picmus_coh_std": 0.0006,
+        "picmus_carotid_psnr_mean": 17.752,
+        "picmus_carotid_psnr_std": 0.0296,
+        "picmus_cyst_gcnr_mean": 0.443,
+        "picmus_cyst_gcnr_std": 0.005,
+        "picmus_cyst_cnr_mean": 0.5339,
+        "picmus_cyst_cnr_std": 0.0008,
+        "picmus_cyst_cr_db_mean": 8.9819,
+        "picmus_cyst_cr_db_std": 0.0153,
+        "picmus_lat_fwhm_mm_mean": 1.1198,
+        "picmus_lat_fwhm_mm_std": 0.0116,
+        "picmus_ax_fwhm_mm_mean": 0.8352,
+        "picmus_ax_fwhm_mm_std": 0.0042
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "picmus_psnr": 17.89179801903537,
+          "picmus_coh": 0.22369911273320517,
+          "picmus_carotid_psnr": 17.72714196324165,
+          "picmus_cyst_gcnr": 0.4471359149426764,
+          "picmus_cyst_cnr": 0.5340724248682717,
+          "picmus_cyst_cr_db": 8.991676807403564,
+          "picmus_lat_fwhm_mm": 1.1158946525559368,
+          "picmus_ax_fwhm_mm": 0.8406916685429305
+        },
+        {
+          "seed": 123,
+          "picmus_psnr": 17.897048862816522,
+          "picmus_coh": 0.22331752131382623,
+          "picmus_carotid_psnr": 17.773282596483735,
+          "picmus_cyst_gcnr": 0.4438521505697624,
+          "picmus_cyst_cnr": 0.5331591958413484,
+          "picmus_cyst_cr_db": 8.957218329111734,
+          "picmus_lat_fwhm_mm": 1.1408074939360784,
+          "picmus_ax_fwhm_mm": 0.8303348780721374
+        },
+        {
+          "seed": 2025,
+          "picmus_psnr": 17.880949175580664,
+          "picmus_coh": 0.22418777644634247,
+          "picmus_carotid_psnr": 17.794618079029718,
+          "picmus_cyst_gcnr": 0.4364708039475957,
+          "picmus_cyst_cnr": 0.5330400659088125,
+          "picmus_cyst_cr_db": 8.971177260080973,
+          "picmus_lat_fwhm_mm": 1.1065513334565362,
+          "picmus_ax_fwhm_mm": 0.8367840986165154
+        },
+        {
+          "seed": 2026,
+          "picmus_psnr": 17.890042669085734,
+          "picmus_coh": 0.2223105157415072,
+          "picmus_carotid_psnr": 17.713295698687013,
+          "picmus_cyst_gcnr": 0.4493887123067961,
+          "picmus_cyst_cnr": 0.5353392087466485,
+          "picmus_cyst_cr_db": 8.998505433400473,
+          "picmus_lat_fwhm_mm": 1.1221455003895469,
+          "picmus_ax_fwhm_mm": 0.8379080802838926
+        },
+        {
+          "seed": 3407,
+          "picmus_psnr": 17.899491407162646,
+          "picmus_coh": 0.22367543478806814,
+          "picmus_carotid_psnr": 17.751514629872407,
+          "picmus_cyst_gcnr": 0.4382880864869117,
+          "picmus_cyst_cnr": 0.5339924988972934,
+          "picmus_cyst_cr_db": 8.990951538085938,
+          "picmus_lat_fwhm_mm": 1.1136888679057848,
+          "picmus_ax_fwhm_mm": 0.8300770085888033
+        }
+      ]
+    },
+    "AOERL_L0": {
+      "summary": {
+        "model": "AOERL_L0",
+        "n_seeds": 5,
+        "picmus_psnr_mean": 18.494,
+        "picmus_psnr_std": 0.0707,
+        "picmus_coh_mean": 0.2207,
+        "picmus_coh_std": 0.002,
+        "picmus_carotid_psnr_mean": 18.7372,
+        "picmus_carotid_psnr_std": 0.027,
+        "picmus_cyst_gcnr_mean": 0.4845,
+        "picmus_cyst_gcnr_std": 0.0072,
+        "picmus_cyst_cnr_mean": 0.5807,
+        "picmus_cyst_cnr_std": 0.0037,
+        "picmus_cyst_cr_db_mean": 9.0589,
+        "picmus_cyst_cr_db_std": 0.0698,
+        "picmus_lat_fwhm_mm_mean": 0.8498,
+        "picmus_lat_fwhm_mm_std": 0.0147,
+        "picmus_ax_fwhm_mm_mean": 0.6995,
+        "picmus_ax_fwhm_mm_std": 0.0334
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "picmus_psnr": 18.49791026367947,
+          "picmus_coh": 0.22247888644536337,
+          "picmus_carotid_psnr": 18.733506284359812,
+          "picmus_cyst_gcnr": 0.48793373764361087,
+          "picmus_cyst_cnr": 0.5794715465954603,
+          "picmus_cyst_cr_db": 9.046135425567627,
+          "picmus_lat_fwhm_mm": 0.8471814860469282,
+          "picmus_ax_fwhm_mm": 0.7100455620466259
+        },
+        {
+          "seed": 123,
+          "picmus_psnr": 18.54698077115855,
+          "picmus_coh": 0.21779402221242586,
+          "picmus_carotid_psnr": 18.765222898929174,
+          "picmus_cyst_gcnr": 0.47555103043517716,
+          "picmus_cyst_cnr": 0.585266167605689,
+          "picmus_cyst_cr_db": 9.07748015721639,
+          "picmus_lat_fwhm_mm": 0.8460536114545671,
+          "picmus_ax_fwhm_mm": 0.7175778582963377
+        },
+        {
+          "seed": 2025,
+          "picmus_psnr": 18.463236779609343,
+          "picmus_coh": 0.2205620432893435,
+          "picmus_carotid_psnr": 18.757215476004944,
+          "picmus_cyst_gcnr": 0.48677940126858993,
+          "picmus_cyst_cnr": 0.5796576615282548,
+          "picmus_cyst_cr_db": 9.033343315124512,
+          "picmus_lat_fwhm_mm": 0.878222922185173,
+          "picmus_ax_fwhm_mm": 0.7200515529289465
+        },
+        {
+          "seed": 2026,
+          "picmus_psnr": 18.583080705513478,
+          "picmus_coh": 0.21914776662985483,
+          "picmus_carotid_psnr": 18.742274084965857,
+          "picmus_cyst_gcnr": 0.4948230828572293,
+          "picmus_cyst_cnr": 0.5839972025494374,
+          "picmus_cyst_cr_db": 9.176074504852295,
+          "picmus_lat_fwhm_mm": 0.8379764639953573,
+          "picmus_ax_fwhm_mm": 0.716760666684181
+        },
+        {
+          "seed": 3407,
+          "picmus_psnr": 18.378754922226673,
+          "picmus_coh": 0.22329182922840118,
+          "picmus_carotid_psnr": 18.68789269931141,
+          "picmus_cyst_gcnr": 0.477189594218179,
+          "picmus_cyst_cnr": 0.5749405481539879,
+          "picmus_cyst_cr_db": 8.961697260538736,
+          "picmus_lat_fwhm_mm": 0.8394117393181266,
+          "picmus_ax_fwhm_mm": 0.6331357880024144
+        }
+      ]
+    },
+    "AOERL_L1": {
+      "summary": {
+        "model": "AOERL_L1",
+        "n_seeds": 5,
+        "picmus_psnr_mean": 18.7914,
+        "picmus_psnr_std": 0.0966,
+        "picmus_coh_mean": 0.2111,
+        "picmus_coh_std": 0.0083,
+        "picmus_carotid_psnr_mean": 18.7967,
+        "picmus_carotid_psnr_std": 0.0302,
+        "picmus_cyst_gcnr_mean": 0.4817,
+        "picmus_cyst_gcnr_std": 0.0085,
+        "picmus_cyst_cnr_mean": 0.5843,
+        "picmus_cyst_cnr_std": 0.005,
+        "picmus_cyst_cr_db_mean": 9.2368,
+        "picmus_cyst_cr_db_std": 0.096,
+        "picmus_lat_fwhm_mm_mean": 1.0116,
+        "picmus_lat_fwhm_mm_std": 0.0712,
+        "picmus_ax_fwhm_mm_mean": 0.7485,
+        "picmus_ax_fwhm_mm_std": 0.0131
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "picmus_psnr": 18.884458747743636,
+          "picmus_coh": 0.19988720739881197,
+          "picmus_carotid_psnr": 18.81270233958628,
+          "picmus_cyst_gcnr": 0.4859341306309721,
+          "picmus_cyst_cnr": 0.5936025606630143,
+          "picmus_cyst_cr_db": 9.313955942789713,
+          "picmus_lat_fwhm_mm": 1.0507079139019941,
+          "picmus_ax_fwhm_mm": 0.7517158085770129
+        },
+        {
+          "seed": 123,
+          "picmus_psnr": 18.840154424232033,
+          "picmus_coh": 0.20550643652677536,
+          "picmus_carotid_psnr": 18.803387871231514,
+          "picmus_cyst_gcnr": 0.48390148703379804,
+          "picmus_cyst_cnr": 0.5814127222564595,
+          "picmus_cyst_cr_db": 9.198601563771566,
+          "picmus_lat_fwhm_mm": 0.968009922808615,
+          "picmus_ax_fwhm_mm": 0.7465453105777115
+        },
+        {
+          "seed": 2025,
+          "picmus_psnr": 18.86166578826651,
+          "picmus_coh": 0.20909589529037476,
+          "picmus_carotid_psnr": 18.83354983374179,
+          "picmus_cyst_gcnr": 0.48817070771525706,
+          "picmus_cyst_cnr": 0.5855869836924416,
+          "picmus_cyst_cr_db": 9.324276288350424,
+          "picmus_lat_fwhm_mm": 1.0427288999412379,
+          "picmus_ax_fwhm_mm": 0.7420660669429976
+        },
+        {
+          "seed": 2026,
+          "picmus_psnr": 18.749498444330705,
+          "picmus_coh": 0.2196198453505834,
+          "picmus_carotid_psnr": 18.743123145127022,
+          "picmus_cyst_gcnr": 0.4648449380619673,
+          "picmus_cyst_cnr": 0.5810798602828862,
+          "picmus_cyst_cr_db": 9.281010945638021,
+          "picmus_lat_fwhm_mm": 1.0996359275098282,
+          "picmus_ax_fwhm_mm": 0.7709172892799443
+        },
+        {
+          "seed": 3407,
+          "picmus_psnr": 18.621322289115938,
+          "picmus_coh": 0.2215881161391735,
+          "picmus_carotid_psnr": 18.790525291379282,
+          "picmus_cyst_gcnr": 0.48540779982416177,
+          "picmus_cyst_cnr": 0.5798979435383901,
+          "picmus_cyst_cr_db": 9.066270351409912,
+          "picmus_lat_fwhm_mm": 0.8967429443088435,
+          "picmus_ax_fwhm_mm": 0.7312436942317047
+        }
+      ]
+    },
+    "AOERL_L2": {
+      "summary": {
+        "model": "AOERL_L2",
+        "n_seeds": 5,
+        "picmus_psnr_mean": 18.1791,
+        "picmus_psnr_std": 0.0278,
+        "picmus_coh_mean": 0.2223,
+        "picmus_coh_std": 0.0027,
+        "picmus_carotid_psnr_mean": 18.737,
+        "picmus_carotid_psnr_std": 0.079,
+        "picmus_cyst_gcnr_mean": 0.4707,
+        "picmus_cyst_gcnr_std": 0.0127,
+        "picmus_cyst_cnr_mean": 0.5298,
+        "picmus_cyst_cnr_std": 0.0123,
+        "picmus_cyst_cr_db_mean": 8.0426,
+        "picmus_cyst_cr_db_std": 0.1194,
+        "picmus_lat_fwhm_mm_mean": 0.8779,
+        "picmus_lat_fwhm_mm_std": 0.0188,
+        "picmus_ax_fwhm_mm_mean": 0.6835,
+        "picmus_ax_fwhm_mm_std": 0.0573
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "picmus_psnr": 18.158427361698738,
+          "picmus_coh": 0.22518633554379144,
+          "picmus_carotid_psnr": 18.662356803463457,
+          "picmus_cyst_gcnr": 0.48825449822923034,
+          "picmus_cyst_cnr": 0.5316223675815085,
+          "picmus_cyst_cr_db": 8.04351806640625,
+          "picmus_lat_fwhm_mm": 0.8879335757716896,
+          "picmus_ax_fwhm_mm": 0.722278240381307
+        },
+        {
+          "seed": 123,
+          "picmus_psnr": 18.233259518251604,
+          "picmus_coh": 0.21907380471626917,
+          "picmus_carotid_psnr": 18.839012004831574,
+          "picmus_cyst_gcnr": 0.473455821734347,
+          "picmus_cyst_cnr": 0.5253000730793632,
+          "picmus_cyst_cr_db": 8.072681903839111,
+          "picmus_lat_fwhm_mm": 0.8534233811181087,
+          "picmus_ax_fwhm_mm": 0.7133013043246504
+        },
+        {
+          "seed": 2025,
+          "picmus_psnr": 18.163127219781796,
+          "picmus_coh": 0.2217347870270411,
+          "picmus_carotid_psnr": 18.660438805077945,
+          "picmus_cyst_gcnr": 0.44879342585817933,
+          "picmus_cyst_cnr": 0.5095948037383851,
+          "picmus_cyst_cr_db": 7.81848684946696,
+          "picmus_lat_fwhm_mm": 0.8952172511021483,
+          "picmus_ax_fwhm_mm": 0.5699420592223854
+        },
+        {
+          "seed": 2026,
+          "picmus_psnr": 18.177777022535544,
+          "picmus_coh": 0.2198060192167759,
+          "picmus_carotid_psnr": 18.69791145144006,
+          "picmus_cyst_gcnr": 0.46968204750072307,
+          "picmus_cyst_cnr": 0.5471212468152521,
+          "picmus_cyst_cr_db": 8.167009989420572,
+          "picmus_lat_fwhm_mm": 0.8960247571211004,
+          "picmus_ax_fwhm_mm": 0.7131990739951773
+        },
+        {
+          "seed": 3407,
+          "picmus_psnr": 18.16301464454735,
+          "picmus_coh": 0.22555163005987802,
+          "picmus_carotid_psnr": 18.825397103072532,
+          "picmus_cyst_gcnr": 0.4734640839928823,
+          "picmus_cyst_cnr": 0.535144562436353,
+          "picmus_cyst_cr_db": 8.111355781555176,
+          "picmus_lat_fwhm_mm": 0.8570304144887884,
+          "picmus_ax_fwhm_mm": 0.6989126806487544
+        }
+      ]
+    },
+    "AOERL_L3": {
+      "summary": {
+        "model": "AOERL_L3",
+        "n_seeds": 5,
+        "picmus_psnr_mean": 18.3661,
+        "picmus_psnr_std": 0.1345,
+        "picmus_coh_mean": 0.2265,
+        "picmus_coh_std": 0.0033,
+        "picmus_carotid_psnr_mean": 18.82,
+        "picmus_carotid_psnr_std": 0.1152,
+        "picmus_cyst_gcnr_mean": 0.4739,
+        "picmus_cyst_gcnr_std": 0.0059,
+        "picmus_cyst_cnr_mean": 0.5267,
+        "picmus_cyst_cnr_std": 0.0145,
+        "picmus_cyst_cr_db_mean": 8.2073,
+        "picmus_cyst_cr_db_std": 0.1654,
+        "picmus_lat_fwhm_mm_mean": 0.8863,
+        "picmus_lat_fwhm_mm_std": 0.0147,
+        "picmus_ax_fwhm_mm_mean": 0.6862,
+        "picmus_ax_fwhm_mm_std": 0.0682
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "picmus_psnr": 18.39056751202918,
+          "picmus_coh": 0.22816268106301626,
+          "picmus_carotid_psnr": 18.914682400546646,
+          "picmus_cyst_gcnr": 0.47726805085427326,
+          "picmus_cyst_cnr": 0.5169501695347806,
+          "picmus_cyst_cr_db": 8.11757262547811,
+          "picmus_lat_fwhm_mm": 0.895431252028513,
+          "picmus_ax_fwhm_mm": 0.7168977353470221
+        },
+        {
+          "seed": 123,
+          "picmus_psnr": 18.598681703949914,
+          "picmus_coh": 0.2236738329132398,
+          "picmus_carotid_psnr": 18.952006361781226,
+          "picmus_cyst_gcnr": 0.47966263988843655,
+          "picmus_cyst_cnr": 0.5360291802191827,
+          "picmus_cyst_cr_db": 8.37568219502767,
+          "picmus_lat_fwhm_mm": 0.9003055655953072,
+          "picmus_ax_fwhm_mm": 0.727114913368619
+        },
+        {
+          "seed": 2025,
+          "picmus_psnr": 18.28107839213422,
+          "picmus_coh": 0.23106102148691812,
+          "picmus_carotid_psnr": 18.785475180980285,
+          "picmus_cyst_gcnr": 0.47637246552486356,
+          "picmus_cyst_cnr": 0.5120189045506768,
+          "picmus_cyst_cr_db": 8.054977893829346,
+          "picmus_lat_fwhm_mm": 0.8906548772644769,
+          "picmus_ax_fwhm_mm": 0.7134736719757697
+        },
+        {
+          "seed": 2026,
+          "picmus_psnr": 18.362915628393267,
+          "picmus_coh": 0.22188636536399522,
+          "picmus_carotid_psnr": 18.824780549809212,
+          "picmus_cyst_gcnr": 0.46288240247321366,
+          "picmus_cyst_cnr": 0.5506277947257384,
+          "picmus_cyst_cr_db": 8.437222480773926,
+          "picmus_lat_fwhm_mm": 0.8867425568962624,
+          "picmus_ax_fwhm_mm": 0.7232616290477052
+        },
+        {
+          "seed": 3407,
+          "picmus_psnr": 18.197242963830757,
+          "picmus_coh": 0.22767281035582224,
+          "picmus_carotid_psnr": 18.623206962144216,
+          "picmus_cyst_gcnr": 0.4732498651863339,
+          "picmus_cyst_cnr": 0.5176449482879582,
+          "picmus_cyst_cr_db": 8.051291306813559,
+          "picmus_lat_fwhm_mm": 0.8582248869795569,
+          "picmus_ax_fwhm_mm": 0.5501476706082223
+        }
+      ]
+    },
+    "AOERL_L3_CtrlLoss": {
+      "summary": {
+        "model": "AOERL_L3_CtrlLoss",
+        "n_seeds": 5,
+        "picmus_psnr_mean": 18.4139,
+        "picmus_psnr_std": 0.0772,
+        "picmus_coh_mean": 0.234,
+        "picmus_coh_std": 0.0021,
+        "picmus_carotid_psnr_mean": 18.8232,
+        "picmus_carotid_psnr_std": 0.0662,
+        "picmus_cyst_gcnr_mean": 0.4462,
+        "picmus_cyst_gcnr_std": 0.0103,
+        "picmus_cyst_cnr_mean": 0.5146,
+        "picmus_cyst_cnr_std": 0.0076,
+        "picmus_cyst_cr_db_mean": 7.9809,
+        "picmus_cyst_cr_db_std": 0.0712,
+        "picmus_lat_fwhm_mm_mean": 0.9188,
+        "picmus_lat_fwhm_mm_std": 0.0004,
+        "picmus_ax_fwhm_mm_mean": 0.71,
+        "picmus_ax_fwhm_mm_std": 0.0009
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "picmus_psnr": 18.39913504822772,
+          "picmus_coh": 0.23795313139756522,
+          "picmus_carotid_psnr": 18.765215814930496,
+          "picmus_cyst_gcnr": 0.42810869801962886,
+          "picmus_cyst_cnr": 0.5137913707391084,
+          "picmus_cyst_cr_db": 7.984354337056478,
+          "picmus_lat_fwhm_mm": 0.9189984814922741,
+          "picmus_ax_fwhm_mm": 0.7087232249572416
+        },
+        {
+          "seed": 123,
+          "picmus_psnr": 18.277427343905217,
+          "picmus_coh": 0.2341682290037473,
+          "picmus_carotid_psnr": 18.72966316574302,
+          "picmus_cyst_gcnr": 0.4544608531801833,
+          "picmus_cyst_cnr": 0.5046275215811908,
+          "picmus_cyst_cr_db": 7.9067918459574384,
+          "picmus_lat_fwhm_mm": 0.9193655335774495,
+          "picmus_ax_fwhm_mm": 0.7112620158913805
+        },
+        {
+          "seed": 2025,
+          "picmus_psnr": 18.507583225057207,
+          "picmus_coh": 0.23227514078219733,
+          "picmus_carotid_psnr": 18.89134289846931,
+          "picmus_cyst_gcnr": 0.448020502990831,
+          "picmus_cyst_cnr": 0.5203126626525763,
+          "picmus_cyst_cr_db": 8.069770018259684,
+          "picmus_lat_fwhm_mm": 0.9187546191252476,
+          "picmus_ax_fwhm_mm": 0.7099356896135857
+        },
+        {
+          "seed": 2026,
+          "picmus_psnr": 18.42689150106633,
+          "picmus_coh": 0.23368521283070245,
+          "picmus_carotid_psnr": 18.835645293279093,
+          "picmus_cyst_gcnr": 0.45708330695573157,
+          "picmus_cyst_cnr": 0.5086148786465304,
+          "picmus_cyst_cr_db": 7.8951191902160645,
+          "picmus_lat_fwhm_mm": 0.9185263041923444,
+          "picmus_ax_fwhm_mm": 0.7095301588358025
+        },
+        {
+          "seed": 3407,
+          "picmus_psnr": 18.458355736095033,
+          "picmus_coh": 0.23196053256591162,
+          "picmus_carotid_psnr": 18.894153439493543,
+          "picmus_cyst_gcnr": 0.4432836117096259,
+          "picmus_cyst_cnr": 0.5254203836284023,
+          "picmus_cyst_cr_db": 8.048680146535238,
+          "picmus_lat_fwhm_mm": 0.9183332092901566,
+          "picmus_ax_fwhm_mm": 0.7104680706261904
+        }
+      ]
+    }
+  }
+}

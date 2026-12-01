@@ -1,0 +1,5919 @@
+{
+  "n_total": 16,
+  "n_ok": 16,
+  "ref_model": "AOERL_L3",
+  "summary": [
+    {
+      "model": "C1_DAS",
+      "n_subjects": 16,
+      "psnr_mean": 22.0342,
+      "psnr_sd": 3.0756,
+      "coh_mean": 0.74457,
+      "coh_sd": 0.0966,
+      "delta_psnr_L3_minus_m": -3.1448,
+      "ci95_lo": -4.8608,
+      "ci95_hi": -1.4646,
+      "wilcoxon_p": 0.013092
+    },
+    {
+      "model": "C2_DMAS",
+      "n_subjects": 16,
+      "psnr_mean": 11.3173,
+      "psnr_sd": 1.8571,
+      "coh_mean": 0.58729,
+      "coh_sd": 0.10502,
+      "delta_psnr_L3_minus_m": 7.5721,
+      "ci95_lo": 5.6695,
+      "ci95_hi": 9.3429,
+      "wilcoxon_p": 6.1e-05
+    },
+    {
+      "model": "B0a_PooledFixedRFUNet",
+      "n_subjects": 16,
+      "psnr_mean": 14.0511,
+      "psnr_sd": 2.6239,
+      "coh_mean": 0.28337,
+      "coh_sd": 0.20607,
+      "delta_psnr_L3_minus_m": 4.8383,
+      "ci95_lo": 2.7761,
+      "ci95_hi": 6.7574,
+      "wilcoxon_p": 0.001312
+    },
+    {
+      "model": "S1_FiLM2610",
+      "n_subjects": 16,
+      "psnr_mean": 19.597,
+      "psnr_sd": 2.4418,
+      "coh_mean": 0.60186,
+      "coh_sd": 0.16261,
+      "delta_psnr_L3_minus_m": -0.7075,
+      "ci95_lo": -2.8409,
+      "ci95_hi": 1.0433,
+      "wilcoxon_p": 0.86026
+    },
+    {
+      "model": "S2_IQJEPA2607",
+      "n_subjects": 16,
+      "psnr_mean": 22.0192,
+      "psnr_sd": 3.0694,
+      "coh_mean": 0.74443,
+      "coh_sd": 0.09654,
+      "delta_psnr_L3_minus_m": -3.1297,
+      "ci95_lo": -4.8441,
+      "ci95_hi": -1.4497,
+      "wilcoxon_p": 0.013092
+    },
+    {
+      "model": "S3_RFInterp2609",
+      "n_subjects": 16,
+      "psnr_mean": 22.0341,
+      "psnr_sd": 3.0788,
+      "coh_mean": 0.74473,
+      "coh_sd": 0.09661,
+      "delta_psnr_L3_minus_m": -3.1447,
+      "ci95_lo": -4.8576,
+      "ci95_hi": -1.4674,
+      "wilcoxon_p": 0.010986
+    },
+    {
+      "model": "S5_BINN25",
+      "n_subjects": 16,
+      "psnr_mean": 21.3878,
+      "psnr_sd": 2.6314,
+      "coh_mean": 0.69485,
+      "coh_sd": 0.12895,
+      "delta_psnr_L3_minus_m": -2.4984,
+      "ci95_lo": -4.259,
+      "ci95_hi": -0.8879,
+      "wilcoxon_p": 0.050659
+    },
+    {
+      "model": "S6_ModGaborINR2510",
+      "n_subjects": 16,
+      "psnr_mean": 20.9284,
+      "psnr_sd": 2.5135,
+      "coh_mean": 0.74086,
+      "coh_sd": 0.09506,
+      "delta_psnr_L3_minus_m": -2.039,
+      "ci95_lo": -3.4046,
+      "ci95_hi": -0.7675,
+      "wilcoxon_p": 0.050659
+    },
+    {
+      "model": "S7_JointRFImgTCI25",
+      "n_subjects": 16,
+      "psnr_mean": 21.9151,
+      "psnr_sd": 2.8771,
+      "coh_mean": 0.74902,
+      "coh_sd": 0.09912,
+      "delta_psnr_L3_minus_m": -3.0257,
+      "ci95_lo": -4.6424,
+      "ci95_hi": -1.4302,
+      "wilcoxon_p": 0.009186
+    },
+    {
+      "model": "AOERL_L0",
+      "n_subjects": 16,
+      "psnr_mean": 20.7046,
+      "psnr_sd": 2.5771,
+      "coh_mean": 0.69822,
+      "coh_sd": 0.08022,
+      "delta_psnr_L3_minus_m": -1.8152,
+      "ci95_lo": -2.6698,
+      "ci95_hi": -0.9453,
+      "wilcoxon_p": 0.007629
+    },
+    {
+      "model": "AOERL_L1",
+      "n_subjects": 16,
+      "psnr_mean": 20.3095,
+      "psnr_sd": 2.4616,
+      "coh_mean": 0.69388,
+      "coh_sd": 0.08015,
+      "delta_psnr_L3_minus_m": -1.42,
+      "ci95_lo": -2.1947,
+      "ci95_hi": -0.6718,
+      "wilcoxon_p": 0.013092
+    },
+    {
+      "model": "AOERL_L2",
+      "n_subjects": 16,
+      "psnr_mean": 19.5713,
+      "psnr_sd": 2.1082,
+      "coh_mean": 0.70262,
+      "coh_sd": 0.08649,
+      "delta_psnr_L3_minus_m": -0.6819,
+      "ci95_lo": -1.2634,
+      "ci95_hi": -0.1338,
+      "wilcoxon_p": 0.231201
+    },
+    {
+      "model": "AOERL_L3",
+      "n_subjects": 16,
+      "psnr_mean": 18.8894,
+      "psnr_sd": 2.2332,
+      "coh_mean": 0.70403,
+      "coh_sd": 0.08176,
+      "delta_psnr_L3_minus_m": "",
+      "ci95_lo": "",
+      "ci95_hi": "",
+      "wilcoxon_p": ""
+    }
+  ],
+  "paired_stats_ref_vs": {
+    "C1_DAS": {
+      "psnr_diff_vs_ref": {
+        "mean_diff": -3.1448,
+        "ci95_lo": -4.86076,
+        "ci95_hi": -1.46463,
+        "wilcoxon_p": 0.01309
+      },
+      "coh_diff_vs_ref": {
+        "mean_diff": -0.04055,
+        "ci95_lo": -0.05283,
+        "ci95_hi": -0.03045,
+        "wilcoxon_p": 3e-05
+      }
+    },
+    "C2_DMAS": {
+      "psnr_diff_vs_ref": {
+        "mean_diff": 7.57212,
+        "ci95_lo": 5.66951,
+        "ci95_hi": 9.34294,
+        "wilcoxon_p": 6e-05
+      },
+      "coh_diff_vs_ref": {
+        "mean_diff": 0.11674,
+        "ci95_lo": 0.09366,
+        "ci95_hi": 0.14051,
+        "wilcoxon_p": 3e-05
+      }
+    },
+    "B0a_PooledFixedRFUNet": {
+      "psnr_diff_vs_ref": {
+        "mean_diff": 4.83831,
+        "ci95_lo": 2.77611,
+        "ci95_hi": 6.75739,
+        "wilcoxon_p": 0.00131
+      },
+      "coh_diff_vs_ref": {
+        "mean_diff": 0.42066,
+        "ci95_lo": 0.35089,
+        "ci95_hi": 0.48871,
+        "wilcoxon_p": 3e-05
+      }
+    },
+    "S1_FiLM2610": {
+      "psnr_diff_vs_ref": {
+        "mean_diff": -0.70754,
+        "ci95_lo": -2.84087,
+        "ci95_hi": 1.0433,
+        "wilcoxon_p": 0.86026
+      },
+      "coh_diff_vs_ref": {
+        "mean_diff": 0.10216,
+        "ci95_lo": 0.05432,
+        "ci95_hi": 0.14939,
+        "wilcoxon_p": 0.00269
+      }
+    },
+    "S2_IQJEPA2607": {
+      "psnr_diff_vs_ref": {
+        "mean_diff": -3.12973,
+        "ci95_lo": -4.84407,
+        "ci95_hi": -1.44973,
+        "wilcoxon_p": 0.01309
+      },
+      "coh_diff_vs_ref": {
+        "mean_diff": -0.0404,
+        "ci95_lo": -0.05273,
+        "ci95_hi": -0.03026,
+        "wilcoxon_p": 3e-05
+      }
+    },
+    "S3_RFInterp2609": {
+      "psnr_diff_vs_ref": {
+        "mean_diff": -3.14467,
+        "ci95_lo": -4.85764,
+        "ci95_hi": -1.4674,
+        "wilcoxon_p": 0.01099
+      },
+      "coh_diff_vs_ref": {
+        "mean_diff": -0.0407,
+        "ci95_lo": -0.05298,
+        "ci95_hi": -0.03057,
+        "wilcoxon_p": 3e-05
+      }
+    },
+    "S5_BINN25": {
+      "psnr_diff_vs_ref": {
+        "mean_diff": -2.4984,
+        "ci95_lo": -4.25901,
+        "ci95_hi": -0.88795,
+        "wilcoxon_p": 0.05066
+      },
+      "coh_diff_vs_ref": {
+        "mean_diff": 0.00918,
+        "ci95_lo": -0.0166,
+        "ci95_hi": 0.03447,
+        "wilcoxon_p": 0.52817
+      }
+    },
+    "S6_ModGaborINR2510": {
+      "psnr_diff_vs_ref": {
+        "mean_diff": -2.03896,
+        "ci95_lo": -3.40456,
+        "ci95_hi": -0.7675,
+        "wilcoxon_p": 0.05066
+      },
+      "coh_diff_vs_ref": {
+        "mean_diff": -0.03684,
+        "ci95_lo": -0.04737,
+        "ci95_hi": -0.02792,
+        "wilcoxon_p": 3e-05
+      }
+    },
+    "S7_JointRFImgTCI25": {
+      "psnr_diff_vs_ref": {
+        "mean_diff": -3.02566,
+        "ci95_lo": -4.64241,
+        "ci95_hi": -1.43018,
+        "wilcoxon_p": 0.00919
+      },
+      "coh_diff_vs_ref": {
+        "mean_diff": -0.04499,
+        "ci95_lo": -0.05812,
+        "ci95_hi": -0.03352,
+        "wilcoxon_p": 3e-05
+      }
+    },
+    "AOERL_L0": {
+      "psnr_diff_vs_ref": {
+        "mean_diff": -1.81516,
+        "ci95_lo": -2.66982,
+        "ci95_hi": -0.94528,
+        "wilcoxon_p": 0.00763
+      },
+      "coh_diff_vs_ref": {
+        "mean_diff": 0.00581,
+        "ci95_lo": 0.00026,
+        "ci95_hi": 0.01119,
+        "wilcoxon_p": 0.04431
+      }
+    },
+    "AOERL_L1": {
+      "psnr_diff_vs_ref": {
+        "mean_diff": -1.42004,
+        "ci95_lo": -2.19466,
+        "ci95_hi": -0.67177,
+        "wilcoxon_p": 0.01309
+      },
+      "coh_diff_vs_ref": {
+        "mean_diff": 0.01015,
+        "ci95_lo": 0.00612,
+        "ci95_hi": 0.01409,
+        "wilcoxon_p": 0.00101
+      }
+    },
+    "AOERL_L2": {
+      "psnr_diff_vs_ref": {
+        "mean_diff": -0.68191,
+        "ci95_lo": -1.26339,
+        "ci95_hi": -0.13376,
+        "wilcoxon_p": 0.2312
+      },
+      "coh_diff_vs_ref": {
+        "mean_diff": 0.00141,
+        "ci95_lo": -0.00387,
+        "ci95_hi": 0.00546,
+        "wilcoxon_p": 0.17535
+      }
+    }
+  },
+  "subjects": [
+    {
+      "contributor": "waterloo-muscle",
+      "subject_group": "Acq_p6",
+      "path": "waterloo-muscle/data/Acq_p6_Bicep_left_biceps_longitudinal_curled_minimal.hdf5",
+      "size_mb": 450.31,
+      "ok": true,
+      "eval": {
+        "n_tx_src": 5,
+        "n_tx_tgt": 15,
+        "n_el": 128,
+        "loc_src": 0.0901,
+        "loc_tgt": 0.09714,
+        "models": {
+          "C1_DAS": {
+            "psnr_mean": 26.8855,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.88577,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 26.8855,
+                "complex_coh": 0.88577
+              }
+            }
+          },
+          "C2_DMAS": {
+            "psnr_mean": 13.5456,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.74968,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 13.5456,
+                "complex_coh": 0.74968
+              }
+            }
+          },
+          "B0a_PooledFixedRFUNet": {
+            "psnr_mean": 16.6531,
+            "psnr_sd": 2.9871,
+            "coh_mean": 0.53016,
+            "coh_sd": 0.17927,
+            "seeds": {
+              "42": {
+                "psnr_db": 16.6084,
+                "complex_coh": 0.2932
+              },
+              "123": {
+                "psnr_db": 20.8071,
+                "complex_coh": 0.73826
+              },
+              "2025": {
+                "psnr_db": 11.5971,
+                "complex_coh": 0.49522
+              },
+              "2026": {
+                "psnr_db": 17.9467,
+                "complex_coh": 0.39179
+              },
+              "3407": {
+                "psnr_db": 16.3062,
+                "complex_coh": 0.73233
+              }
+            }
+          },
+          "S1_FiLM2610": {
+            "psnr_mean": 22.1413,
+            "psnr_sd": 1.7486,
+            "coh_mean": 0.84053,
+            "coh_sd": 0.02616,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.8991,
+                "complex_coh": 0.84463
+              },
+              "123": {
+                "psnr_db": 22.1621,
+                "complex_coh": 0.79395
+              },
+              "2025": {
+                "psnr_db": 22.4389,
+                "complex_coh": 0.87526
+              },
+              "2026": {
+                "psnr_db": 21.0634,
+                "complex_coh": 0.84379
+              },
+              "3407": {
+                "psnr_db": 25.1428,
+                "complex_coh": 0.84499
+              }
+            }
+          },
+          "S2_IQJEPA2607": {
+            "psnr_mean": 26.8829,
+            "psnr_sd": 0.0034,
+            "coh_mean": 0.88575,
+            "coh_sd": 2e-05,
+            "seeds": {
+              "42": {
+                "psnr_db": 26.8854,
+                "complex_coh": 0.88577
+              },
+              "123": {
+                "psnr_db": 26.8855,
+                "complex_coh": 0.88577
+              },
+              "2025": {
+                "psnr_db": 26.885,
+                "complex_coh": 0.88577
+              },
+              "2026": {
+                "psnr_db": 26.8764,
+                "complex_coh": 0.88571
+              },
+              "3407": {
+                "psnr_db": 26.8825,
+                "complex_coh": 0.88575
+              }
+            }
+          },
+          "S3_RFInterp2609": {
+            "psnr_mean": 26.9071,
+            "psnr_sd": 0.0851,
+            "coh_mean": 0.88595,
+            "coh_sd": 0.00025,
+            "seeds": {
+              "42": {
+                "psnr_db": 26.748,
+                "complex_coh": 0.88577
+              },
+              "123": {
+                "psnr_db": 26.9264,
+                "complex_coh": 0.88627
+              },
+              "2025": {
+                "psnr_db": 26.9514,
+                "complex_coh": 0.88621
+              },
+              "2026": {
+                "psnr_db": 26.9994,
+                "complex_coh": 0.88563
+              },
+              "3407": {
+                "psnr_db": 26.9102,
+                "complex_coh": 0.88586
+              }
+            }
+          },
+          "S5_BINN25": {
+            "psnr_mean": 25.8789,
+            "psnr_sd": 2.6172,
+            "coh_mean": 0.87113,
+            "coh_sd": 0.02622,
+            "seeds": {
+              "42": {
+                "psnr_db": 26.0819,
+                "complex_coh": 0.89404
+              },
+              "123": {
+                "psnr_db": 28.1765,
+                "complex_coh": 0.8846
+              },
+              "2025": {
+                "psnr_db": 20.834,
+                "complex_coh": 0.82005
+              },
+              "2026": {
+                "psnr_db": 26.8046,
+                "complex_coh": 0.88095
+              },
+              "3407": {
+                "psnr_db": 27.4975,
+                "complex_coh": 0.87603
+              }
+            }
+          },
+          "S6_ModGaborINR2510": {
+            "psnr_mean": 24.9575,
+            "psnr_sd": 1.0835,
+            "coh_mean": 0.87621,
+            "coh_sd": 0.01445,
+            "seeds": {
+              "42": {
+                "psnr_db": 25.9241,
+                "complex_coh": 0.89517
+              },
+              "123": {
+                "psnr_db": 26.3526,
+                "complex_coh": 0.89074
+              },
+              "2025": {
+                "psnr_db": 24.7794,
+                "complex_coh": 0.85798
+              },
+              "2026": {
+                "psnr_db": 23.3305,
+                "complex_coh": 0.86507
+              },
+              "3407": {
+                "psnr_db": 24.4007,
+                "complex_coh": 0.87209
+              }
+            }
+          },
+          "S7_JointRFImgTCI25": {
+            "psnr_mean": 24.2432,
+            "psnr_sd": 0.3575,
+            "coh_mean": 0.89011,
+            "coh_sd": 0.0017,
+            "seeds": {
+              "42": {
+                "psnr_db": 24.5287,
+                "complex_coh": 0.89299
+              },
+              "123": {
+                "psnr_db": 24.4342,
+                "complex_coh": 0.8906
+              },
+              "2025": {
+                "psnr_db": 23.7795,
+                "complex_coh": 0.88822
+              },
+              "2026": {
+                "psnr_db": 24.628,
+                "complex_coh": 0.89016
+              },
+              "3407": {
+                "psnr_db": 23.8456,
+                "complex_coh": 0.88858
+              }
+            }
+          },
+          "AOERL_L0": {
+            "psnr_mean": 23.2225,
+            "psnr_sd": 1.1536,
+            "coh_mean": 0.80473,
+            "coh_sd": 0.01869,
+            "seeds": {
+              "42": {
+                "psnr_db": 22.7351,
+                "complex_coh": 0.79298
+              },
+              "123": {
+                "psnr_db": 21.5101,
+                "complex_coh": 0.78175
+              },
+              "2025": {
+                "psnr_db": 24.7334,
+                "complex_coh": 0.82316
+              },
+              "2026": {
+                "psnr_db": 24.2613,
+                "complex_coh": 0.83034
+              },
+              "3407": {
+                "psnr_db": 22.8725,
+                "complex_coh": 0.79545
+              }
+            }
+          },
+          "AOERL_L1": {
+            "psnr_mean": 22.5895,
+            "psnr_sd": 1.6953,
+            "coh_mean": 0.80434,
+            "coh_sd": 0.0298,
+            "seeds": {
+              "42": {
+                "psnr_db": 20.5507,
+                "complex_coh": 0.75072
+              },
+              "123": {
+                "psnr_db": 22.7935,
+                "complex_coh": 0.81385
+              },
+              "2025": {
+                "psnr_db": 21.6672,
+                "complex_coh": 0.80024
+              },
+              "2026": {
+                "psnr_db": 25.6295,
+                "complex_coh": 0.84059
+              },
+              "3407": {
+                "psnr_db": 22.3069,
+                "complex_coh": 0.81629
+              }
+            }
+          },
+          "AOERL_L2": {
+            "psnr_mean": 21.5623,
+            "psnr_sd": 2.0157,
+            "coh_mean": 0.82363,
+            "coh_sd": 0.01901,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.8668,
+                "complex_coh": 0.79245
+              },
+              "123": {
+                "psnr_db": 20.3423,
+                "complex_coh": 0.83637
+              },
+              "2025": {
+                "psnr_db": 23.9295,
+                "complex_coh": 0.84825
+              },
+              "2026": {
+                "psnr_db": 23.8789,
+                "complex_coh": 0.8254
+              },
+              "3407": {
+                "psnr_db": 20.794,
+                "complex_coh": 0.81567
+              }
+            }
+          },
+          "AOERL_L3": {
+            "psnr_mean": 18.4149,
+            "psnr_sd": 0.9382,
+            "coh_mean": 0.82727,
+            "coh_sd": 0.01513,
+            "seeds": {
+              "42": {
+                "psnr_db": 16.9079,
+                "complex_coh": 0.80395
+              },
+              "123": {
+                "psnr_db": 19.1206,
+                "complex_coh": 0.8458
+              },
+              "2025": {
+                "psnr_db": 18.374,
+                "complex_coh": 0.82495
+              },
+              "2026": {
+                "psnr_db": 19.6346,
+                "complex_coh": 0.84147
+              },
+              "3407": {
+                "psnr_db": 18.0373,
+                "complex_coh": 0.82018
+              }
+            }
+          }
+        }
+      },
+      "elapsed_sec": 310.4
+    },
+    {
+      "contributor": "waterloo-muscle",
+      "subject_group": "Acq_p10",
+      "path": "waterloo-muscle/data/Acq_p10_Bicep_left_biceps_longitudinal_curled_minimal.hdf5",
+      "size_mb": 444.19,
+      "ok": true,
+      "eval": {
+        "n_tx_src": 5,
+        "n_tx_tgt": 15,
+        "n_el": 128,
+        "loc_src": 0.02882,
+        "loc_tgt": -0.00718,
+        "models": {
+          "C1_DAS": {
+            "psnr_mean": 25.3029,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.80925,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 25.3029,
+                "complex_coh": 0.80925
+              }
+            }
+          },
+          "C2_DMAS": {
+            "psnr_mean": 11.8865,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.64897,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 11.8865,
+                "complex_coh": 0.64897
+              }
+            }
+          },
+          "B0a_PooledFixedRFUNet": {
+            "psnr_mean": 16.6722,
+            "psnr_sd": 2.3889,
+            "coh_mean": 0.45025,
+            "coh_sd": 0.10905,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.8482,
+                "complex_coh": 0.34886
+              },
+              "123": {
+                "psnr_db": 18.4306,
+                "complex_coh": 0.60454
+              },
+              "2025": {
+                "psnr_db": 15.4732,
+                "complex_coh": 0.41472
+              },
+              "2026": {
+                "psnr_db": 16.6674,
+                "complex_coh": 0.33212
+              },
+              "3407": {
+                "psnr_db": 12.9416,
+                "complex_coh": 0.55102
+              }
+            }
+          },
+          "S1_FiLM2610": {
+            "psnr_mean": 19.1104,
+            "psnr_sd": 0.9454,
+            "coh_mean": 0.69287,
+            "coh_sd": 0.029,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.3074,
+                "complex_coh": 0.68977
+              },
+              "123": {
+                "psnr_db": 18.4823,
+                "complex_coh": 0.66558
+              },
+              "2025": {
+                "psnr_db": 18.9792,
+                "complex_coh": 0.73892
+              },
+              "2026": {
+                "psnr_db": 18.8446,
+                "complex_coh": 0.70961
+              },
+              "3407": {
+                "psnr_db": 20.9384,
+                "complex_coh": 0.66048
+              }
+            }
+          },
+          "S2_IQJEPA2607": {
+            "psnr_mean": 25.2858,
+            "psnr_sd": 0.0292,
+            "coh_mean": 0.80905,
+            "coh_sd": 0.00035,
+            "seeds": {
+              "42": {
+                "psnr_db": 25.3038,
+                "complex_coh": 0.80925
+              },
+              "123": {
+                "psnr_db": 25.3029,
+                "complex_coh": 0.80926
+              },
+              "2025": {
+                "psnr_db": 25.2278,
+                "complex_coh": 0.80836
+              },
+              "2026": {
+                "psnr_db": 25.2945,
+                "complex_coh": 0.80917
+              },
+              "3407": {
+                "psnr_db": 25.3,
+                "complex_coh": 0.80923
+              }
+            }
+          },
+          "S3_RFInterp2609": {
+            "psnr_mean": 25.3112,
+            "psnr_sd": 0.0522,
+            "coh_mean": 0.80945,
+            "coh_sd": 0.00028,
+            "seeds": {
+              "42": {
+                "psnr_db": 25.3375,
+                "complex_coh": 0.80933
+              },
+              "123": {
+                "psnr_db": 25.3788,
+                "complex_coh": 0.80989
+              },
+              "2025": {
+                "psnr_db": 25.336,
+                "complex_coh": 0.80964
+              },
+              "2026": {
+                "psnr_db": 25.2332,
+                "complex_coh": 0.80908
+              },
+              "3407": {
+                "psnr_db": 25.2706,
+                "complex_coh": 0.80929
+              }
+            }
+          },
+          "S5_BINN25": {
+            "psnr_mean": 24.5594,
+            "psnr_sd": 1.3504,
+            "coh_mean": 0.78791,
+            "coh_sd": 0.01588,
+            "seeds": {
+              "42": {
+                "psnr_db": 25.0878,
+                "complex_coh": 0.80602
+              },
+              "123": {
+                "psnr_db": 26.2247,
+                "complex_coh": 0.79907
+              },
+              "2025": {
+                "psnr_db": 22.3015,
+                "complex_coh": 0.76016
+              },
+              "2026": {
+                "psnr_db": 23.8969,
+                "complex_coh": 0.7915
+              },
+              "3407": {
+                "psnr_db": 25.2859,
+                "complex_coh": 0.78282
+              }
+            }
+          },
+          "S6_ModGaborINR2510": {
+            "psnr_mean": 24.6808,
+            "psnr_sd": 0.8905,
+            "coh_mean": 0.80862,
+            "coh_sd": 0.01005,
+            "seeds": {
+              "42": {
+                "psnr_db": 25.998,
+                "complex_coh": 0.821
+              },
+              "123": {
+                "psnr_db": 25.0214,
+                "complex_coh": 0.81631
+              },
+              "2025": {
+                "psnr_db": 24.2698,
+                "complex_coh": 0.81086
+              },
+              "2026": {
+                "psnr_db": 23.2933,
+                "complex_coh": 0.79304
+              },
+              "3407": {
+                "psnr_db": 24.8218,
+                "complex_coh": 0.80189
+              }
+            }
+          },
+          "S7_JointRFImgTCI25": {
+            "psnr_mean": 25.8247,
+            "psnr_sd": 0.2318,
+            "coh_mean": 0.8144,
+            "coh_sd": 0.00151,
+            "seeds": {
+              "42": {
+                "psnr_db": 26.1349,
+                "complex_coh": 0.81718
+              },
+              "123": {
+                "psnr_db": 25.4713,
+                "complex_coh": 0.81373
+              },
+              "2025": {
+                "psnr_db": 25.9726,
+                "complex_coh": 0.81338
+              },
+              "2026": {
+                "psnr_db": 25.8728,
+                "complex_coh": 0.81476
+              },
+              "3407": {
+                "psnr_db": 25.6721,
+                "complex_coh": 0.81294
+              }
+            }
+          },
+          "AOERL_L0": {
+            "psnr_mean": 24.657,
+            "psnr_sd": 0.3079,
+            "coh_mean": 0.77018,
+            "coh_sd": 0.01175,
+            "seeds": {
+              "42": {
+                "psnr_db": 24.9232,
+                "complex_coh": 0.75841
+              },
+              "123": {
+                "psnr_db": 24.3416,
+                "complex_coh": 0.76161
+              },
+              "2025": {
+                "psnr_db": 24.3427,
+                "complex_coh": 0.78326
+              },
+              "2026": {
+                "psnr_db": 25.1021,
+                "complex_coh": 0.78566
+              },
+              "3407": {
+                "psnr_db": 24.5752,
+                "complex_coh": 0.76196
+              }
+            }
+          },
+          "AOERL_L1": {
+            "psnr_mean": 23.8386,
+            "psnr_sd": 1.1585,
+            "coh_mean": 0.75988,
+            "coh_sd": 0.02377,
+            "seeds": {
+              "42": {
+                "psnr_db": 22.3615,
+                "complex_coh": 0.72142
+              },
+              "123": {
+                "psnr_db": 24.9475,
+                "complex_coh": 0.76566
+              },
+              "2025": {
+                "psnr_db": 23.17,
+                "complex_coh": 0.75217
+              },
+              "2026": {
+                "psnr_db": 25.4329,
+                "complex_coh": 0.79486
+              },
+              "3407": {
+                "psnr_db": 23.2811,
+                "complex_coh": 0.76527
+              }
+            }
+          },
+          "AOERL_L2": {
+            "psnr_mean": 22.1348,
+            "psnr_sd": 1.3126,
+            "coh_mean": 0.76394,
+            "coh_sd": 0.01412,
+            "seeds": {
+              "42": {
+                "psnr_db": 20.8077,
+                "complex_coh": 0.75017
+              },
+              "123": {
+                "psnr_db": 21.0959,
+                "complex_coh": 0.76117
+              },
+              "2025": {
+                "psnr_db": 23.4538,
+                "complex_coh": 0.79115
+              },
+              "2026": {
+                "psnr_db": 23.9786,
+                "complex_coh": 0.75764
+              },
+              "3407": {
+                "psnr_db": 21.3381,
+                "complex_coh": 0.75958
+              }
+            }
+          },
+          "AOERL_L3": {
+            "psnr_mean": 20.2811,
+            "psnr_sd": 0.9821,
+            "coh_mean": 0.76551,
+            "coh_sd": 0.00834,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.6768,
+                "complex_coh": 0.75174
+              },
+              "123": {
+                "psnr_db": 21.0347,
+                "complex_coh": 0.77687
+              },
+              "2025": {
+                "psnr_db": 20.1921,
+                "complex_coh": 0.7621
+              },
+              "2026": {
+                "psnr_db": 21.5356,
+                "complex_coh": 0.76874
+              },
+              "3407": {
+                "psnr_db": 19.9666,
+                "complex_coh": 0.76811
+              }
+            }
+          }
+        }
+      },
+      "elapsed_sec": 1.3
+    },
+    {
+      "contributor": "waterloo-muscle",
+      "subject_group": "Acq_p13",
+      "path": "waterloo-muscle/data/Acq_p13_Bicep_left_biceps_longitudinal_curled_minimal.hdf5",
+      "size_mb": 427.81,
+      "ok": true,
+      "eval": {
+        "n_tx_src": 5,
+        "n_tx_tgt": 15,
+        "n_el": 128,
+        "loc_src": 0.12029,
+        "loc_tgt": 0.11079,
+        "models": {
+          "C1_DAS": {
+            "psnr_mean": 19.2168,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.64864,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.2168,
+                "complex_coh": 0.64864
+              }
+            }
+          },
+          "C2_DMAS": {
+            "psnr_mean": 8.1422,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.52545,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 8.1422,
+                "complex_coh": 0.52545
+              }
+            }
+          },
+          "B0a_PooledFixedRFUNet": {
+            "psnr_mean": 7.8786,
+            "psnr_sd": 2.0223,
+            "coh_mean": 0.02334,
+            "coh_sd": 0.00872,
+            "seeds": {
+              "42": {
+                "psnr_db": 9.3971,
+                "complex_coh": 0.02664
+              },
+              "123": {
+                "psnr_db": 6.6423,
+                "complex_coh": 0.01876
+              },
+              "2025": {
+                "psnr_db": 10.7222,
+                "complex_coh": 0.02674
+              },
+              "2026": {
+                "psnr_db": 4.966,
+                "complex_coh": 0.00934
+              },
+              "3407": {
+                "psnr_db": 7.6654,
+                "complex_coh": 0.0352
+              }
+            }
+          },
+          "S1_FiLM2610": {
+            "psnr_mean": 17.6907,
+            "psnr_sd": 0.7444,
+            "coh_mean": 0.51041,
+            "coh_sd": 0.00879,
+            "seeds": {
+              "42": {
+                "psnr_db": 16.7215,
+                "complex_coh": 0.49673
+              },
+              "123": {
+                "psnr_db": 17.9638,
+                "complex_coh": 0.50575
+              },
+              "2025": {
+                "psnr_db": 18.4086,
+                "complex_coh": 0.5211
+              },
+              "2026": {
+                "psnr_db": 18.4676,
+                "complex_coh": 0.51836
+              },
+              "3407": {
+                "psnr_db": 16.892,
+                "complex_coh": 0.51011
+              }
+            }
+          },
+          "S2_IQJEPA2607": {
+            "psnr_mean": 19.2176,
+            "psnr_sd": 0.0021,
+            "coh_mean": 0.64864,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.2149,
+                "complex_coh": 0.64864
+              },
+              "123": {
+                "psnr_db": 19.2168,
+                "complex_coh": 0.64864
+              },
+              "2025": {
+                "psnr_db": 19.2171,
+                "complex_coh": 0.64864
+              },
+              "2026": {
+                "psnr_db": 19.2215,
+                "complex_coh": 0.64864
+              },
+              "3407": {
+                "psnr_db": 19.2176,
+                "complex_coh": 0.64864
+              }
+            }
+          },
+          "S3_RFInterp2609": {
+            "psnr_mean": 19.2178,
+            "psnr_sd": 0.0072,
+            "coh_mean": 0.64933,
+            "coh_sd": 0.00028,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.2191,
+                "complex_coh": 0.64938
+              },
+              "123": {
+                "psnr_db": 19.2279,
+                "complex_coh": 0.64895
+              },
+              "2025": {
+                "psnr_db": 19.2227,
+                "complex_coh": 0.64982
+              },
+              "2026": {
+                "psnr_db": 19.209,
+                "complex_coh": 0.64924
+              },
+              "3407": {
+                "psnr_db": 19.2103,
+                "complex_coh": 0.64926
+              }
+            }
+          },
+          "S5_BINN25": {
+            "psnr_mean": 18.4282,
+            "psnr_sd": 0.5097,
+            "coh_mean": 0.50762,
+            "coh_sd": 0.01255,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.4792,
+                "complex_coh": 0.50252
+              },
+              "123": {
+                "psnr_db": 17.5943,
+                "complex_coh": 0.50761
+              },
+              "2025": {
+                "psnr_db": 18.9816,
+                "complex_coh": 0.48742
+              },
+              "2026": {
+                "psnr_db": 18.9093,
+                "complex_coh": 0.52435
+              },
+              "3407": {
+                "psnr_db": 18.1766,
+                "complex_coh": 0.51622
+              }
+            }
+          },
+          "S6_ModGaborINR2510": {
+            "psnr_mean": 18.9969,
+            "psnr_sd": 0.0905,
+            "coh_mean": 0.64943,
+            "coh_sd": 0.00136,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.8585,
+                "complex_coh": 0.64701
+              },
+              "123": {
+                "psnr_db": 18.9973,
+                "complex_coh": 0.65043
+              },
+              "2025": {
+                "psnr_db": 19.0943,
+                "complex_coh": 0.64886
+              },
+              "2026": {
+                "psnr_db": 18.9414,
+                "complex_coh": 0.65017
+              },
+              "3407": {
+                "psnr_db": 19.0932,
+                "complex_coh": 0.65069
+              }
+            }
+          },
+          "S7_JointRFImgTCI25": {
+            "psnr_mean": 19.0608,
+            "psnr_sd": 0.0661,
+            "coh_mean": 0.65604,
+            "coh_sd": 0.00096,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.0455,
+                "complex_coh": 0.65627
+              },
+              "123": {
+                "psnr_db": 18.9441,
+                "complex_coh": 0.65577
+              },
+              "2025": {
+                "psnr_db": 19.1429,
+                "complex_coh": 0.65637
+              },
+              "2026": {
+                "psnr_db": 19.0895,
+                "complex_coh": 0.65738
+              },
+              "3407": {
+                "psnr_db": 19.0819,
+                "complex_coh": 0.65443
+              }
+            }
+          },
+          "AOERL_L0": {
+            "psnr_mean": 19.5014,
+            "psnr_sd": 0.0743,
+            "coh_mean": 0.60511,
+            "coh_sd": 0.01408,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.5777,
+                "complex_coh": 0.59929
+              },
+              "123": {
+                "psnr_db": 19.4469,
+                "complex_coh": 0.60402
+              },
+              "2025": {
+                "psnr_db": 19.3832,
+                "complex_coh": 0.62097
+              },
+              "2026": {
+                "psnr_db": 19.5599,
+                "complex_coh": 0.61886
+              },
+              "3407": {
+                "psnr_db": 19.5393,
+                "complex_coh": 0.5824
+              }
+            }
+          },
+          "AOERL_L1": {
+            "psnr_mean": 19.5364,
+            "psnr_sd": 0.0425,
+            "coh_mean": 0.60818,
+            "coh_sd": 0.01329,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.5626,
+                "complex_coh": 0.59338
+              },
+              "123": {
+                "psnr_db": 19.4842,
+                "complex_coh": 0.60411
+              },
+              "2025": {
+                "psnr_db": 19.543,
+                "complex_coh": 0.59689
+              },
+              "2026": {
+                "psnr_db": 19.5979,
+                "complex_coh": 0.62896
+              },
+              "3407": {
+                "psnr_db": 19.4943,
+                "complex_coh": 0.61756
+              }
+            }
+          },
+          "AOERL_L2": {
+            "psnr_mean": 19.9005,
+            "psnr_sd": 0.1147,
+            "coh_mean": 0.60792,
+            "coh_sd": 0.0103,
+            "seeds": {
+              "42": {
+                "psnr_db": 20.0097,
+                "complex_coh": 0.60367
+              },
+              "123": {
+                "psnr_db": 19.7519,
+                "complex_coh": 0.61481
+              },
+              "2025": {
+                "psnr_db": 20.0058,
+                "complex_coh": 0.62445
+              },
+              "2026": {
+                "psnr_db": 19.7712,
+                "complex_coh": 0.59629
+              },
+              "3407": {
+                "psnr_db": 19.9638,
+                "complex_coh": 0.6004
+              }
+            }
+          },
+          "AOERL_L3": {
+            "psnr_mean": 20.1429,
+            "psnr_sd": 0.077,
+            "coh_mean": 0.61512,
+            "coh_sd": 0.01236,
+            "seeds": {
+              "42": {
+                "psnr_db": 20.0153,
+                "complex_coh": 0.62963
+              },
+              "123": {
+                "psnr_db": 20.2348,
+                "complex_coh": 0.60479
+              },
+              "2025": {
+                "psnr_db": 20.1082,
+                "complex_coh": 0.62097
+              },
+              "2026": {
+                "psnr_db": 20.1533,
+                "complex_coh": 0.59666
+              },
+              "3407": {
+                "psnr_db": 20.2029,
+                "complex_coh": 0.62356
+              }
+            }
+          }
+        }
+      },
+      "elapsed_sec": 1.2
+    },
+    {
+      "contributor": "waterloo-muscle",
+      "subject_group": "Acq_p15",
+      "path": "waterloo-muscle/data/Acq_p15_Bicep_left_biceps_longitudinal_curled_minimal.hdf5",
+      "size_mb": 425.0,
+      "ok": true,
+      "eval": {
+        "n_tx_src": 5,
+        "n_tx_tgt": 15,
+        "n_el": 128,
+        "loc_src": 0.12267,
+        "loc_tgt": 0.10571,
+        "models": {
+          "C1_DAS": {
+            "psnr_mean": 19.0889,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.65286,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.0889,
+                "complex_coh": 0.65286
+              }
+            }
+          },
+          "C2_DMAS": {
+            "psnr_mean": 10.4663,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.49449,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 10.4663,
+                "complex_coh": 0.49449
+              }
+            }
+          },
+          "B0a_PooledFixedRFUNet": {
+            "psnr_mean": 12.0881,
+            "psnr_sd": 2.8215,
+            "coh_mean": 0.05566,
+            "coh_sd": 0.01338,
+            "seeds": {
+              "42": {
+                "psnr_db": 13.2327,
+                "complex_coh": 0.03926
+              },
+              "123": {
+                "psnr_db": 9.9407,
+                "complex_coh": 0.05343
+              },
+              "2025": {
+                "psnr_db": 16.2844,
+                "complex_coh": 0.06738
+              },
+              "2026": {
+                "psnr_db": 12.8553,
+                "complex_coh": 0.07427
+              },
+              "3407": {
+                "psnr_db": 8.1275,
+                "complex_coh": 0.04395
+              }
+            }
+          },
+          "S1_FiLM2610": {
+            "psnr_mean": 17.0105,
+            "psnr_sd": 0.9521,
+            "coh_mean": 0.42203,
+            "coh_sd": 0.03316,
+            "seeds": {
+              "42": {
+                "psnr_db": 16.0417,
+                "complex_coh": 0.42465
+              },
+              "123": {
+                "psnr_db": 18.3736,
+                "complex_coh": 0.42688
+              },
+              "2025": {
+                "psnr_db": 16.9636,
+                "complex_coh": 0.45313
+              },
+              "2026": {
+                "psnr_db": 17.7514,
+                "complex_coh": 0.44606
+              },
+              "3407": {
+                "psnr_db": 15.9222,
+                "complex_coh": 0.35941
+              }
+            }
+          },
+          "S2_IQJEPA2607": {
+            "psnr_mean": 19.0798,
+            "psnr_sd": 0.0201,
+            "coh_mean": 0.65285,
+            "coh_sd": 3e-05,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.081,
+                "complex_coh": 0.65285
+              },
+              "123": {
+                "psnr_db": 19.0889,
+                "complex_coh": 0.65286
+              },
+              "2025": {
+                "psnr_db": 19.0411,
+                "complex_coh": 0.65279
+              },
+              "2026": {
+                "psnr_db": 19.0981,
+                "complex_coh": 0.65287
+              },
+              "3407": {
+                "psnr_db": 19.0897,
+                "complex_coh": 0.65287
+              }
+            }
+          },
+          "S3_RFInterp2609": {
+            "psnr_mean": 19.088,
+            "psnr_sd": 0.0079,
+            "coh_mean": 0.65341,
+            "coh_sd": 0.00035,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.0894,
+                "complex_coh": 0.65339
+              },
+              "123": {
+                "psnr_db": 19.0985,
+                "complex_coh": 0.65382
+              },
+              "2025": {
+                "psnr_db": 19.0932,
+                "complex_coh": 0.65363
+              },
+              "2026": {
+                "psnr_db": 19.076,
+                "complex_coh": 0.65277
+              },
+              "3407": {
+                "psnr_db": 19.0829,
+                "complex_coh": 0.65343
+              }
+            }
+          },
+          "S5_BINN25": {
+            "psnr_mean": 19.2505,
+            "psnr_sd": 0.2982,
+            "coh_mean": 0.61489,
+            "coh_sd": 0.00269,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.3205,
+                "complex_coh": 0.61775
+              },
+              "123": {
+                "psnr_db": 19.6281,
+                "complex_coh": 0.61548
+              },
+              "2025": {
+                "psnr_db": 19.3375,
+                "complex_coh": 0.61077
+              },
+              "2026": {
+                "psnr_db": 19.2541,
+                "complex_coh": 0.61292
+              },
+              "3407": {
+                "psnr_db": 18.7125,
+                "complex_coh": 0.61751
+              }
+            }
+          },
+          "S6_ModGaborINR2510": {
+            "psnr_mean": 19.0989,
+            "psnr_sd": 0.0694,
+            "coh_mean": 0.65228,
+            "coh_sd": 0.00083,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.0838,
+                "complex_coh": 0.65134
+              },
+              "123": {
+                "psnr_db": 19.1338,
+                "complex_coh": 0.65183
+              },
+              "2025": {
+                "psnr_db": 19.1801,
+                "complex_coh": 0.6521
+              },
+              "2026": {
+                "psnr_db": 18.9743,
+                "complex_coh": 0.65382
+              },
+              "3407": {
+                "psnr_db": 19.1224,
+                "complex_coh": 0.65232
+              }
+            }
+          },
+          "S7_JointRFImgTCI25": {
+            "psnr_mean": 18.8914,
+            "psnr_sd": 0.0087,
+            "coh_mean": 0.65742,
+            "coh_sd": 0.00061,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.8793,
+                "complex_coh": 0.65726
+              },
+              "123": {
+                "psnr_db": 18.8865,
+                "complex_coh": 0.65681
+              },
+              "2025": {
+                "psnr_db": 18.8896,
+                "complex_coh": 0.65813
+              },
+              "2026": {
+                "psnr_db": 18.8975,
+                "complex_coh": 0.65816
+              },
+              "3407": {
+                "psnr_db": 18.9043,
+                "complex_coh": 0.65677
+              }
+            }
+          },
+          "AOERL_L0": {
+            "psnr_mean": 19.4494,
+            "psnr_sd": 0.0356,
+            "coh_mean": 0.62618,
+            "coh_sd": 0.00722,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.4907,
+                "complex_coh": 0.62504
+              },
+              "123": {
+                "psnr_db": 19.4141,
+                "complex_coh": 0.62216
+              },
+              "2025": {
+                "psnr_db": 19.416,
+                "complex_coh": 0.63174
+              },
+              "2026": {
+                "psnr_db": 19.4323,
+                "complex_coh": 0.63627
+              },
+              "3407": {
+                "psnr_db": 19.4939,
+                "complex_coh": 0.61568
+              }
+            }
+          },
+          "AOERL_L1": {
+            "psnr_mean": 19.4342,
+            "psnr_sd": 0.0415,
+            "coh_mean": 0.62115,
+            "coh_sd": 0.00936,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.4916,
+                "complex_coh": 0.61361
+              },
+              "123": {
+                "psnr_db": 19.4527,
+                "complex_coh": 0.61752
+              },
+              "2025": {
+                "psnr_db": 19.3902,
+                "complex_coh": 0.61608
+              },
+              "2026": {
+                "psnr_db": 19.454,
+                "complex_coh": 0.63952
+              },
+              "3407": {
+                "psnr_db": 19.3827,
+                "complex_coh": 0.61901
+              }
+            }
+          },
+          "AOERL_L2": {
+            "psnr_mean": 19.7531,
+            "psnr_sd": 0.1176,
+            "coh_mean": 0.62812,
+            "coh_sd": 0.00353,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.7054,
+                "complex_coh": 0.62559
+              },
+              "123": {
+                "psnr_db": 19.5534,
+                "complex_coh": 0.62982
+              },
+              "2025": {
+                "psnr_db": 19.9003,
+                "complex_coh": 0.63427
+              },
+              "2026": {
+                "psnr_db": 19.7919,
+                "complex_coh": 0.62474
+              },
+              "3407": {
+                "psnr_db": 19.8147,
+                "complex_coh": 0.62619
+              }
+            }
+          },
+          "AOERL_L3": {
+            "psnr_mean": 19.7699,
+            "psnr_sd": 0.1876,
+            "coh_mean": 0.63185,
+            "coh_sd": 0.00382,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.5637,
+                "complex_coh": 0.63758
+              },
+              "123": {
+                "psnr_db": 20.0103,
+                "complex_coh": 0.6267
+              },
+              "2025": {
+                "psnr_db": 19.7097,
+                "complex_coh": 0.6326
+              },
+              "2026": {
+                "psnr_db": 19.5937,
+                "complex_coh": 0.62874
+              },
+              "3407": {
+                "psnr_db": 19.9721,
+                "complex_coh": 0.63362
+              }
+            }
+          }
+        }
+      },
+      "elapsed_sec": 1.3
+    },
+    {
+      "contributor": "waterloo-muscle",
+      "subject_group": "Acq_p16",
+      "path": "waterloo-muscle/data/Acq_p16_Bicep_left_biceps_longitudinal_curled_minimal.hdf5",
+      "size_mb": 434.44,
+      "ok": true,
+      "eval": {
+        "n_tx_src": 5,
+        "n_tx_tgt": 15,
+        "n_el": 128,
+        "loc_src": 0.01546,
+        "loc_tgt": -0.02376,
+        "models": {
+          "C1_DAS": {
+            "psnr_mean": 27.3319,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.8882,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 27.3319,
+                "complex_coh": 0.8882
+              }
+            }
+          },
+          "C2_DMAS": {
+            "psnr_mean": 12.8944,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.75284,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 12.8944,
+                "complex_coh": 0.75284
+              }
+            }
+          },
+          "B0a_PooledFixedRFUNet": {
+            "psnr_mean": 17.479,
+            "psnr_sd": 2.7785,
+            "coh_mean": 0.58726,
+            "coh_sd": 0.1309,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.4727,
+                "complex_coh": 0.44731
+              },
+              "123": {
+                "psnr_db": 21.7327,
+                "complex_coh": 0.75551
+              },
+              "2025": {
+                "psnr_db": 14.9736,
+                "complex_coh": 0.56918
+              },
+              "2026": {
+                "psnr_db": 16.8837,
+                "complex_coh": 0.44542
+              },
+              "3407": {
+                "psnr_db": 14.3323,
+                "complex_coh": 0.71891
+              }
+            }
+          },
+          "S1_FiLM2610": {
+            "psnr_mean": 17.5992,
+            "psnr_sd": 0.7756,
+            "coh_mean": 0.83482,
+            "coh_sd": 0.03092,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.1629,
+                "complex_coh": 0.83747
+              },
+              "123": {
+                "psnr_db": 16.6097,
+                "complex_coh": 0.77864
+              },
+              "2025": {
+                "psnr_db": 18.775,
+                "complex_coh": 0.86697
+              },
+              "2026": {
+                "psnr_db": 17.378,
+                "complex_coh": 0.85885
+              },
+              "3407": {
+                "psnr_db": 17.0704,
+                "complex_coh": 0.83218
+              }
+            }
+          },
+          "S2_IQJEPA2607": {
+            "psnr_mean": 27.3315,
+            "psnr_sd": 0.0053,
+            "coh_mean": 0.88818,
+            "coh_sd": 4e-05,
+            "seeds": {
+              "42": {
+                "psnr_db": 27.3401,
+                "complex_coh": 0.88821
+              },
+              "123": {
+                "psnr_db": 27.3321,
+                "complex_coh": 0.8882
+              },
+              "2025": {
+                "psnr_db": 27.3316,
+                "complex_coh": 0.8882
+              },
+              "2026": {
+                "psnr_db": 27.3236,
+                "complex_coh": 0.8881
+              },
+              "3407": {
+                "psnr_db": 27.33,
+                "complex_coh": 0.88817
+              }
+            }
+          },
+          "S3_RFInterp2609": {
+            "psnr_mean": 27.3472,
+            "psnr_sd": 0.0338,
+            "coh_mean": 0.8884,
+            "coh_sd": 0.00032,
+            "seeds": {
+              "42": {
+                "psnr_db": 27.3109,
+                "complex_coh": 0.88829
+              },
+              "123": {
+                "psnr_db": 27.391,
+                "complex_coh": 0.88889
+              },
+              "2025": {
+                "psnr_db": 27.3798,
+                "complex_coh": 0.88861
+              },
+              "2026": {
+                "psnr_db": 27.3445,
+                "complex_coh": 0.88797
+              },
+              "3407": {
+                "psnr_db": 27.3097,
+                "complex_coh": 0.88825
+              }
+            }
+          },
+          "S5_BINN25": {
+            "psnr_mean": 25.9523,
+            "psnr_sd": 3.3144,
+            "coh_mean": 0.88254,
+            "coh_sd": 0.02138,
+            "seeds": {
+              "42": {
+                "psnr_db": 28.4021,
+                "complex_coh": 0.90199
+              },
+              "123": {
+                "psnr_db": 27.3404,
+                "complex_coh": 0.88289
+              },
+              "2025": {
+                "psnr_db": 19.4439,
+                "complex_coh": 0.84152
+              },
+              "2026": {
+                "psnr_db": 26.5554,
+                "complex_coh": 0.89295
+              },
+              "3407": {
+                "psnr_db": 28.0198,
+                "complex_coh": 0.89337
+              }
+            }
+          },
+          "S6_ModGaborINR2510": {
+            "psnr_mean": 25.7244,
+            "psnr_sd": 1.4825,
+            "coh_mean": 0.8877,
+            "coh_sd": 0.01226,
+            "seeds": {
+              "42": {
+                "psnr_db": 27.5643,
+                "complex_coh": 0.90305
+              },
+              "123": {
+                "psnr_db": 25.9645,
+                "complex_coh": 0.89464
+              },
+              "2025": {
+                "psnr_db": 26.3231,
+                "complex_coh": 0.89276
+              },
+              "2026": {
+                "psnr_db": 23.0434,
+                "complex_coh": 0.86818
+              },
+              "3407": {
+                "psnr_db": 25.7269,
+                "complex_coh": 0.87988
+              }
+            }
+          },
+          "S7_JointRFImgTCI25": {
+            "psnr_mean": 25.1091,
+            "psnr_sd": 0.2353,
+            "coh_mean": 0.89536,
+            "coh_sd": 0.00166,
+            "seeds": {
+              "42": {
+                "psnr_db": 25.4382,
+                "complex_coh": 0.89831
+              },
+              "123": {
+                "psnr_db": 25.0867,
+                "complex_coh": 0.89609
+              },
+              "2025": {
+                "psnr_db": 25.1111,
+                "complex_coh": 0.89402
+              },
+              "2026": {
+                "psnr_db": 24.7094,
+                "complex_coh": 0.89418
+              },
+              "3407": {
+                "psnr_db": 25.2001,
+                "complex_coh": 0.8942
+              }
+            }
+          },
+          "AOERL_L0": {
+            "psnr_mean": 21.067,
+            "psnr_sd": 1.006,
+            "coh_mean": 0.80647,
+            "coh_sd": 0.01716,
+            "seeds": {
+              "42": {
+                "psnr_db": 20.342,
+                "complex_coh": 0.79026
+              },
+              "123": {
+                "psnr_db": 19.7037,
+                "complex_coh": 0.79328
+              },
+              "2025": {
+                "psnr_db": 21.9056,
+                "complex_coh": 0.82333
+              },
+              "2026": {
+                "psnr_db": 22.4637,
+                "complex_coh": 0.83107
+              },
+              "3407": {
+                "psnr_db": 20.9197,
+                "complex_coh": 0.79441
+              }
+            }
+          },
+          "AOERL_L1": {
+            "psnr_mean": 20.964,
+            "psnr_sd": 1.6636,
+            "coh_mean": 0.80931,
+            "coh_sd": 0.02909,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.6241,
+                "complex_coh": 0.76031
+              },
+              "123": {
+                "psnr_db": 21.8,
+                "complex_coh": 0.81481
+              },
+              "2025": {
+                "psnr_db": 19.9586,
+                "complex_coh": 0.80252
+              },
+              "2026": {
+                "psnr_db": 23.5423,
+                "complex_coh": 0.85012
+              },
+              "3407": {
+                "psnr_db": 20.8948,
+                "complex_coh": 0.81877
+              }
+            }
+          },
+          "AOERL_L2": {
+            "psnr_mean": 20.8188,
+            "psnr_sd": 1.5406,
+            "coh_mean": 0.83134,
+            "coh_sd": 0.01754,
+            "seeds": {
+              "42": {
+                "psnr_db": 17.8698,
+                "complex_coh": 0.80054
+              },
+              "123": {
+                "psnr_db": 22.1522,
+                "complex_coh": 0.85224
+              },
+              "2025": {
+                "psnr_db": 21.8696,
+                "complex_coh": 0.84354
+              },
+              "2026": {
+                "psnr_db": 20.8477,
+                "complex_coh": 0.82963
+              },
+              "3407": {
+                "psnr_db": 21.3546,
+                "complex_coh": 0.83078
+              }
+            }
+          },
+          "AOERL_L3": {
+            "psnr_mean": 19.2747,
+            "psnr_sd": 1.4184,
+            "coh_mean": 0.8325,
+            "coh_sd": 0.01294,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.4082,
+                "complex_coh": 0.81177
+              },
+              "123": {
+                "psnr_db": 20.4636,
+                "complex_coh": 0.84633
+              },
+              "2025": {
+                "psnr_db": 19.4966,
+                "complex_coh": 0.84033
+              },
+              "2026": {
+                "psnr_db": 20.9643,
+                "complex_coh": 0.84082
+              },
+              "3407": {
+                "psnr_db": 17.0407,
+                "complex_coh": 0.82326
+              }
+            }
+          }
+        }
+      },
+      "elapsed_sec": 1.3
+    },
+    {
+      "contributor": "waterloo-muscle",
+      "subject_group": "Acq_p18",
+      "path": "waterloo-muscle/data/Acq_p18_Bicep_left_biceps_longitudinal_curled_minimal.hdf5",
+      "size_mb": 438.12,
+      "ok": true,
+      "eval": {
+        "n_tx_src": 5,
+        "n_tx_tgt": 15,
+        "n_el": 128,
+        "loc_src": 0.11551,
+        "loc_tgt": 0.06362,
+        "models": {
+          "C1_DAS": {
+            "psnr_mean": 24.9585,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.82546,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 24.9585,
+                "complex_coh": 0.82546
+              }
+            }
+          },
+          "C2_DMAS": {
+            "psnr_mean": 10.5573,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.62768,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 10.5573,
+                "complex_coh": 0.62768
+              }
+            }
+          },
+          "B0a_PooledFixedRFUNet": {
+            "psnr_mean": 14.888,
+            "psnr_sd": 2.2646,
+            "coh_mean": 0.43766,
+            "coh_sd": 0.10754,
+            "seeds": {
+              "42": {
+                "psnr_db": 16.2909,
+                "complex_coh": 0.35219
+              },
+              "123": {
+                "psnr_db": 14.1221,
+                "complex_coh": 0.57968
+              },
+              "2025": {
+                "psnr_db": 17.7044,
+                "complex_coh": 0.41078
+              },
+              "2026": {
+                "psnr_db": 15.3049,
+                "complex_coh": 0.30202
+              },
+              "3407": {
+                "psnr_db": 11.0175,
+                "complex_coh": 0.54364
+              }
+            }
+          },
+          "S1_FiLM2610": {
+            "psnr_mean": 20.3675,
+            "psnr_sd": 1.1385,
+            "coh_mean": 0.72552,
+            "coh_sd": 0.0348,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.1185,
+                "complex_coh": 0.71792
+              },
+              "123": {
+                "psnr_db": 20.6585,
+                "complex_coh": 0.66435
+              },
+              "2025": {
+                "psnr_db": 21.3424,
+                "complex_coh": 0.76936
+              },
+              "2026": {
+                "psnr_db": 18.9651,
+                "complex_coh": 0.73452
+              },
+              "3407": {
+                "psnr_db": 21.7529,
+                "complex_coh": 0.74146
+              }
+            }
+          },
+          "S2_IQJEPA2607": {
+            "psnr_mean": 24.8123,
+            "psnr_sd": 0.2901,
+            "coh_mean": 0.82431,
+            "coh_sd": 0.00231,
+            "seeds": {
+              "42": {
+                "psnr_db": 24.9583,
+                "complex_coh": 0.82546
+              },
+              "123": {
+                "psnr_db": 24.9585,
+                "complex_coh": 0.82546
+              },
+              "2025": {
+                "psnr_db": 24.9541,
+                "complex_coh": 0.82548
+              },
+              "2026": {
+                "psnr_db": 24.2322,
+                "complex_coh": 0.81969
+              },
+              "3407": {
+                "psnr_db": 24.9586,
+                "complex_coh": 0.82544
+              }
+            }
+          },
+          "S3_RFInterp2609": {
+            "psnr_mean": 24.9828,
+            "psnr_sd": 0.0159,
+            "coh_mean": 0.82555,
+            "coh_sd": 0.00022,
+            "seeds": {
+              "42": {
+                "psnr_db": 24.9743,
+                "complex_coh": 0.82546
+              },
+              "123": {
+                "psnr_db": 25.003,
+                "complex_coh": 0.8259
+              },
+              "2025": {
+                "psnr_db": 24.976,
+                "complex_coh": 0.8256
+              },
+              "2026": {
+                "psnr_db": 24.9614,
+                "complex_coh": 0.8252
+              },
+              "3407": {
+                "psnr_db": 24.9994,
+                "complex_coh": 0.82556
+              }
+            }
+          },
+          "S5_BINN25": {
+            "psnr_mean": 21.8178,
+            "psnr_sd": 1.8345,
+            "coh_mean": 0.78372,
+            "coh_sd": 0.01224,
+            "seeds": {
+              "42": {
+                "psnr_db": 20.1778,
+                "complex_coh": 0.79784
+              },
+              "123": {
+                "psnr_db": 22.9814,
+                "complex_coh": 0.7882
+              },
+              "2025": {
+                "psnr_db": 21.6398,
+                "complex_coh": 0.76494
+              },
+              "2026": {
+                "psnr_db": 19.6415,
+                "complex_coh": 0.7744
+              },
+              "3407": {
+                "psnr_db": 24.6488,
+                "complex_coh": 0.7932
+              }
+            }
+          },
+          "S6_ModGaborINR2510": {
+            "psnr_mean": 24.2016,
+            "psnr_sd": 0.6881,
+            "coh_mean": 0.8241,
+            "coh_sd": 0.00768,
+            "seeds": {
+              "42": {
+                "psnr_db": 25.24,
+                "complex_coh": 0.83366
+              },
+              "123": {
+                "psnr_db": 24.1892,
+                "complex_coh": 0.82863
+              },
+              "2025": {
+                "psnr_db": 24.0406,
+                "complex_coh": 0.82721
+              },
+              "2026": {
+                "psnr_db": 23.1023,
+                "complex_coh": 0.81193
+              },
+              "3407": {
+                "psnr_db": 24.4355,
+                "complex_coh": 0.81906
+              }
+            }
+          },
+          "S7_JointRFImgTCI25": {
+            "psnr_mean": 24.75,
+            "psnr_sd": 0.1335,
+            "coh_mean": 0.8344,
+            "coh_sd": 0.00153,
+            "seeds": {
+              "42": {
+                "psnr_db": 24.5977,
+                "complex_coh": 0.83575
+              },
+              "123": {
+                "psnr_db": 24.7731,
+                "complex_coh": 0.83631
+              },
+              "2025": {
+                "psnr_db": 24.9152,
+                "complex_coh": 0.83235
+              },
+              "2026": {
+                "psnr_db": 24.8689,
+                "complex_coh": 0.83461
+              },
+              "3407": {
+                "psnr_db": 24.5954,
+                "complex_coh": 0.83301
+              }
+            }
+          },
+          "AOERL_L0": {
+            "psnr_mean": 25.1863,
+            "psnr_sd": 0.2677,
+            "coh_mean": 0.77957,
+            "coh_sd": 0.00851,
+            "seeds": {
+              "42": {
+                "psnr_db": 25.1505,
+                "complex_coh": 0.77767
+              },
+              "123": {
+                "psnr_db": 24.7157,
+                "complex_coh": 0.77159
+              },
+              "2025": {
+                "psnr_db": 25.3616,
+                "complex_coh": 0.79022
+              },
+              "2026": {
+                "psnr_db": 25.51,
+                "complex_coh": 0.7887
+              },
+              "3407": {
+                "psnr_db": 25.1935,
+                "complex_coh": 0.76966
+              }
+            }
+          },
+          "AOERL_L1": {
+            "psnr_mean": 24.1519,
+            "psnr_sd": 0.8931,
+            "coh_mean": 0.77352,
+            "coh_sd": 0.01623,
+            "seeds": {
+              "42": {
+                "psnr_db": 23.2969,
+                "complex_coh": 0.74753
+              },
+              "123": {
+                "psnr_db": 24.965,
+                "complex_coh": 0.77432
+              },
+              "2025": {
+                "psnr_db": 24.0918,
+                "complex_coh": 0.77075
+              },
+              "2026": {
+                "psnr_db": 25.3403,
+                "complex_coh": 0.79851
+              },
+              "3407": {
+                "psnr_db": 23.0655,
+                "complex_coh": 0.77651
+              }
+            }
+          },
+          "AOERL_L2": {
+            "psnr_mean": 23.4271,
+            "psnr_sd": 1.1892,
+            "coh_mean": 0.79307,
+            "coh_sd": 0.00954,
+            "seeds": {
+              "42": {
+                "psnr_db": 22.195,
+                "complex_coh": 0.78445
+              },
+              "123": {
+                "psnr_db": 22.0678,
+                "complex_coh": 0.79258
+              },
+              "2025": {
+                "psnr_db": 24.7179,
+                "complex_coh": 0.81133
+              },
+              "2026": {
+                "psnr_db": 24.8497,
+                "complex_coh": 0.78682
+              },
+              "3407": {
+                "psnr_db": 23.3052,
+                "complex_coh": 0.79018
+              }
+            }
+          },
+          "AOERL_L3": {
+            "psnr_mean": 21.2839,
+            "psnr_sd": 1.037,
+            "coh_mean": 0.79535,
+            "coh_sd": 0.00622,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.7466,
+                "complex_coh": 0.78407
+              },
+              "123": {
+                "psnr_db": 22.0602,
+                "complex_coh": 0.80319
+              },
+              "2025": {
+                "psnr_db": 21.413,
+                "complex_coh": 0.79707
+              },
+              "2026": {
+                "psnr_db": 22.6474,
+                "complex_coh": 0.79681
+              },
+              "3407": {
+                "psnr_db": 20.5524,
+                "complex_coh": 0.79562
+              }
+            }
+          }
+        }
+      },
+      "elapsed_sec": 151.9
+    },
+    {
+      "contributor": "waterloo-muscle",
+      "subject_group": "Acq_p19",
+      "path": "waterloo-muscle/data/Acq_p19_Bicep_left_biceps_longitudinal_curled_minimal.hdf5",
+      "size_mb": 427.62,
+      "ok": true,
+      "eval": {
+        "n_tx_src": 5,
+        "n_tx_tgt": 15,
+        "n_el": 128,
+        "loc_src": 0.10187,
+        "loc_tgt": 0.08566,
+        "models": {
+          "C1_DAS": {
+            "psnr_mean": 19.0007,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.68142,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.0007,
+                "complex_coh": 0.68142
+              }
+            }
+          },
+          "C2_DMAS": {
+            "psnr_mean": 9.8025,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.50104,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 9.8025,
+                "complex_coh": 0.50104
+              }
+            }
+          },
+          "B0a_PooledFixedRFUNet": {
+            "psnr_mean": 11.9039,
+            "psnr_sd": 3.0596,
+            "coh_mean": 0.05996,
+            "coh_sd": 0.02183,
+            "seeds": {
+              "42": {
+                "psnr_db": 13.5256,
+                "complex_coh": 0.06675
+              },
+              "123": {
+                "psnr_db": 10.3159,
+                "complex_coh": 0.09389
+              },
+              "2025": {
+                "psnr_db": 16.9147,
+                "complex_coh": 0.06419
+              },
+              "2026": {
+                "psnr_db": 10.7647,
+                "complex_coh": 0.02861
+              },
+              "3407": {
+                "psnr_db": 7.9989,
+                "complex_coh": 0.04635
+              }
+            }
+          },
+          "S1_FiLM2610": {
+            "psnr_mean": 17.6928,
+            "psnr_sd": 0.6316,
+            "coh_mean": 0.4256,
+            "coh_sd": 0.04474,
+            "seeds": {
+              "42": {
+                "psnr_db": 16.9507,
+                "complex_coh": 0.40096
+              },
+              "123": {
+                "psnr_db": 18.1145,
+                "complex_coh": 0.45767
+              },
+              "2025": {
+                "psnr_db": 18.1761,
+                "complex_coh": 0.4718
+              },
+              "2026": {
+                "psnr_db": 18.3252,
+                "complex_coh": 0.44777
+              },
+              "3407": {
+                "psnr_db": 16.8976,
+                "complex_coh": 0.3498
+              }
+            }
+          },
+          "S2_IQJEPA2607": {
+            "psnr_mean": 18.9901,
+            "psnr_sd": 0.0333,
+            "coh_mean": 0.68138,
+            "coh_sd": 9e-05,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.9242,
+                "complex_coh": 0.6812
+              },
+              "123": {
+                "psnr_db": 19.0007,
+                "complex_coh": 0.68142
+              },
+              "2025": {
+                "psnr_db": 19.0088,
+                "complex_coh": 0.68141
+              },
+              "2026": {
+                "psnr_db": 19.0146,
+                "complex_coh": 0.68142
+              },
+              "3407": {
+                "psnr_db": 19.0023,
+                "complex_coh": 0.68142
+              }
+            }
+          },
+          "S3_RFInterp2609": {
+            "psnr_mean": 19.001,
+            "psnr_sd": 0.0076,
+            "coh_mean": 0.68152,
+            "coh_sd": 0.00019,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.9951,
+                "complex_coh": 0.68143
+              },
+              "123": {
+                "psnr_db": 18.9994,
+                "complex_coh": 0.68186
+              },
+              "2025": {
+                "psnr_db": 19.0137,
+                "complex_coh": 0.68153
+              },
+              "2026": {
+                "psnr_db": 18.9924,
+                "complex_coh": 0.68151
+              },
+              "3407": {
+                "psnr_db": 19.0045,
+                "complex_coh": 0.68128
+              }
+            }
+          },
+          "S5_BINN25": {
+            "psnr_mean": 19.1555,
+            "psnr_sd": 0.1482,
+            "coh_mean": 0.61002,
+            "coh_sd": 0.01541,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.0541,
+                "complex_coh": 0.63097
+              },
+              "123": {
+                "psnr_db": 19.2454,
+                "complex_coh": 0.61948
+              },
+              "2025": {
+                "psnr_db": 18.9164,
+                "complex_coh": 0.59295
+              },
+              "2026": {
+                "psnr_db": 19.3185,
+                "complex_coh": 0.61512
+              },
+              "3407": {
+                "psnr_db": 19.2434,
+                "complex_coh": 0.59156
+              }
+            }
+          },
+          "S6_ModGaborINR2510": {
+            "psnr_mean": 19.0987,
+            "psnr_sd": 0.0563,
+            "coh_mean": 0.67963,
+            "coh_sd": 0.00082,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.053,
+                "complex_coh": 0.68018
+              },
+              "123": {
+                "psnr_db": 19.0515,
+                "complex_coh": 0.6801
+              },
+              "2025": {
+                "psnr_db": 19.1885,
+                "complex_coh": 0.68057
+              },
+              "2026": {
+                "psnr_db": 19.1418,
+                "complex_coh": 0.67867
+              },
+              "3407": {
+                "psnr_db": 19.0586,
+                "complex_coh": 0.67861
+              }
+            }
+          },
+          "S7_JointRFImgTCI25": {
+            "psnr_mean": 19.2653,
+            "psnr_sd": 0.0234,
+            "coh_mean": 0.67119,
+            "coh_sd": 0.00071,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.2914,
+                "complex_coh": 0.67179
+              },
+              "123": {
+                "psnr_db": 19.2825,
+                "complex_coh": 0.67064
+              },
+              "2025": {
+                "psnr_db": 19.2235,
+                "complex_coh": 0.67171
+              },
+              "2026": {
+                "psnr_db": 19.2612,
+                "complex_coh": 0.67176
+              },
+              "3407": {
+                "psnr_db": 19.2681,
+                "complex_coh": 0.67006
+              }
+            }
+          },
+          "AOERL_L0": {
+            "psnr_mean": 19.2441,
+            "psnr_sd": 0.0568,
+            "coh_mean": 0.64579,
+            "coh_sd": 0.00716,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.1673,
+                "complex_coh": 0.63944
+              },
+              "123": {
+                "psnr_db": 19.2259,
+                "complex_coh": 0.64947
+              },
+              "2025": {
+                "psnr_db": 19.2086,
+                "complex_coh": 0.64037
+              },
+              "2026": {
+                "psnr_db": 19.3172,
+                "complex_coh": 0.6582
+              },
+              "3407": {
+                "psnr_db": 19.3015,
+                "complex_coh": 0.64144
+              }
+            }
+          },
+          "AOERL_L1": {
+            "psnr_mean": 19.022,
+            "psnr_sd": 0.2989,
+            "coh_mean": 0.64838,
+            "coh_sd": 0.00925,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.1669,
+                "complex_coh": 0.64427
+              },
+              "123": {
+                "psnr_db": 19.1053,
+                "complex_coh": 0.64476
+              },
+              "2025": {
+                "psnr_db": 19.1256,
+                "complex_coh": 0.65156
+              },
+              "2026": {
+                "psnr_db": 19.2763,
+                "complex_coh": 0.66438
+              },
+              "3407": {
+                "psnr_db": 18.4361,
+                "complex_coh": 0.63691
+              }
+            }
+          },
+          "AOERL_L2": {
+            "psnr_mean": 18.4335,
+            "psnr_sd": 0.5593,
+            "coh_mean": 0.6471,
+            "coh_sd": 0.01012,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.1871,
+                "complex_coh": 0.63943
+              },
+              "123": {
+                "psnr_db": 18.0228,
+                "complex_coh": 0.65448
+              },
+              "2025": {
+                "psnr_db": 19.5433,
+                "complex_coh": 0.66349
+              },
+              "2026": {
+                "psnr_db": 18.1941,
+                "complex_coh": 0.6396
+              },
+              "3407": {
+                "psnr_db": 18.2199,
+                "complex_coh": 0.63849
+              }
+            }
+          },
+          "AOERL_L3": {
+            "psnr_mean": 19.1077,
+            "psnr_sd": 0.5071,
+            "coh_mean": 0.65125,
+            "coh_sd": 0.00506,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.8256,
+                "complex_coh": 0.65762
+              },
+              "123": {
+                "psnr_db": 19.4172,
+                "complex_coh": 0.65129
+              },
+              "2025": {
+                "psnr_db": 19.5399,
+                "complex_coh": 0.65443
+              },
+              "2026": {
+                "psnr_db": 18.2385,
+                "complex_coh": 0.64251
+              },
+              "3407": {
+                "psnr_db": 19.5173,
+                "complex_coh": 0.65038
+              }
+            }
+          }
+        }
+      },
+      "elapsed_sec": 235.9
+    },
+    {
+      "contributor": "waterloo-muscle",
+      "subject_group": "Acq_p20",
+      "path": "waterloo-muscle/data/Acq_p20_Bicep_left_biceps_longitudinal_curled_minimal.hdf5",
+      "size_mb": 442.75,
+      "ok": true,
+      "eval": {
+        "n_tx_src": 5,
+        "n_tx_tgt": 15,
+        "n_el": 128,
+        "loc_src": 0.13603,
+        "loc_tgt": 0.12546,
+        "models": {
+          "C1_DAS": {
+            "psnr_mean": 20.0344,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.83878,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 20.0344,
+                "complex_coh": 0.83878
+              }
+            }
+          },
+          "C2_DMAS": {
+            "psnr_mean": 14.4473,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.72324,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 14.4473,
+                "complex_coh": 0.72324
+              }
+            }
+          },
+          "B0a_PooledFixedRFUNet": {
+            "psnr_mean": 16.7473,
+            "psnr_sd": 2.3049,
+            "coh_mean": 0.51035,
+            "coh_sd": 0.16055,
+            "seeds": {
+              "42": {
+                "psnr_db": 16.3336,
+                "complex_coh": 0.30815
+              },
+              "123": {
+                "psnr_db": 19.9944,
+                "complex_coh": 0.70032
+              },
+              "2025": {
+                "psnr_db": 12.8395,
+                "complex_coh": 0.49998
+              },
+              "2026": {
+                "psnr_db": 17.2771,
+                "complex_coh": 0.36113
+              },
+              "3407": {
+                "psnr_db": 17.292,
+                "complex_coh": 0.68218
+              }
+            }
+          },
+          "S1_FiLM2610": {
+            "psnr_mean": 22.427,
+            "psnr_sd": 1.9682,
+            "coh_mean": 0.79264,
+            "coh_sd": 0.02556,
+            "seeds": {
+              "42": {
+                "psnr_db": 22.064,
+                "complex_coh": 0.78955
+              },
+              "123": {
+                "psnr_db": 23.2342,
+                "complex_coh": 0.75932
+              },
+              "2025": {
+                "psnr_db": 23.4907,
+                "complex_coh": 0.83177
+              },
+              "2026": {
+                "psnr_db": 24.5293,
+                "complex_coh": 0.80876
+              },
+              "3407": {
+                "psnr_db": 18.8166,
+                "complex_coh": 0.77378
+              }
+            }
+          },
+          "S2_IQJEPA2607": {
+            "psnr_mean": 19.9958,
+            "psnr_sd": 0.0755,
+            "coh_mean": 0.83856,
+            "coh_sd": 0.00042,
+            "seeds": {
+              "42": {
+                "psnr_db": 20.0528,
+                "complex_coh": 0.83891
+              },
+              "123": {
+                "psnr_db": 20.0261,
+                "complex_coh": 0.83874
+              },
+              "2025": {
+                "psnr_db": 20.026,
+                "complex_coh": 0.8387
+              },
+              "2026": {
+                "psnr_db": 20.0279,
+                "complex_coh": 0.8387
+              },
+              "3407": {
+                "psnr_db": 19.8461,
+                "complex_coh": 0.83773
+              }
+            }
+          },
+          "S3_RFInterp2609": {
+            "psnr_mean": 20.0123,
+            "psnr_sd": 0.0593,
+            "coh_mean": 0.83893,
+            "coh_sd": 0.00044,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.9595,
+                "complex_coh": 0.83856
+              },
+              "123": {
+                "psnr_db": 20.1042,
+                "complex_coh": 0.83955
+              },
+              "2025": {
+                "psnr_db": 20.0414,
+                "complex_coh": 0.83937
+              },
+              "2026": {
+                "psnr_db": 19.9384,
+                "complex_coh": 0.8385
+              },
+              "3407": {
+                "psnr_db": 20.0182,
+                "complex_coh": 0.83868
+              }
+            }
+          },
+          "S5_BINN25": {
+            "psnr_mean": 21.0966,
+            "psnr_sd": 2.075,
+            "coh_mean": 0.82515,
+            "coh_sd": 0.03107,
+            "seeds": {
+              "42": {
+                "psnr_db": 23.9772,
+                "complex_coh": 0.85058
+              },
+              "123": {
+                "psnr_db": 20.4859,
+                "complex_coh": 0.8505
+              },
+              "2025": {
+                "psnr_db": 18.5981,
+                "complex_coh": 0.7665
+              },
+              "2026": {
+                "psnr_db": 23.0258,
+                "complex_coh": 0.83489
+              },
+              "3407": {
+                "psnr_db": 19.3958,
+                "complex_coh": 0.82326
+              }
+            }
+          },
+          "S6_ModGaborINR2510": {
+            "psnr_mean": 18.6281,
+            "psnr_sd": 0.5706,
+            "coh_mean": 0.82811,
+            "coh_sd": 0.01988,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.1977,
+                "complex_coh": 0.85181
+              },
+              "123": {
+                "psnr_db": 19.2741,
+                "complex_coh": 0.85036
+              },
+              "2025": {
+                "psnr_db": 18.5118,
+                "complex_coh": 0.80247
+              },
+              "2026": {
+                "psnr_db": 17.7122,
+                "complex_coh": 0.81271
+              },
+              "3407": {
+                "psnr_db": 18.4446,
+                "complex_coh": 0.82318
+              }
+            }
+          },
+          "S7_JointRFImgTCI25": {
+            "psnr_mean": 21.2399,
+            "psnr_sd": 0.2112,
+            "coh_mean": 0.85163,
+            "coh_sd": 0.00211,
+            "seeds": {
+              "42": {
+                "psnr_db": 21.5437,
+                "complex_coh": 0.85503
+              },
+              "123": {
+                "psnr_db": 20.9888,
+                "complex_coh": 0.85235
+              },
+              "2025": {
+                "psnr_db": 21.4291,
+                "complex_coh": 0.84868
+              },
+              "2026": {
+                "psnr_db": 21.1547,
+                "complex_coh": 0.85169
+              },
+              "3407": {
+                "psnr_db": 21.0831,
+                "complex_coh": 0.85038
+              }
+            }
+          },
+          "AOERL_L0": {
+            "psnr_mean": 17.3983,
+            "psnr_sd": 0.5167,
+            "coh_mean": 0.76832,
+            "coh_sd": 0.01576,
+            "seeds": {
+              "42": {
+                "psnr_db": 17.1352,
+                "complex_coh": 0.75655
+              },
+              "123": {
+                "psnr_db": 16.6556,
+                "complex_coh": 0.75006
+              },
+              "2025": {
+                "psnr_db": 18.1384,
+                "complex_coh": 0.78719
+              },
+              "2026": {
+                "psnr_db": 17.7874,
+                "complex_coh": 0.78715
+              },
+              "3407": {
+                "psnr_db": 17.275,
+                "complex_coh": 0.76064
+              }
+            }
+          },
+          "AOERL_L1": {
+            "psnr_mean": 16.1496,
+            "psnr_sd": 1.0445,
+            "coh_mean": 0.75495,
+            "coh_sd": 0.02038,
+            "seeds": {
+              "42": {
+                "psnr_db": 16.3565,
+                "complex_coh": 0.72804
+              },
+              "123": {
+                "psnr_db": 16.9701,
+                "complex_coh": 0.76097
+              },
+              "2025": {
+                "psnr_db": 15.3838,
+                "complex_coh": 0.74753
+              },
+              "2026": {
+                "psnr_db": 17.4537,
+                "complex_coh": 0.78986
+              },
+              "3407": {
+                "psnr_db": 14.5838,
+                "complex_coh": 0.74836
+              }
+            }
+          },
+          "AOERL_L2": {
+            "psnr_mean": 15.7001,
+            "psnr_sd": 0.748,
+            "coh_mean": 0.76985,
+            "coh_sd": 0.01455,
+            "seeds": {
+              "42": {
+                "psnr_db": 15.0372,
+                "complex_coh": 0.74996
+              },
+              "123": {
+                "psnr_db": 14.7888,
+                "complex_coh": 0.75808
+              },
+              "2025": {
+                "psnr_db": 16.6891,
+                "complex_coh": 0.79117
+              },
+              "2026": {
+                "psnr_db": 16.4277,
+                "complex_coh": 0.77784
+              },
+              "3407": {
+                "psnr_db": 15.5575,
+                "complex_coh": 0.77222
+              }
+            }
+          },
+          "AOERL_L3": {
+            "psnr_mean": 14.0615,
+            "psnr_sd": 0.9866,
+            "coh_mean": 0.74598,
+            "coh_sd": 0.01904,
+            "seeds": {
+              "42": {
+                "psnr_db": 13.3308,
+                "complex_coh": 0.72257
+              },
+              "123": {
+                "psnr_db": 14.957,
+                "complex_coh": 0.76796
+              },
+              "2025": {
+                "psnr_db": 14.0359,
+                "complex_coh": 0.74566
+              },
+              "2026": {
+                "psnr_db": 15.3186,
+                "complex_coh": 0.76658
+              },
+              "3407": {
+                "psnr_db": 12.6652,
+                "complex_coh": 0.7271
+              }
+            }
+          }
+        }
+      },
+      "elapsed_sec": 114.4
+    },
+    {
+      "contributor": "waterloo-muscle",
+      "subject_group": "Acq_p23",
+      "path": "waterloo-muscle/data/Acq_p23_Bicep_left_biceps_longitudinal_curled_minimal.hdf5",
+      "size_mb": 447.5,
+      "ok": true,
+      "eval": {
+        "n_tx_src": 5,
+        "n_tx_tgt": 15,
+        "n_el": 128,
+        "loc_src": 0.11063,
+        "loc_tgt": 0.10636,
+        "models": {
+          "C1_DAS": {
+            "psnr_mean": 20.4707,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.87747,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 20.4707,
+                "complex_coh": 0.87747
+              }
+            }
+          },
+          "C2_DMAS": {
+            "psnr_mean": 12.9305,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.72246,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 12.9305,
+                "complex_coh": 0.72246
+              }
+            }
+          },
+          "B0a_PooledFixedRFUNet": {
+            "psnr_mean": 16.6681,
+            "psnr_sd": 2.695,
+            "coh_mean": 0.51607,
+            "coh_sd": 0.16224,
+            "seeds": {
+              "42": {
+                "psnr_db": 16.8444,
+                "complex_coh": 0.27907
+              },
+              "123": {
+                "psnr_db": 20.3483,
+                "complex_coh": 0.70671
+              },
+              "2025": {
+                "psnr_db": 11.9666,
+                "complex_coh": 0.4846
+              },
+              "2026": {
+                "psnr_db": 17.4648,
+                "complex_coh": 0.42255
+              },
+              "3407": {
+                "psnr_db": 16.7165,
+                "complex_coh": 0.68741
+              }
+            }
+          },
+          "S1_FiLM2610": {
+            "psnr_mean": 23.9858,
+            "psnr_sd": 1.6827,
+            "coh_mean": 0.81441,
+            "coh_sd": 0.02071,
+            "seeds": {
+              "42": {
+                "psnr_db": 25.0378,
+                "complex_coh": 0.81951
+              },
+              "123": {
+                "psnr_db": 23.9377,
+                "complex_coh": 0.78399
+              },
+              "2025": {
+                "psnr_db": 25.62,
+                "complex_coh": 0.84747
+              },
+              "2026": {
+                "psnr_db": 24.5241,
+                "complex_coh": 0.81645
+              },
+              "3407": {
+                "psnr_db": 20.8095,
+                "complex_coh": 0.80464
+              }
+            }
+          },
+          "S2_IQJEPA2607": {
+            "psnr_mean": 20.47,
+            "psnr_sd": 0.0046,
+            "coh_mean": 0.87745,
+            "coh_sd": 3e-05,
+            "seeds": {
+              "42": {
+                "psnr_db": 20.4778,
+                "complex_coh": 0.87747
+              },
+              "123": {
+                "psnr_db": 20.4716,
+                "complex_coh": 0.87748
+              },
+              "2025": {
+                "psnr_db": 20.4684,
+                "complex_coh": 0.87743
+              },
+              "2026": {
+                "psnr_db": 20.4638,
+                "complex_coh": 0.87741
+              },
+              "3407": {
+                "psnr_db": 20.4685,
+                "complex_coh": 0.87745
+              }
+            }
+          },
+          "S3_RFInterp2609": {
+            "psnr_mean": 20.4764,
+            "psnr_sd": 0.0309,
+            "coh_mean": 0.87767,
+            "coh_sd": 0.00025,
+            "seeds": {
+              "42": {
+                "psnr_db": 20.5047,
+                "complex_coh": 0.87753
+              },
+              "123": {
+                "psnr_db": 20.4635,
+                "complex_coh": 0.87802
+              },
+              "2025": {
+                "psnr_db": 20.5177,
+                "complex_coh": 0.87793
+              },
+              "2026": {
+                "psnr_db": 20.4641,
+                "complex_coh": 0.87738
+              },
+              "3407": {
+                "psnr_db": 20.4321,
+                "complex_coh": 0.87752
+              }
+            }
+          },
+          "S5_BINN25": {
+            "psnr_mean": 22.1083,
+            "psnr_sd": 2.8413,
+            "coh_mean": 0.85748,
+            "coh_sd": 0.02438,
+            "seeds": {
+              "42": {
+                "psnr_db": 23.2504,
+                "complex_coh": 0.87886
+              },
+              "123": {
+                "psnr_db": 19.644,
+                "complex_coh": 0.87225
+              },
+              "2025": {
+                "psnr_db": 18.9307,
+                "complex_coh": 0.81094
+              },
+              "2026": {
+                "psnr_db": 26.8848,
+                "complex_coh": 0.86891
+              },
+              "3407": {
+                "psnr_db": 21.8314,
+                "complex_coh": 0.85646
+              }
+            }
+          },
+          "S6_ModGaborINR2510": {
+            "psnr_mean": 19.014,
+            "psnr_sd": 1.2096,
+            "coh_mean": 0.86905,
+            "coh_sd": 0.01625,
+            "seeds": {
+              "42": {
+                "psnr_db": 20.1263,
+                "complex_coh": 0.88768
+              },
+              "123": {
+                "psnr_db": 20.4033,
+                "complex_coh": 0.88598
+              },
+              "2025": {
+                "psnr_db": 17.3374,
+                "complex_coh": 0.84491
+              },
+              "2026": {
+                "psnr_db": 17.8957,
+                "complex_coh": 0.85899
+              },
+              "3407": {
+                "psnr_db": 19.3072,
+                "complex_coh": 0.8677
+              }
+            }
+          },
+          "S7_JointRFImgTCI25": {
+            "psnr_mean": 19.9368,
+            "psnr_sd": 0.1995,
+            "coh_mean": 0.88059,
+            "coh_sd": 0.00178,
+            "seeds": {
+              "42": {
+                "psnr_db": 20.2691,
+                "complex_coh": 0.88403
+              },
+              "123": {
+                "psnr_db": 19.7122,
+                "complex_coh": 0.87999
+              },
+              "2025": {
+                "psnr_db": 19.7572,
+                "complex_coh": 0.87898
+              },
+              "2026": {
+                "psnr_db": 20.0139,
+                "complex_coh": 0.88035
+              },
+              "3407": {
+                "psnr_db": 19.9314,
+                "complex_coh": 0.87959
+              }
+            }
+          },
+          "AOERL_L0": {
+            "psnr_mean": 17.4415,
+            "psnr_sd": 0.6359,
+            "coh_mean": 0.80002,
+            "coh_sd": 0.01649,
+            "seeds": {
+              "42": {
+                "psnr_db": 17.5266,
+                "complex_coh": 0.79079
+              },
+              "123": {
+                "psnr_db": 16.3496,
+                "complex_coh": 0.78193
+              },
+              "2025": {
+                "psnr_db": 17.9655,
+                "complex_coh": 0.81651
+              },
+              "2026": {
+                "psnr_db": 18.1472,
+                "complex_coh": 0.82298
+              },
+              "3407": {
+                "psnr_db": 17.2184,
+                "complex_coh": 0.78787
+              }
+            }
+          },
+          "AOERL_L1": {
+            "psnr_mean": 16.8475,
+            "psnr_sd": 0.7832,
+            "coh_mean": 0.79695,
+            "coh_sd": 0.02629,
+            "seeds": {
+              "42": {
+                "psnr_db": 16.0433,
+                "complex_coh": 0.7583
+              },
+              "123": {
+                "psnr_db": 17.0001,
+                "complex_coh": 0.80283
+              },
+              "2025": {
+                "psnr_db": 16.1248,
+                "complex_coh": 0.78225
+              },
+              "2026": {
+                "psnr_db": 18.2167,
+                "complex_coh": 0.83777
+              },
+              "3407": {
+                "psnr_db": 16.8528,
+                "complex_coh": 0.8036
+              }
+            }
+          },
+          "AOERL_L2": {
+            "psnr_mean": 16.3259,
+            "psnr_sd": 1.097,
+            "coh_mean": 0.81107,
+            "coh_sd": 0.02162,
+            "seeds": {
+              "42": {
+                "psnr_db": 14.8459,
+                "complex_coh": 0.77552
+              },
+              "123": {
+                "psnr_db": 15.6612,
+                "complex_coh": 0.83082
+              },
+              "2025": {
+                "psnr_db": 17.8215,
+                "complex_coh": 0.83606
+              },
+              "2026": {
+                "psnr_db": 17.3349,
+                "complex_coh": 0.80941
+              },
+              "3407": {
+                "psnr_db": 15.9659,
+                "complex_coh": 0.80352
+              }
+            }
+          },
+          "AOERL_L3": {
+            "psnr_mean": 14.5656,
+            "psnr_sd": 0.6473,
+            "coh_mean": 0.80375,
+            "coh_sd": 0.01668,
+            "seeds": {
+              "42": {
+                "psnr_db": 13.5174,
+                "complex_coh": 0.78336
+              },
+              "123": {
+                "psnr_db": 15.0585,
+                "complex_coh": 0.82473
+              },
+              "2025": {
+                "psnr_db": 14.448,
+                "complex_coh": 0.79234
+              },
+              "2026": {
+                "psnr_db": 15.4086,
+                "complex_coh": 0.82232
+              },
+              "3407": {
+                "psnr_db": 14.3957,
+                "complex_coh": 0.796
+              }
+            }
+          }
+        }
+      },
+      "elapsed_sec": 143.6
+    },
+    {
+      "contributor": "waterloo-muscle",
+      "subject_group": "Acq_p24",
+      "path": "waterloo-muscle/data/Acq_p24_Bicep_left_biceps_longitudinal_curled_minimal.hdf5",
+      "size_mb": 410.44,
+      "ok": true,
+      "eval": {
+        "n_tx_src": 5,
+        "n_tx_tgt": 15,
+        "n_el": 128,
+        "loc_src": 0.09674,
+        "loc_tgt": 0.07461,
+        "models": {
+          "C1_DAS": {
+            "psnr_mean": 18.254,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.6909,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.254,
+                "complex_coh": 0.6909
+              }
+            }
+          },
+          "C2_DMAS": {
+            "psnr_mean": 10.5766,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.4749,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 10.5766,
+                "complex_coh": 0.4749
+              }
+            }
+          },
+          "B0a_PooledFixedRFUNet": {
+            "psnr_mean": 13.199,
+            "psnr_sd": 3.065,
+            "coh_mean": 0.09065,
+            "coh_sd": 0.02027,
+            "seeds": {
+              "42": {
+                "psnr_db": 15.6137,
+                "complex_coh": 0.0941
+              },
+              "123": {
+                "psnr_db": 12.0573,
+                "complex_coh": 0.12515
+              },
+              "2025": {
+                "psnr_db": 17.3665,
+                "complex_coh": 0.09196
+              },
+              "2026": {
+                "psnr_db": 12.4368,
+                "complex_coh": 0.07733
+              },
+              "3407": {
+                "psnr_db": 8.5207,
+                "complex_coh": 0.06471
+              }
+            }
+          },
+          "S1_FiLM2610": {
+            "psnr_mean": 16.7543,
+            "psnr_sd": 1.3245,
+            "coh_mean": 0.48307,
+            "coh_sd": 0.02158,
+            "seeds": {
+              "42": {
+                "psnr_db": 17.2002,
+                "complex_coh": 0.49757
+              },
+              "123": {
+                "psnr_db": 18.3679,
+                "complex_coh": 0.466
+              },
+              "2025": {
+                "psnr_db": 17.7499,
+                "complex_coh": 0.48988
+              },
+              "2026": {
+                "psnr_db": 15.6207,
+                "complex_coh": 0.5107
+              },
+              "3407": {
+                "psnr_db": 14.8325,
+                "complex_coh": 0.45118
+              }
+            }
+          },
+          "S2_IQJEPA2607": {
+            "psnr_mean": 18.2375,
+            "psnr_sd": 0.0339,
+            "coh_mean": 0.69045,
+            "coh_sd": 0.00091,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.2541,
+                "complex_coh": 0.6909
+              },
+              "123": {
+                "psnr_db": 18.254,
+                "complex_coh": 0.6909
+              },
+              "2025": {
+                "psnr_db": 18.254,
+                "complex_coh": 0.69091
+              },
+              "2026": {
+                "psnr_db": 18.1697,
+                "complex_coh": 0.68862
+              },
+              "3407": {
+                "psnr_db": 18.256,
+                "complex_coh": 0.69091
+              }
+            }
+          },
+          "S3_RFInterp2609": {
+            "psnr_mean": 18.2611,
+            "psnr_sd": 0.0175,
+            "coh_mean": 0.69086,
+            "coh_sd": 0.0003,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.2664,
+                "complex_coh": 0.69083
+              },
+              "123": {
+                "psnr_db": 18.2299,
+                "complex_coh": 0.69045
+              },
+              "2025": {
+                "psnr_db": 18.2833,
+                "complex_coh": 0.69132
+              },
+              "2026": {
+                "psnr_db": 18.2596,
+                "complex_coh": 0.69067
+              },
+              "3407": {
+                "psnr_db": 18.2665,
+                "complex_coh": 0.69102
+              }
+            }
+          },
+          "S5_BINN25": {
+            "psnr_mean": 17.9588,
+            "psnr_sd": 0.7657,
+            "coh_mean": 0.66632,
+            "coh_sd": 0.00373,
+            "seeds": {
+              "42": {
+                "psnr_db": 17.355,
+                "complex_coh": 0.67159
+              },
+              "123": {
+                "psnr_db": 18.3412,
+                "complex_coh": 0.66812
+              },
+              "2025": {
+                "psnr_db": 18.8964,
+                "complex_coh": 0.66674
+              },
+              "2026": {
+                "psnr_db": 18.4022,
+                "complex_coh": 0.66031
+              },
+              "3407": {
+                "psnr_db": 16.799,
+                "complex_coh": 0.66483
+              }
+            }
+          },
+          "S6_ModGaborINR2510": {
+            "psnr_mean": 18.6576,
+            "psnr_sd": 0.1973,
+            "coh_mean": 0.69004,
+            "coh_sd": 0.00095,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.389,
+                "complex_coh": 0.689
+              },
+              "123": {
+                "psnr_db": 18.5414,
+                "complex_coh": 0.69045
+              },
+              "2025": {
+                "psnr_db": 18.5868,
+                "complex_coh": 0.68891
+              },
+              "2026": {
+                "psnr_db": 18.8717,
+                "complex_coh": 0.69044
+              },
+              "3407": {
+                "psnr_db": 18.8989,
+                "complex_coh": 0.6914
+              }
+            }
+          },
+          "S7_JointRFImgTCI25": {
+            "psnr_mean": 17.6356,
+            "psnr_sd": 0.0382,
+            "coh_mean": 0.69203,
+            "coh_sd": 0.00047,
+            "seeds": {
+              "42": {
+                "psnr_db": 17.6701,
+                "complex_coh": 0.69204
+              },
+              "123": {
+                "psnr_db": 17.6294,
+                "complex_coh": 0.6913
+              },
+              "2025": {
+                "psnr_db": 17.6039,
+                "complex_coh": 0.6925
+              },
+              "2026": {
+                "psnr_db": 17.5871,
+                "complex_coh": 0.69173
+              },
+              "3407": {
+                "psnr_db": 17.6876,
+                "complex_coh": 0.69255
+              }
+            }
+          },
+          "AOERL_L0": {
+            "psnr_mean": 18.0121,
+            "psnr_sd": 0.0675,
+            "coh_mean": 0.66457,
+            "coh_sd": 0.00516,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.0223,
+                "complex_coh": 0.66315
+              },
+              "123": {
+                "psnr_db": 17.9577,
+                "complex_coh": 0.66227
+              },
+              "2025": {
+                "psnr_db": 18.135,
+                "complex_coh": 0.67045
+              },
+              "2026": {
+                "psnr_db": 18.0007,
+                "complex_coh": 0.67015
+              },
+              "3407": {
+                "psnr_db": 17.9451,
+                "complex_coh": 0.65683
+              }
+            }
+          },
+          "AOERL_L1": {
+            "psnr_mean": 17.9083,
+            "psnr_sd": 0.0962,
+            "coh_mean": 0.65938,
+            "coh_sd": 0.00342,
+            "seeds": {
+              "42": {
+                "psnr_db": 17.9348,
+                "complex_coh": 0.65752
+              },
+              "123": {
+                "psnr_db": 17.9757,
+                "complex_coh": 0.66076
+              },
+              "2025": {
+                "psnr_db": 17.7422,
+                "complex_coh": 0.6543
+              },
+              "2026": {
+                "psnr_db": 17.8706,
+                "complex_coh": 0.66458
+              },
+              "3407": {
+                "psnr_db": 18.0181,
+                "complex_coh": 0.65974
+              }
+            }
+          },
+          "AOERL_L2": {
+            "psnr_mean": 18.0331,
+            "psnr_sd": 0.218,
+            "coh_mean": 0.66276,
+            "coh_sd": 0.00414,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.0816,
+                "complex_coh": 0.66387
+              },
+              "123": {
+                "psnr_db": 17.7993,
+                "complex_coh": 0.6619
+              },
+              "2025": {
+                "psnr_db": 18.3103,
+                "complex_coh": 0.67007
+              },
+              "2026": {
+                "psnr_db": 17.7642,
+                "complex_coh": 0.65813
+              },
+              "3407": {
+                "psnr_db": 18.2102,
+                "complex_coh": 0.6598
+              }
+            }
+          },
+          "AOERL_L3": {
+            "psnr_mean": 18.2567,
+            "psnr_sd": 0.2522,
+            "coh_mean": 0.66745,
+            "coh_sd": 0.00237,
+            "seeds": {
+              "42": {
+                "psnr_db": 17.9525,
+                "complex_coh": 0.66729
+              },
+              "123": {
+                "psnr_db": 18.7102,
+                "complex_coh": 0.66552
+              },
+              "2025": {
+                "psnr_db": 18.2968,
+                "complex_coh": 0.67111
+              },
+              "2026": {
+                "psnr_db": 18.1726,
+                "complex_coh": 0.66446
+              },
+              "3407": {
+                "psnr_db": 18.1516,
+                "complex_coh": 0.66887
+              }
+            }
+          }
+        }
+      },
+      "elapsed_sec": 228.0
+    },
+    {
+      "contributor": "waterloo-muscle",
+      "subject_group": "Acq_p30",
+      "path": "waterloo-muscle/data/Acq_p30_Bicep_left_biceps_longitudinal_curled_minimal.hdf5",
+      "size_mb": 459.19,
+      "ok": true,
+      "eval": {
+        "n_tx_src": 5,
+        "n_tx_tgt": 15,
+        "n_el": 128,
+        "loc_src": 0.05513,
+        "loc_tgt": 0.03638,
+        "models": {
+          "C1_DAS": {
+            "psnr_mean": 23.0388,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.67311,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 23.0388,
+                "complex_coh": 0.67311
+              }
+            }
+          },
+          "C2_DMAS": {
+            "psnr_mean": 12.2192,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.52686,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 12.2192,
+                "complex_coh": 0.52686
+              }
+            }
+          },
+          "B0a_PooledFixedRFUNet": {
+            "psnr_mean": 14.4646,
+            "psnr_sd": 3.1987,
+            "coh_mean": 0.26923,
+            "coh_sd": 0.09867,
+            "seeds": {
+              "42": {
+                "psnr_db": 17.7934,
+                "complex_coh": 0.16064
+              },
+              "123": {
+                "psnr_db": 13.4948,
+                "complex_coh": 0.36436
+              },
+              "2025": {
+                "psnr_db": 18.6076,
+                "complex_coh": 0.32155
+              },
+              "2026": {
+                "psnr_db": 10.5677,
+                "complex_coh": 0.13947
+              },
+              "3407": {
+                "psnr_db": 11.8595,
+                "complex_coh": 0.3601
+              }
+            }
+          },
+          "S1_FiLM2610": {
+            "psnr_mean": 20.3864,
+            "psnr_sd": 0.5776,
+            "coh_mean": 0.50949,
+            "coh_sd": 0.03315,
+            "seeds": {
+              "42": {
+                "psnr_db": 20.6296,
+                "complex_coh": 0.4603
+              },
+              "123": {
+                "psnr_db": 20.5991,
+                "complex_coh": 0.51989
+              },
+              "2025": {
+                "psnr_db": 21.0141,
+                "complex_coh": 0.54206
+              },
+              "2026": {
+                "psnr_db": 20.3842,
+                "complex_coh": 0.54329
+              },
+              "3407": {
+                "psnr_db": 19.3048,
+                "complex_coh": 0.48189
+              }
+            }
+          },
+          "S2_IQJEPA2607": {
+            "psnr_mean": 23.0344,
+            "psnr_sd": 0.0033,
+            "coh_mean": 0.67294,
+            "coh_sd": 0.00032,
+            "seeds": {
+              "42": {
+                "psnr_db": 23.0306,
+                "complex_coh": 0.67314
+              },
+              "123": {
+                "psnr_db": 23.0311,
+                "complex_coh": 0.67231
+              },
+              "2025": {
+                "psnr_db": 23.0387,
+                "complex_coh": 0.67311
+              },
+              "2026": {
+                "psnr_db": 23.034,
+                "complex_coh": 0.67305
+              },
+              "3407": {
+                "psnr_db": 23.0378,
+                "complex_coh": 0.6731
+              }
+            }
+          },
+          "S3_RFInterp2609": {
+            "psnr_mean": 23.0307,
+            "psnr_sd": 0.0124,
+            "coh_mean": 0.67327,
+            "coh_sd": 0.00024,
+            "seeds": {
+              "42": {
+                "psnr_db": 23.0231,
+                "complex_coh": 0.67322
+              },
+              "123": {
+                "psnr_db": 23.0461,
+                "complex_coh": 0.6736
+              },
+              "2025": {
+                "psnr_db": 23.0454,
+                "complex_coh": 0.67327
+              },
+              "2026": {
+                "psnr_db": 23.0191,
+                "complex_coh": 0.67288
+              },
+              "3407": {
+                "psnr_db": 23.0197,
+                "complex_coh": 0.67338
+              }
+            }
+          },
+          "S5_BINN25": {
+            "psnr_mean": 22.0674,
+            "psnr_sd": 0.4974,
+            "coh_mean": 0.59588,
+            "coh_sd": 0.0259,
+            "seeds": {
+              "42": {
+                "psnr_db": 22.809,
+                "complex_coh": 0.62899
+              },
+              "123": {
+                "psnr_db": 22.3788,
+                "complex_coh": 0.62515
+              },
+              "2025": {
+                "psnr_db": 21.9474,
+                "complex_coh": 0.56707
+              },
+              "2026": {
+                "psnr_db": 21.8655,
+                "complex_coh": 0.58103
+              },
+              "3407": {
+                "psnr_db": 21.3362,
+                "complex_coh": 0.57714
+              }
+            }
+          },
+          "S6_ModGaborINR2510": {
+            "psnr_mean": 22.1373,
+            "psnr_sd": 0.8091,
+            "coh_mean": 0.67194,
+            "coh_sd": 0.00622,
+            "seeds": {
+              "42": {
+                "psnr_db": 23.0327,
+                "complex_coh": 0.68027
+              },
+              "123": {
+                "psnr_db": 22.5655,
+                "complex_coh": 0.67393
+              },
+              "2025": {
+                "psnr_db": 22.359,
+                "complex_coh": 0.67413
+              },
+              "2026": {
+                "psnr_db": 20.6418,
+                "complex_coh": 0.66139
+              },
+              "3407": {
+                "psnr_db": 22.0877,
+                "complex_coh": 0.66998
+              }
+            }
+          },
+          "S7_JointRFImgTCI25": {
+            "psnr_mean": 23.1624,
+            "psnr_sd": 0.0466,
+            "coh_mean": 0.68374,
+            "coh_sd": 0.00084,
+            "seeds": {
+              "42": {
+                "psnr_db": 23.1832,
+                "complex_coh": 0.68398
+              },
+              "123": {
+                "psnr_db": 23.0998,
+                "complex_coh": 0.68397
+              },
+              "2025": {
+                "psnr_db": 23.1654,
+                "complex_coh": 0.68289
+              },
+              "2026": {
+                "psnr_db": 23.2355,
+                "complex_coh": 0.68508
+              },
+              "3407": {
+                "psnr_db": 23.1281,
+                "complex_coh": 0.68277
+              }
+            }
+          },
+          "AOERL_L0": {
+            "psnr_mean": 23.4535,
+            "psnr_sd": 0.2309,
+            "coh_mean": 0.64389,
+            "coh_sd": 0.00868,
+            "seeds": {
+              "42": {
+                "psnr_db": 23.1361,
+                "complex_coh": 0.64267
+              },
+              "123": {
+                "psnr_db": 23.6929,
+                "complex_coh": 0.63825
+              },
+              "2025": {
+                "psnr_db": 23.6695,
+                "complex_coh": 0.65427
+              },
+              "2026": {
+                "psnr_db": 23.5464,
+                "complex_coh": 0.65285
+              },
+              "3407": {
+                "psnr_db": 23.2228,
+                "complex_coh": 0.63141
+              }
+            }
+          },
+          "AOERL_L1": {
+            "psnr_mean": 23.4788,
+            "psnr_sd": 0.3311,
+            "coh_mean": 0.64055,
+            "coh_sd": 0.01172,
+            "seeds": {
+              "42": {
+                "psnr_db": 23.6586,
+                "complex_coh": 0.62495
+              },
+              "123": {
+                "psnr_db": 23.8846,
+                "complex_coh": 0.63694
+              },
+              "2025": {
+                "psnr_db": 23.591,
+                "complex_coh": 0.63299
+              },
+              "2026": {
+                "psnr_db": 23.3478,
+                "complex_coh": 0.65665
+              },
+              "3407": {
+                "psnr_db": 22.912,
+                "complex_coh": 0.65121
+              }
+            }
+          },
+          "AOERL_L2": {
+            "psnr_mean": 21.2033,
+            "psnr_sd": 0.8174,
+            "coh_mean": 0.64107,
+            "coh_sd": 0.00425,
+            "seeds": {
+              "42": {
+                "psnr_db": 20.5801,
+                "complex_coh": 0.63863
+              },
+              "123": {
+                "psnr_db": 20.6527,
+                "complex_coh": 0.64153
+              },
+              "2025": {
+                "psnr_db": 22.688,
+                "complex_coh": 0.64844
+              },
+              "2026": {
+                "psnr_db": 21.493,
+                "complex_coh": 0.63561
+              },
+              "3407": {
+                "psnr_db": 20.6025,
+                "complex_coh": 0.64113
+              }
+            }
+          },
+          "AOERL_L3": {
+            "psnr_mean": 21.8211,
+            "psnr_sd": 0.7672,
+            "coh_mean": 0.64845,
+            "coh_sd": 0.00487,
+            "seeds": {
+              "42": {
+                "psnr_db": 21.0244,
+                "complex_coh": 0.64322
+              },
+              "123": {
+                "psnr_db": 23.0724,
+                "complex_coh": 0.65433
+              },
+              "2025": {
+                "psnr_db": 21.3679,
+                "complex_coh": 0.64551
+              },
+              "2026": {
+                "psnr_db": 21.302,
+                "complex_coh": 0.64484
+              },
+              "3407": {
+                "psnr_db": 22.3386,
+                "complex_coh": 0.65436
+              }
+            }
+          }
+        }
+      },
+      "elapsed_sec": 300.1
+    },
+    {
+      "contributor": "waterloo-muscle",
+      "subject_group": "Acq_p32",
+      "path": "waterloo-muscle/data/Acq_p32_Bicep_left_biceps_longitudinal_curled_minimal.hdf5",
+      "size_mb": 449.5,
+      "ok": true,
+      "eval": {
+        "n_tx_src": 5,
+        "n_tx_tgt": 15,
+        "n_el": 128,
+        "loc_src": 0.05815,
+        "loc_tgt": 0.00402,
+        "models": {
+          "C1_DAS": {
+            "psnr_mean": 23.0607,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.69537,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 23.0607,
+                "complex_coh": 0.69537
+              }
+            }
+          },
+          "C2_DMAS": {
+            "psnr_mean": 12.2952,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.55585,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 12.2952,
+                "complex_coh": 0.55585
+              }
+            }
+          },
+          "B0a_PooledFixedRFUNet": {
+            "psnr_mean": 14.7973,
+            "psnr_sd": 3.0719,
+            "coh_mean": 0.31054,
+            "coh_sd": 0.08635,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.7171,
+                "complex_coh": 0.1914
+              },
+              "123": {
+                "psnr_db": 13.6831,
+                "complex_coh": 0.39811
+              },
+              "2025": {
+                "psnr_db": 18.1791,
+                "complex_coh": 0.35071
+              },
+              "2026": {
+                "psnr_db": 11.7114,
+                "complex_coh": 0.22326
+              },
+              "3407": {
+                "psnr_db": 11.696,
+                "complex_coh": 0.3892
+              }
+            }
+          },
+          "S1_FiLM2610": {
+            "psnr_mean": 21.1437,
+            "psnr_sd": 1.0194,
+            "coh_mean": 0.54826,
+            "coh_sd": 0.03048,
+            "seeds": {
+              "42": {
+                "psnr_db": 21.0135,
+                "complex_coh": 0.51389
+              },
+              "123": {
+                "psnr_db": 21.9387,
+                "complex_coh": 0.56898
+              },
+              "2025": {
+                "psnr_db": 21.6527,
+                "complex_coh": 0.57785
+              },
+              "2026": {
+                "psnr_db": 21.8983,
+                "complex_coh": 0.57217
+              },
+              "3407": {
+                "psnr_db": 19.2155,
+                "complex_coh": 0.50843
+              }
+            }
+          },
+          "S2_IQJEPA2607": {
+            "psnr_mean": 23.0589,
+            "psnr_sd": 0.008,
+            "coh_mean": 0.69535,
+            "coh_sd": 3e-05,
+            "seeds": {
+              "42": {
+                "psnr_db": 23.0715,
+                "complex_coh": 0.69538
+              },
+              "123": {
+                "psnr_db": 23.0607,
+                "complex_coh": 0.69537
+              },
+              "2025": {
+                "psnr_db": 23.0586,
+                "complex_coh": 0.69538
+              },
+              "2026": {
+                "psnr_db": 23.0463,
+                "complex_coh": 0.6953
+              },
+              "3407": {
+                "psnr_db": 23.0575,
+                "complex_coh": 0.69535
+              }
+            }
+          },
+          "S3_RFInterp2609": {
+            "psnr_mean": 23.0788,
+            "psnr_sd": 0.0182,
+            "coh_mean": 0.69563,
+            "coh_sd": 0.00024,
+            "seeds": {
+              "42": {
+                "psnr_db": 23.0608,
+                "complex_coh": 0.69552
+              },
+              "123": {
+                "psnr_db": 23.1084,
+                "complex_coh": 0.69598
+              },
+              "2025": {
+                "psnr_db": 23.0911,
+                "complex_coh": 0.6958
+              },
+              "2026": {
+                "psnr_db": 23.0693,
+                "complex_coh": 0.69529
+              },
+              "3407": {
+                "psnr_db": 23.0643,
+                "complex_coh": 0.69554
+              }
+            }
+          },
+          "S5_BINN25": {
+            "psnr_mean": 21.2749,
+            "psnr_sd": 0.7373,
+            "coh_mean": 0.61315,
+            "coh_sd": 0.02153,
+            "seeds": {
+              "42": {
+                "psnr_db": 21.2878,
+                "complex_coh": 0.64428
+              },
+              "123": {
+                "psnr_db": 20.1156,
+                "complex_coh": 0.62
+              },
+              "2025": {
+                "psnr_db": 21.3301,
+                "complex_coh": 0.58347
+              },
+              "2026": {
+                "psnr_db": 22.4432,
+                "complex_coh": 0.62289
+              },
+              "3407": {
+                "psnr_db": 21.1978,
+                "complex_coh": 0.5951
+              }
+            }
+          },
+          "S6_ModGaborINR2510": {
+            "psnr_mean": 20.7461,
+            "psnr_sd": 1.0547,
+            "coh_mean": 0.69323,
+            "coh_sd": 0.00818,
+            "seeds": {
+              "42": {
+                "psnr_db": 21.9211,
+                "complex_coh": 0.70411
+              },
+              "123": {
+                "psnr_db": 21.713,
+                "complex_coh": 0.69639
+              },
+              "2025": {
+                "psnr_db": 19.9084,
+                "complex_coh": 0.69704
+              },
+              "2026": {
+                "psnr_db": 19.1737,
+                "complex_coh": 0.68028
+              },
+              "3407": {
+                "psnr_db": 21.0142,
+                "complex_coh": 0.68832
+              }
+            }
+          },
+          "S7_JointRFImgTCI25": {
+            "psnr_mean": 24.2526,
+            "psnr_sd": 0.1335,
+            "coh_mean": 0.70121,
+            "coh_sd": 0.00082,
+            "seeds": {
+              "42": {
+                "psnr_db": 24.4432,
+                "complex_coh": 0.70214
+              },
+              "123": {
+                "psnr_db": 24.2795,
+                "complex_coh": 0.70143
+              },
+              "2025": {
+                "psnr_db": 24.0309,
+                "complex_coh": 0.69985
+              },
+              "2026": {
+                "psnr_db": 24.2165,
+                "complex_coh": 0.70186
+              },
+              "3407": {
+                "psnr_db": 24.2928,
+                "complex_coh": 0.70078
+              }
+            }
+          },
+          "AOERL_L0": {
+            "psnr_mean": 22.4604,
+            "psnr_sd": 0.2405,
+            "coh_mean": 0.66119,
+            "coh_sd": 0.01148,
+            "seeds": {
+              "42": {
+                "psnr_db": 22.0528,
+                "complex_coh": 0.65902
+              },
+              "123": {
+                "psnr_db": 22.3865,
+                "complex_coh": 0.65633
+              },
+              "2025": {
+                "psnr_db": 22.7265,
+                "complex_coh": 0.67243
+              },
+              "2026": {
+                "psnr_db": 22.677,
+                "complex_coh": 0.67482
+              },
+              "3407": {
+                "psnr_db": 22.4591,
+                "complex_coh": 0.64335
+              }
+            }
+          },
+          "AOERL_L1": {
+            "psnr_mean": 22.227,
+            "psnr_sd": 0.574,
+            "coh_mean": 0.66001,
+            "coh_sd": 0.00999,
+            "seeds": {
+              "42": {
+                "psnr_db": 22.6108,
+                "complex_coh": 0.64555
+              },
+              "123": {
+                "psnr_db": 22.5039,
+                "complex_coh": 0.65775
+              },
+              "2025": {
+                "psnr_db": 22.3865,
+                "complex_coh": 0.65464
+              },
+              "2026": {
+                "psnr_db": 22.5455,
+                "complex_coh": 0.67345
+              },
+              "3407": {
+                "psnr_db": 21.0882,
+                "complex_coh": 0.66867
+              }
+            }
+          },
+          "AOERL_L2": {
+            "psnr_mean": 19.6982,
+            "psnr_sd": 0.8759,
+            "coh_mean": 0.67033,
+            "coh_sd": 0.00546,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.5817,
+                "complex_coh": 0.66915
+              },
+              "123": {
+                "psnr_db": 18.7836,
+                "complex_coh": 0.66329
+              },
+              "2025": {
+                "psnr_db": 20.6406,
+                "complex_coh": 0.67991
+              },
+              "2026": {
+                "psnr_db": 20.6112,
+                "complex_coh": 0.67126
+              },
+              "3407": {
+                "psnr_db": 19.8739,
+                "complex_coh": 0.66802
+              }
+            }
+          },
+          "AOERL_L3": {
+            "psnr_mean": 19.6869,
+            "psnr_sd": 0.7414,
+            "coh_mean": 0.67266,
+            "coh_sd": 0.00273,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.6543,
+                "complex_coh": 0.66921
+              },
+              "123": {
+                "psnr_db": 20.7157,
+                "complex_coh": 0.67697
+              },
+              "2025": {
+                "psnr_db": 19.1808,
+                "complex_coh": 0.67029
+              },
+              "2026": {
+                "psnr_db": 20.2865,
+                "complex_coh": 0.67358
+              },
+              "3407": {
+                "psnr_db": 19.5971,
+                "complex_coh": 0.67325
+              }
+            }
+          }
+        }
+      },
+      "elapsed_sec": 109.0
+    },
+    {
+      "contributor": "waterloo-muscle",
+      "subject_group": "Acq_p35",
+      "path": "waterloo-muscle/data/Acq_p35_Bicep_left_biceps_longitudinal_curled_minimal.hdf5",
+      "size_mb": 416.0,
+      "ok": true,
+      "eval": {
+        "n_tx_src": 5,
+        "n_tx_tgt": 15,
+        "n_el": 128,
+        "loc_src": 0.12324,
+        "loc_tgt": 0.09727,
+        "models": {
+          "C1_DAS": {
+            "psnr_mean": 18.2958,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.58052,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.2958,
+                "complex_coh": 0.58052
+              }
+            }
+          },
+          "C2_DMAS": {
+            "psnr_mean": 9.2948,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.46687,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 9.2948,
+                "complex_coh": 0.46687
+              }
+            }
+          },
+          "B0a_PooledFixedRFUNet": {
+            "psnr_mean": 10.7196,
+            "psnr_sd": 2.2897,
+            "coh_mean": 0.04069,
+            "coh_sd": 0.00596,
+            "seeds": {
+              "42": {
+                "psnr_db": 12.2876,
+                "complex_coh": 0.03285
+              },
+              "123": {
+                "psnr_db": 8.604,
+                "complex_coh": 0.05135
+              },
+              "2025": {
+                "psnr_db": 13.9667,
+                "complex_coh": 0.03951
+              },
+              "2026": {
+                "psnr_db": 10.9657,
+                "complex_coh": 0.03963
+              },
+              "3407": {
+                "psnr_db": 7.7743,
+                "complex_coh": 0.04012
+              }
+            }
+          },
+          "S1_FiLM2610": {
+            "psnr_mean": 15.6367,
+            "psnr_sd": 1.3443,
+            "coh_mean": 0.38418,
+            "coh_sd": 0.03813,
+            "seeds": {
+              "42": {
+                "psnr_db": 14.2157,
+                "complex_coh": 0.37985
+              },
+              "123": {
+                "psnr_db": 16.3946,
+                "complex_coh": 0.41451
+              },
+              "2025": {
+                "psnr_db": 15.5878,
+                "complex_coh": 0.39086
+              },
+              "2026": {
+                "psnr_db": 17.7515,
+                "complex_coh": 0.42147
+              },
+              "3407": {
+                "psnr_db": 14.234,
+                "complex_coh": 0.31421
+              }
+            }
+          },
+          "S2_IQJEPA2607": {
+            "psnr_mean": 18.2976,
+            "psnr_sd": 0.006,
+            "coh_mean": 0.58052,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.2897,
+                "complex_coh": 0.58052
+              },
+              "123": {
+                "psnr_db": 18.2967,
+                "complex_coh": 0.58052
+              },
+              "2025": {
+                "psnr_db": 18.296,
+                "complex_coh": 0.58052
+              },
+              "2026": {
+                "psnr_db": 18.3083,
+                "complex_coh": 0.58052
+              },
+              "3407": {
+                "psnr_db": 18.2974,
+                "complex_coh": 0.58053
+              }
+            }
+          },
+          "S3_RFInterp2609": {
+            "psnr_mean": 18.2896,
+            "psnr_sd": 0.0148,
+            "coh_mean": 0.58054,
+            "coh_sd": 0.00037,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.27,
+                "complex_coh": 0.58047
+              },
+              "123": {
+                "psnr_db": 18.2949,
+                "complex_coh": 0.58115
+              },
+              "2025": {
+                "psnr_db": 18.2828,
+                "complex_coh": 0.58009
+              },
+              "2026": {
+                "psnr_db": 18.3144,
+                "complex_coh": 0.58072
+              },
+              "3407": {
+                "psnr_db": 18.286,
+                "complex_coh": 0.58028
+              }
+            }
+          },
+          "S5_BINN25": {
+            "psnr_mean": 17.1354,
+            "psnr_sd": 1.2515,
+            "coh_mean": 0.476,
+            "coh_sd": 0.00896,
+            "seeds": {
+              "42": {
+                "psnr_db": 16.0958,
+                "complex_coh": 0.47569
+              },
+              "123": {
+                "psnr_db": 15.4243,
+                "complex_coh": 0.48068
+              },
+              "2025": {
+                "psnr_db": 17.1219,
+                "complex_coh": 0.47934
+              },
+              "2026": {
+                "psnr_db": 18.548,
+                "complex_coh": 0.48514
+              },
+              "3407": {
+                "psnr_db": 18.487,
+                "complex_coh": 0.45914
+              }
+            }
+          },
+          "S6_ModGaborINR2510": {
+            "psnr_mean": 18.1091,
+            "psnr_sd": 0.1406,
+            "coh_mean": 0.57814,
+            "coh_sd": 0.00148,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.0466,
+                "complex_coh": 0.57899
+              },
+              "123": {
+                "psnr_db": 18.2825,
+                "complex_coh": 0.5798
+              },
+              "2025": {
+                "psnr_db": 18.2727,
+                "complex_coh": 0.57919
+              },
+              "2026": {
+                "psnr_db": 17.9578,
+                "complex_coh": 0.57613
+              },
+              "3407": {
+                "psnr_db": 17.9857,
+                "complex_coh": 0.57662
+              }
+            }
+          },
+          "S7_JointRFImgTCI25": {
+            "psnr_mean": 18.3644,
+            "psnr_sd": 0.0316,
+            "coh_mean": 0.57894,
+            "coh_sd": 0.00093,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.3896,
+                "complex_coh": 0.57951
+              },
+              "123": {
+                "psnr_db": 18.3804,
+                "complex_coh": 0.57713
+              },
+              "2025": {
+                "psnr_db": 18.3488,
+                "complex_coh": 0.57941
+              },
+              "2026": {
+                "psnr_db": 18.3935,
+                "complex_coh": 0.57966
+              },
+              "3407": {
+                "psnr_db": 18.3097,
+                "complex_coh": 0.57897
+              }
+            }
+          },
+          "AOERL_L0": {
+            "psnr_mean": 18.4361,
+            "psnr_sd": 0.0433,
+            "coh_mean": 0.54543,
+            "coh_sd": 0.00949,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.4503,
+                "complex_coh": 0.54425
+              },
+              "123": {
+                "psnr_db": 18.3694,
+                "complex_coh": 0.5461
+              },
+              "2025": {
+                "psnr_db": 18.4112,
+                "complex_coh": 0.54372
+              },
+              "2026": {
+                "psnr_db": 18.4516,
+                "complex_coh": 0.56143
+              },
+              "3407": {
+                "psnr_db": 18.4981,
+                "complex_coh": 0.53165
+              }
+            }
+          },
+          "AOERL_L1": {
+            "psnr_mean": 18.3336,
+            "psnr_sd": 0.1658,
+            "coh_mean": 0.53866,
+            "coh_sd": 0.01057,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.4499,
+                "complex_coh": 0.53174
+              },
+              "123": {
+                "psnr_db": 18.0137,
+                "complex_coh": 0.5313
+              },
+              "2025": {
+                "psnr_db": 18.4429,
+                "complex_coh": 0.54105
+              },
+              "2026": {
+                "psnr_db": 18.4316,
+                "complex_coh": 0.5584
+              },
+              "3407": {
+                "psnr_db": 18.3296,
+                "complex_coh": 0.53084
+              }
+            }
+          },
+          "AOERL_L2": {
+            "psnr_mean": 18.228,
+            "psnr_sd": 0.2315,
+            "coh_mean": 0.5389,
+            "coh_sd": 0.00775,
+            "seeds": {
+              "42": {
+                "psnr_db": 17.8528,
+                "complex_coh": 0.53422
+              },
+              "123": {
+                "psnr_db": 18.1273,
+                "complex_coh": 0.53874
+              },
+              "2025": {
+                "psnr_db": 18.538,
+                "complex_coh": 0.55393
+              },
+              "2026": {
+                "psnr_db": 18.2506,
+                "complex_coh": 0.53336
+              },
+              "3407": {
+                "psnr_db": 18.3711,
+                "complex_coh": 0.53425
+              }
+            }
+          },
+          "AOERL_L3": {
+            "psnr_mean": 18.3965,
+            "psnr_sd": 0.2465,
+            "coh_mean": 0.5496,
+            "coh_sd": 0.00363,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.0904,
+                "complex_coh": 0.553
+              },
+              "123": {
+                "psnr_db": 18.6514,
+                "complex_coh": 0.54998
+              },
+              "2025": {
+                "psnr_db": 18.4267,
+                "complex_coh": 0.55315
+              },
+              "2026": {
+                "psnr_db": 18.1386,
+                "complex_coh": 0.54321
+              },
+              "3407": {
+                "psnr_db": 18.6755,
+                "complex_coh": 0.54869
+              }
+            }
+          }
+        }
+      },
+      "elapsed_sec": 156.1
+    },
+    {
+      "contributor": "waterloo-muscle",
+      "subject_group": "Acq_p39",
+      "path": "waterloo-muscle/data/Acq_p39_Bicep_left_biceps_longitudinal_curled_minimal.hdf5",
+      "size_mb": 446.5,
+      "ok": true,
+      "eval": {
+        "n_tx_src": 5,
+        "n_tx_tgt": 15,
+        "n_el": 128,
+        "loc_src": 0.08197,
+        "loc_tgt": 0.06089,
+        "models": {
+          "C1_DAS": {
+            "psnr_mean": 24.307,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.80488,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 24.307,
+                "complex_coh": 0.80488
+              }
+            }
+          },
+          "C2_DMAS": {
+            "psnr_mean": 13.5664,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.6649,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 13.5664,
+                "complex_coh": 0.6649
+              }
+            }
+          },
+          "B0a_PooledFixedRFUNet": {
+            "psnr_mean": 16.1454,
+            "psnr_sd": 2.6726,
+            "coh_mean": 0.46123,
+            "coh_sd": 0.13436,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.8066,
+                "complex_coh": 0.29884
+              },
+              "123": {
+                "psnr_db": 14.4306,
+                "complex_coh": 0.6193
+              },
+              "2025": {
+                "psnr_db": 17.7778,
+                "complex_coh": 0.45439
+              },
+              "2026": {
+                "psnr_db": 17.9948,
+                "complex_coh": 0.32754
+              },
+              "3407": {
+                "psnr_db": 11.7174,
+                "complex_coh": 0.60607
+              }
+            }
+          },
+          "S1_FiLM2610": {
+            "psnr_mean": 22.7806,
+            "psnr_sd": 1.1279,
+            "coh_mean": 0.7299,
+            "coh_sd": 0.0275,
+            "seeds": {
+              "42": {
+                "psnr_db": 22.6542,
+                "complex_coh": 0.73677
+              },
+              "123": {
+                "psnr_db": 22.468,
+                "complex_coh": 0.68526
+              },
+              "2025": {
+                "psnr_db": 24.1008,
+                "complex_coh": 0.76954
+              },
+              "2026": {
+                "psnr_db": 23.7745,
+                "complex_coh": 0.73815
+              },
+              "3407": {
+                "psnr_db": 20.9053,
+                "complex_coh": 0.71979
+              }
+            }
+          },
+          "S2_IQJEPA2607": {
+            "psnr_mean": 24.3057,
+            "psnr_sd": 0.0054,
+            "coh_mean": 0.80486,
+            "coh_sd": 3e-05,
+            "seeds": {
+              "42": {
+                "psnr_db": 24.313,
+                "complex_coh": 0.8049
+              },
+              "123": {
+                "psnr_db": 24.3067,
+                "complex_coh": 0.80488
+              },
+              "2025": {
+                "psnr_db": 24.3082,
+                "complex_coh": 0.80486
+              },
+              "2026": {
+                "psnr_db": 24.2965,
+                "complex_coh": 0.8048
+              },
+              "3407": {
+                "psnr_db": 24.3042,
+                "complex_coh": 0.80486
+              }
+            }
+          },
+          "S3_RFInterp2609": {
+            "psnr_mean": 24.2539,
+            "psnr_sd": 0.0098,
+            "coh_mean": 0.80501,
+            "coh_sd": 0.00038,
+            "seeds": {
+              "42": {
+                "psnr_db": 24.2517,
+                "complex_coh": 0.8047
+              },
+              "123": {
+                "psnr_db": 24.2719,
+                "complex_coh": 0.8055
+              },
+              "2025": {
+                "psnr_db": 24.2556,
+                "complex_coh": 0.80534
+              },
+              "2026": {
+                "psnr_db": 24.2458,
+                "complex_coh": 0.80449
+              },
+              "3407": {
+                "psnr_db": 24.2447,
+                "complex_coh": 0.80502
+              }
+            }
+          },
+          "S5_BINN25": {
+            "psnr_mean": 23.5276,
+            "psnr_sd": 1.8674,
+            "coh_mean": 0.78815,
+            "coh_sd": 0.03023,
+            "seeds": {
+              "42": {
+                "psnr_db": 26.1793,
+                "complex_coh": 0.81919
+              },
+              "123": {
+                "psnr_db": 24.9249,
+                "complex_coh": 0.80539
+              },
+              "2025": {
+                "psnr_db": 21.0446,
+                "complex_coh": 0.73098
+              },
+              "2026": {
+                "psnr_db": 23.4728,
+                "complex_coh": 0.79346
+              },
+              "3407": {
+                "psnr_db": 22.0164,
+                "complex_coh": 0.79174
+              }
+            }
+          },
+          "S6_ModGaborINR2510": {
+            "psnr_mean": 20.6347,
+            "psnr_sd": 1.6306,
+            "coh_mean": 0.79737,
+            "coh_sd": 0.01503,
+            "seeds": {
+              "42": {
+                "psnr_db": 21.5991,
+                "complex_coh": 0.81588
+              },
+              "123": {
+                "psnr_db": 22.4678,
+                "complex_coh": 0.81387
+              },
+              "2025": {
+                "psnr_db": 18.0332,
+                "complex_coh": 0.78119
+              },
+              "2026": {
+                "psnr_db": 19.4838,
+                "complex_coh": 0.7818
+              },
+              "3407": {
+                "psnr_db": 21.5896,
+                "complex_coh": 0.79411
+              }
+            }
+          },
+          "S7_JointRFImgTCI25": {
+            "psnr_mean": 25.2902,
+            "psnr_sd": 0.1636,
+            "coh_mean": 0.8152,
+            "coh_sd": 0.00194,
+            "seeds": {
+              "42": {
+                "psnr_db": 25.3696,
+                "complex_coh": 0.81799
+              },
+              "123": {
+                "psnr_db": 25.3625,
+                "complex_coh": 0.81598
+              },
+              "2025": {
+                "psnr_db": 24.9797,
+                "complex_coh": 0.81281
+              },
+              "2026": {
+                "psnr_db": 25.288,
+                "complex_coh": 0.81604
+              },
+              "3407": {
+                "psnr_db": 25.451,
+                "complex_coh": 0.81319
+              }
+            }
+          },
+          "AOERL_L0": {
+            "psnr_mean": 18.6149,
+            "psnr_sd": 0.3328,
+            "coh_mean": 0.74667,
+            "coh_sd": 0.00961,
+            "seeds": {
+              "42": {
+                "psnr_db": 18.3042,
+                "complex_coh": 0.74257
+              },
+              "123": {
+                "psnr_db": 18.1994,
+                "complex_coh": 0.73883
+              },
+              "2025": {
+                "psnr_db": 19.0825,
+                "complex_coh": 0.75922
+              },
+              "2026": {
+                "psnr_db": 18.8714,
+                "complex_coh": 0.75698
+              },
+              "3407": {
+                "psnr_db": 18.6169,
+                "complex_coh": 0.73575
+              }
+            }
+          },
+          "AOERL_L1": {
+            "psnr_mean": 18.7141,
+            "psnr_sd": 0.7224,
+            "coh_mean": 0.73493,
+            "coh_sd": 0.01002,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.4004,
+                "complex_coh": 0.71929
+              },
+              "123": {
+                "psnr_db": 19.0531,
+                "complex_coh": 0.73573
+              },
+              "2025": {
+                "psnr_db": 18.6762,
+                "complex_coh": 0.73072
+              },
+              "2026": {
+                "psnr_db": 19.0962,
+                "complex_coh": 0.74983
+              },
+              "3407": {
+                "psnr_db": 17.3444,
+                "complex_coh": 0.73906
+              }
+            }
+          },
+          "AOERL_L2": {
+            "psnr_mean": 16.9617,
+            "psnr_sd": 0.6673,
+            "coh_mean": 0.75369,
+            "coh_sd": 0.00788,
+            "seeds": {
+              "42": {
+                "psnr_db": 16.608,
+                "complex_coh": 0.75015
+              },
+              "123": {
+                "psnr_db": 16.223,
+                "complex_coh": 0.75065
+              },
+              "2025": {
+                "psnr_db": 16.804,
+                "complex_coh": 0.7459
+              },
+              "2026": {
+                "psnr_db": 18.1988,
+                "complex_coh": 0.76876
+              },
+              "3407": {
+                "psnr_db": 16.9747,
+                "complex_coh": 0.75297
+              }
+            }
+          },
+          "AOERL_L3": {
+            "psnr_mean": 15.7976,
+            "psnr_sd": 1.479,
+            "coh_mean": 0.73761,
+            "coh_sd": 0.01929,
+            "seeds": {
+              "42": {
+                "psnr_db": 14.7145,
+                "complex_coh": 0.72621
+              },
+              "123": {
+                "psnr_db": 18.1011,
+                "complex_coh": 0.76338
+              },
+              "2025": {
+                "psnr_db": 15.3829,
+                "complex_coh": 0.73408
+              },
+              "2026": {
+                "psnr_db": 16.802,
+                "complex_coh": 0.7545
+              },
+              "3407": {
+                "psnr_db": 13.9875,
+                "complex_coh": 0.70988
+              }
+            }
+          }
+        }
+      },
+      "elapsed_sec": 177.2
+    },
+    {
+      "contributor": "waterloo-muscle",
+      "subject_group": "Acq_p43",
+      "path": "waterloo-muscle/data/Acq_p43_Bicep_left_biceps_longitudinal_curled_minimal.hdf5",
+      "size_mb": 420.31,
+      "ok": true,
+      "eval": {
+        "n_tx_src": 5,
+        "n_tx_tgt": 15,
+        "n_el": 128,
+        "loc_src": 0.12111,
+        "loc_tgt": 0.10709,
+        "models": {
+          "C1_DAS": {
+            "psnr_mean": 19.1544,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.6983,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.1544,
+                "complex_coh": 0.6983
+              }
+            }
+          },
+          "C2_DMAS": {
+            "psnr_mean": 9.973,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.47319,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 9.973,
+                "complex_coh": 0.47319
+              }
+            }
+          },
+          "B0a_PooledFixedRFUNet": {
+            "psnr_mean": 12.2146,
+            "psnr_sd": 3.2004,
+            "coh_mean": 0.08433,
+            "coh_sd": 0.01838,
+            "seeds": {
+              "42": {
+                "psnr_db": 14.0143,
+                "complex_coh": 0.07995
+              },
+              "123": {
+                "psnr_db": 11.0725,
+                "complex_coh": 0.12032
+              },
+              "2025": {
+                "psnr_db": 17.2704,
+                "complex_coh": 0.07052
+              },
+              "2026": {
+                "psnr_db": 10.9051,
+                "complex_coh": 0.07189
+              },
+              "3407": {
+                "psnr_db": 7.8108,
+                "complex_coh": 0.07895
+              }
+            }
+          },
+          "S1_FiLM2610": {
+            "psnr_mean": 17.695,
+            "psnr_sd": 0.39,
+            "coh_mean": 0.41196,
+            "coh_sd": 0.0291,
+            "seeds": {
+              "42": {
+                "psnr_db": 17.9761,
+                "complex_coh": 0.45967
+              },
+              "123": {
+                "psnr_db": 18.1722,
+                "complex_coh": 0.39741
+              },
+              "2025": {
+                "psnr_db": 17.1321,
+                "complex_coh": 0.39639
+              },
+              "2026": {
+                "psnr_db": 17.8401,
+                "complex_coh": 0.42911
+              },
+              "3407": {
+                "psnr_db": 17.3545,
+                "complex_coh": 0.3772
+              }
+            }
+          },
+          "S2_IQJEPA2607": {
+            "psnr_mean": 19.1562,
+            "psnr_sd": 0.0059,
+            "coh_mean": 0.69828,
+            "coh_sd": 4e-05,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.147,
+                "complex_coh": 0.69823
+              },
+              "123": {
+                "psnr_db": 19.1543,
+                "complex_coh": 0.69825
+              },
+              "2025": {
+                "psnr_db": 19.1585,
+                "complex_coh": 0.6983
+              },
+              "2026": {
+                "psnr_db": 19.1652,
+                "complex_coh": 0.69832
+              },
+              "3407": {
+                "psnr_db": 19.1557,
+                "complex_coh": 0.69831
+              }
+            }
+          },
+          "S3_RFInterp2609": {
+            "psnr_mean": 19.1578,
+            "psnr_sd": 0.0029,
+            "coh_mean": 0.69819,
+            "coh_sd": 7e-05,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.162,
+                "complex_coh": 0.69829
+              },
+              "123": {
+                "psnr_db": 19.1593,
+                "complex_coh": 0.69817
+              },
+              "2025": {
+                "psnr_db": 19.158,
+                "complex_coh": 0.69815
+              },
+              "2026": {
+                "psnr_db": 19.1533,
+                "complex_coh": 0.6981
+              },
+              "3407": {
+                "psnr_db": 19.1565,
+                "complex_coh": 0.69826
+              }
+            }
+          },
+          "S5_BINN25": {
+            "psnr_mean": 19.3498,
+            "psnr_sd": 0.1815,
+            "coh_mean": 0.67209,
+            "coh_sd": 0.00567,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.2637,
+                "complex_coh": 0.66839
+              },
+              "123": {
+                "psnr_db": 19.5698,
+                "complex_coh": 0.6812
+              },
+              "2025": {
+                "psnr_db": 19.4377,
+                "complex_coh": 0.67618
+              },
+              "2026": {
+                "psnr_db": 19.0431,
+                "complex_coh": 0.66627
+              },
+              "3407": {
+                "psnr_db": 19.4345,
+                "complex_coh": 0.6684
+              }
+            }
+          },
+          "S6_ModGaborINR2510": {
+            "psnr_mean": 19.2013,
+            "psnr_sd": 0.0308,
+            "coh_mean": 0.6959,
+            "coh_sd": 0.00062,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.2104,
+                "complex_coh": 0.69624
+              },
+              "123": {
+                "psnr_db": 19.1582,
+                "complex_coh": 0.69553
+              },
+              "2025": {
+                "psnr_db": 19.1833,
+                "complex_coh": 0.69684
+              },
+              "2026": {
+                "psnr_db": 19.2036,
+                "complex_coh": 0.69503
+              },
+              "3407": {
+                "psnr_db": 19.2511,
+                "complex_coh": 0.69586
+              }
+            }
+          },
+          "S7_JointRFImgTCI25": {
+            "psnr_mean": 19.0267,
+            "psnr_sd": 0.0296,
+            "coh_mean": 0.70357,
+            "coh_sd": 0.00091,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.0656,
+                "complex_coh": 0.70464
+              },
+              "123": {
+                "psnr_db": 19.0427,
+                "complex_coh": 0.70202
+              },
+              "2025": {
+                "psnr_db": 19.0385,
+                "complex_coh": 0.70399
+              },
+              "2026": {
+                "psnr_db": 19.0049,
+                "complex_coh": 0.70406
+              },
+              "3407": {
+                "psnr_db": 18.9819,
+                "complex_coh": 0.70314
+              }
+            }
+          },
+          "AOERL_L0": {
+            "psnr_mean": 19.507,
+            "psnr_sd": 0.096,
+            "coh_mean": 0.67092,
+            "coh_sd": 0.00501,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.4712,
+                "complex_coh": 0.66705
+              },
+              "123": {
+                "psnr_db": 19.6705,
+                "complex_coh": 0.67001
+              },
+              "2025": {
+                "psnr_db": 19.4165,
+                "complex_coh": 0.67452
+              },
+              "2026": {
+                "psnr_db": 19.4206,
+                "complex_coh": 0.67843
+              },
+              "3407": {
+                "psnr_db": 19.5561,
+                "complex_coh": 0.66457
+              }
+            }
+          },
+          "AOERL_L1": {
+            "psnr_mean": 19.2641,
+            "psnr_sd": 0.1635,
+            "coh_mean": 0.67706,
+            "coh_sd": 0.00556,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.4017,
+                "complex_coh": 0.67482
+              },
+              "123": {
+                "psnr_db": 19.4205,
+                "complex_coh": 0.67688
+              },
+              "2025": {
+                "psnr_db": 19.1792,
+                "complex_coh": 0.66795
+              },
+              "2026": {
+                "psnr_db": 19.3343,
+                "complex_coh": 0.68311
+              },
+              "3407": {
+                "psnr_db": 18.9847,
+                "complex_coh": 0.68253
+              }
+            }
+          },
+          "AOERL_L2": {
+            "psnr_mean": 19.5104,
+            "psnr_sd": 0.2129,
+            "coh_mean": 0.67376,
+            "coh_sd": 0.01122,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.3913,
+                "complex_coh": 0.67029
+              },
+              "123": {
+                "psnr_db": 19.1495,
+                "complex_coh": 0.6878
+              },
+              "2025": {
+                "psnr_db": 19.7111,
+                "complex_coh": 0.68617
+              },
+              "2026": {
+                "psnr_db": 19.6113,
+                "complex_coh": 0.66115
+              },
+              "3407": {
+                "psnr_db": 19.6886,
+                "complex_coh": 0.66337
+              }
+            }
+          },
+          "AOERL_L3": {
+            "psnr_mean": 19.8267,
+            "psnr_sd": 0.3176,
+            "coh_mean": 0.68545,
+            "coh_sd": 0.0039,
+            "seeds": {
+              "42": {
+                "psnr_db": 19.875,
+                "complex_coh": 0.69225
+              },
+              "123": {
+                "psnr_db": 20.415,
+                "complex_coh": 0.68633
+              },
+              "2025": {
+                "psnr_db": 19.5261,
+                "complex_coh": 0.68441
+              },
+              "2026": {
+                "psnr_db": 19.5909,
+                "complex_coh": 0.68038
+              },
+              "3407": {
+                "psnr_db": 19.7266,
+                "complex_coh": 0.6839
+              }
+            }
+          }
+        }
+      },
+      "elapsed_sec": 297.1
+    },
+    {
+      "contributor": "waterloo-muscle",
+      "subject_group": "Acq_p45",
+      "path": "waterloo-muscle/data/Acq_p45_Bicep_left_biceps_longitudinal_curled_minimal.hdf5",
+      "size_mb": 446.38,
+      "ok": true,
+      "eval": {
+        "n_tx_src": 5,
+        "n_tx_tgt": 15,
+        "n_el": 128,
+        "loc_src": 0.09907,
+        "loc_tgt": 0.04912,
+        "models": {
+          "C1_DAS": {
+            "psnr_mean": 24.1468,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.66225,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 24.1468,
+                "complex_coh": 0.66225
+              }
+            }
+          },
+          "C2_DMAS": {
+            "psnr_mean": 8.4792,
+            "psnr_sd": 0.0,
+            "coh_mean": 0.48823,
+            "coh_sd": 0.0,
+            "seeds": {
+              "42": {
+                "psnr_db": 8.4792,
+                "complex_coh": 0.48823
+              }
+            }
+          },
+          "B0a_PooledFixedRFUNet": {
+            "psnr_mean": 12.2993,
+            "psnr_sd": 2.2484,
+            "coh_mean": 0.10652,
+            "coh_sd": 0.04162,
+            "seeds": {
+              "42": {
+                "psnr_db": 12.935,
+                "complex_coh": 0.08082
+              },
+              "123": {
+                "psnr_db": 9.6861,
+                "complex_coh": 0.17994
+              },
+              "2025": {
+                "psnr_db": 14.9847,
+                "complex_coh": 0.11801
+              },
+              "2026": {
+                "psnr_db": 9.6451,
+                "complex_coh": 0.05788
+              },
+              "3407": {
+                "psnr_db": 14.2456,
+                "complex_coh": 0.09595
+              }
+            }
+          },
+          "S1_FiLM2610": {
+            "psnr_mean": 21.1297,
+            "psnr_sd": 0.4215,
+            "coh_mean": 0.50413,
+            "coh_sd": 0.04123,
+            "seeds": {
+              "42": {
+                "psnr_db": 21.6018,
+                "complex_coh": 0.43825
+              },
+              "123": {
+                "psnr_db": 20.7543,
+                "complex_coh": 0.54077
+              },
+              "2025": {
+                "psnr_db": 20.6568,
+                "complex_coh": 0.53558
+              },
+              "2026": {
+                "psnr_db": 21.657,
+                "complex_coh": 0.47282
+              },
+              "3407": {
+                "psnr_db": 20.9785,
+                "complex_coh": 0.53321
+              }
+            }
+          },
+          "S2_IQJEPA2607": {
+            "psnr_mean": 24.1506,
+            "psnr_sd": 0.0148,
+            "coh_mean": 0.66224,
+            "coh_sd": 1e-05,
+            "seeds": {
+              "42": {
+                "psnr_db": 24.1795,
+                "complex_coh": 0.66225
+              },
+              "123": {
+                "psnr_db": 24.1468,
+                "complex_coh": 0.66225
+              },
+              "2025": {
+                "psnr_db": 24.1447,
+                "complex_coh": 0.66224
+              },
+              "2026": {
+                "psnr_db": 24.1375,
+                "complex_coh": 0.66222
+              },
+              "3407": {
+                "psnr_db": 24.1447,
+                "complex_coh": 0.66224
+              }
+            }
+          },
+          "S3_RFInterp2609": {
+            "psnr_mean": 24.13,
+            "psnr_sd": 0.0439,
+            "coh_mean": 0.66191,
+            "coh_sd": 0.00037,
+            "seeds": {
+              "42": {
+                "psnr_db": 24.128,
+                "complex_coh": 0.66228
+              },
+              "123": {
+                "psnr_db": 24.1877,
+                "complex_coh": 0.66227
+              },
+              "2025": {
+                "psnr_db": 24.1329,
+                "complex_coh": 0.66131
+              },
+              "2026": {
+                "psnr_db": 24.0528,
+                "complex_coh": 0.66171
+              },
+              "3407": {
+                "psnr_db": 24.1486,
+                "complex_coh": 0.66198
+              }
+            }
+          },
+          "S5_BINN25": {
+            "psnr_mean": 22.644,
+            "psnr_sd": 0.3908,
+            "coh_mean": 0.56552,
+            "coh_sd": 0.01076,
+            "seeds": {
+              "42": {
+                "psnr_db": 22.4707,
+                "complex_coh": 0.57601
+              },
+              "123": {
+                "psnr_db": 22.6789,
+                "complex_coh": 0.57052
+              },
+              "2025": {
+                "psnr_db": 22.4466,
+                "complex_coh": 0.5654
+              },
+              "2026": {
+                "psnr_db": 23.3762,
+                "complex_coh": 0.57058
+              },
+              "3407": {
+                "psnr_db": 22.2474,
+                "complex_coh": 0.54508
+              }
+            }
+          },
+          "S6_ModGaborINR2510": {
+            "psnr_mean": 20.9674,
+            "psnr_sd": 1.0057,
+            "coh_mean": 0.65207,
+            "coh_sd": 0.00488,
+            "seeds": {
+              "42": {
+                "psnr_db": 21.2176,
+                "complex_coh": 0.65832
+              },
+              "123": {
+                "psnr_db": 22.1379,
+                "complex_coh": 0.65334
+              },
+              "2025": {
+                "psnr_db": 19.3582,
+                "complex_coh": 0.64376
+              },
+              "2026": {
+                "psnr_db": 20.3485,
+                "complex_coh": 0.65031
+              },
+              "3407": {
+                "psnr_db": 21.7751,
+                "complex_coh": 0.65462
+              }
+            }
+          },
+          "S7_JointRFImgTCI25": {
+            "psnr_mean": 24.5884,
+            "psnr_sd": 0.0427,
+            "coh_mean": 0.65848,
+            "coh_sd": 0.00155,
+            "seeds": {
+              "42": {
+                "psnr_db": 24.6222,
+                "complex_coh": 0.65859
+              },
+              "123": {
+                "psnr_db": 24.543,
+                "complex_coh": 0.65628
+              },
+              "2025": {
+                "psnr_db": 24.5837,
+                "complex_coh": 0.65972
+              },
+              "2026": {
+                "psnr_db": 24.6504,
+                "complex_coh": 0.66054
+              },
+              "3407": {
+                "psnr_db": 24.5429,
+                "complex_coh": 0.65728
+              }
+            }
+          },
+          "AOERL_L0": {
+            "psnr_mean": 23.622,
+            "psnr_sd": 0.0726,
+            "coh_mean": 0.63245,
+            "coh_sd": 0.01322,
+            "seeds": {
+              "42": {
+                "psnr_db": 23.5606,
+                "complex_coh": 0.63082
+              },
+              "123": {
+                "psnr_db": 23.5318,
+                "complex_coh": 0.62154
+              },
+              "2025": {
+                "psnr_db": 23.7369,
+                "complex_coh": 0.6411
+              },
+              "2026": {
+                "psnr_db": 23.6236,
+                "complex_coh": 0.65268
+              },
+              "3407": {
+                "psnr_db": 23.657,
+                "complex_coh": 0.61608
+              }
+            }
+          },
+          "AOERL_L1": {
+            "psnr_mean": 22.4921,
+            "psnr_sd": 0.833,
+            "coh_mean": 0.61481,
+            "coh_sd": 0.01266,
+            "seeds": {
+              "42": {
+                "psnr_db": 23.0694,
+                "complex_coh": 0.60107
+              },
+              "123": {
+                "psnr_db": 23.0419,
+                "complex_coh": 0.60228
+              },
+              "2025": {
+                "psnr_db": 22.022,
+                "complex_coh": 0.62093
+              },
+              "2026": {
+                "psnr_db": 23.2583,
+                "complex_coh": 0.63524
+              },
+              "3407": {
+                "psnr_db": 21.0687,
+                "complex_coh": 0.6145
+              }
+            }
+          },
+          "AOERL_L2": {
+            "psnr_mean": 21.4507,
+            "psnr_sd": 0.8738,
+            "coh_mean": 0.62533,
+            "coh_sd": 0.00988,
+            "seeds": {
+              "42": {
+                "psnr_db": 20.119,
+                "complex_coh": 0.62095
+              },
+              "123": {
+                "psnr_db": 21.0036,
+                "complex_coh": 0.63034
+              },
+              "2025": {
+                "psnr_db": 22.6415,
+                "complex_coh": 0.64226
+              },
+              "2026": {
+                "psnr_db": 22.1008,
+                "complex_coh": 0.6176
+              },
+              "3407": {
+                "psnr_db": 21.3885,
+                "complex_coh": 0.61548
+              }
+            }
+          },
+          "AOERL_L3": {
+            "psnr_mean": 21.5433,
+            "psnr_sd": 0.4944,
+            "coh_mean": 0.63461,
+            "coh_sd": 0.00394,
+            "seeds": {
+              "42": {
+                "psnr_db": 20.8923,
+                "complex_coh": 0.64049
+              },
+              "123": {
+                "psnr_db": 22.3556,
+                "complex_coh": 0.63656
+              },
+              "2025": {
+                "psnr_db": 21.78,
+                "complex_coh": 0.63216
+              },
+              "2026": {
+                "psnr_db": 21.3845,
+                "complex_coh": 0.62886
+              },
+              "3407": {
+                "psnr_db": 21.3039,
+                "complex_coh": 0.63498
+              }
+            }
+          }
+        }
+      },
+      "elapsed_sec": 411.1
+    }
+  ]
+}

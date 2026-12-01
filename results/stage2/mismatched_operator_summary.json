@@ -1,0 +1,419 @@
+{
+  "elapsed_sec": 80.8,
+  "rows": [
+    {
+      "condition": "matched_linear",
+      "model": "C1_DAS",
+      "psnr_mean": 16.9854,
+      "psnr_sd": 0.4242,
+      "coh_mean": 0.60554,
+      "delta_vs_matched_db": 0.0,
+      "wilcoxon_p_vs_matched": 1.0
+    },
+    {
+      "condition": "matched_linear",
+      "model": "B0a_PooledFixedRFUNet",
+      "psnr_mean": 9.908,
+      "psnr_sd": 1.0163,
+      "coh_mean": 0.03432,
+      "delta_vs_matched_db": 0.0,
+      "wilcoxon_p_vs_matched": 1.0
+    },
+    {
+      "condition": "matched_linear",
+      "model": "S1_FiLM2610",
+      "psnr_mean": 21.1726,
+      "psnr_sd": 0.6764,
+      "coh_mean": 0.83611,
+      "delta_vs_matched_db": 0.0,
+      "wilcoxon_p_vs_matched": 1.0
+    },
+    {
+      "condition": "matched_linear",
+      "model": "S2_IQJEPA2607",
+      "psnr_mean": 16.9503,
+      "psnr_sd": 0.5716,
+      "coh_mean": 0.60401,
+      "delta_vs_matched_db": 0.0,
+      "wilcoxon_p_vs_matched": 1.0
+    },
+    {
+      "condition": "matched_linear",
+      "model": "S5_BINN25",
+      "psnr_mean": 19.4722,
+      "psnr_sd": 0.8129,
+      "coh_mean": 0.70737,
+      "delta_vs_matched_db": 0.0,
+      "wilcoxon_p_vs_matched": 1.0
+    },
+    {
+      "condition": "matched_linear",
+      "model": "AOERL_L0",
+      "psnr_mean": 18.6451,
+      "psnr_sd": 0.5746,
+      "coh_mean": 0.71054,
+      "delta_vs_matched_db": 0.0,
+      "wilcoxon_p_vs_matched": 1.0
+    },
+    {
+      "condition": "matched_linear",
+      "model": "AOERL_L1",
+      "psnr_mean": 18.7526,
+      "psnr_sd": 0.6185,
+      "coh_mean": 0.71139,
+      "delta_vs_matched_db": 0.0,
+      "wilcoxon_p_vs_matched": 1.0
+    },
+    {
+      "condition": "matched_linear",
+      "model": "AOERL_L2",
+      "psnr_mean": 18.8339,
+      "psnr_sd": 0.603,
+      "coh_mean": 0.70937,
+      "delta_vs_matched_db": 0.0,
+      "wilcoxon_p_vs_matched": 1.0
+    },
+    {
+      "condition": "matched_linear",
+      "model": "AOERL_L3",
+      "psnr_mean": 18.8555,
+      "psnr_sd": 0.6465,
+      "coh_mean": 0.70713,
+      "delta_vs_matched_db": 0.0,
+      "wilcoxon_p_vs_matched": 1.0
+    },
+    {
+      "condition": "joint_perm_matched",
+      "model": "C1_DAS",
+      "psnr_mean": 16.9854,
+      "psnr_sd": 0.4242,
+      "coh_mean": 0.60554,
+      "delta_vs_matched_db": -0.0,
+      "wilcoxon_p_vs_matched": 0.328065
+    },
+    {
+      "condition": "joint_perm_matched",
+      "model": "B0a_PooledFixedRFUNet",
+      "psnr_mean": 9.9152,
+      "psnr_sd": 0.9971,
+      "coh_mean": 0.03436,
+      "delta_vs_matched_db": 0.0073,
+      "wilcoxon_p_vs_matched": 0.575138
+    },
+    {
+      "condition": "joint_perm_matched",
+      "model": "S1_FiLM2610",
+      "psnr_mean": 20.6764,
+      "psnr_sd": 0.6191,
+      "coh_mean": 0.72936,
+      "delta_vs_matched_db": -0.4962,
+      "wilcoxon_p_vs_matched": 0.0
+    },
+    {
+      "condition": "joint_perm_matched",
+      "model": "S2_IQJEPA2607",
+      "psnr_mean": 16.8164,
+      "psnr_sd": 1.1621,
+      "coh_mean": 0.59886,
+      "delta_vs_matched_db": -0.1339,
+      "wilcoxon_p_vs_matched": 0.328674
+    },
+    {
+      "condition": "joint_perm_matched",
+      "model": "S5_BINN25",
+      "psnr_mean": 19.4722,
+      "psnr_sd": 0.8129,
+      "coh_mean": 0.70737,
+      "delta_vs_matched_db": 0.0,
+      "wilcoxon_p_vs_matched": 0.622465
+    },
+    {
+      "condition": "joint_perm_matched",
+      "model": "AOERL_L0",
+      "psnr_mean": 18.6451,
+      "psnr_sd": 0.5746,
+      "coh_mean": 0.71054,
+      "delta_vs_matched_db": 0.0,
+      "wilcoxon_p_vs_matched": 0.885991
+    },
+    {
+      "condition": "joint_perm_matched",
+      "model": "AOERL_L1",
+      "psnr_mean": 18.7526,
+      "psnr_sd": 0.6185,
+      "coh_mean": 0.71139,
+      "delta_vs_matched_db": -0.0,
+      "wilcoxon_p_vs_matched": 0.897303
+    },
+    {
+      "condition": "joint_perm_matched",
+      "model": "AOERL_L2",
+      "psnr_mean": 18.8339,
+      "psnr_sd": 0.603,
+      "coh_mean": 0.70937,
+      "delta_vs_matched_db": -0.0,
+      "wilcoxon_p_vs_matched": 0.034827
+    },
+    {
+      "condition": "joint_perm_matched",
+      "model": "AOERL_L3",
+      "psnr_mean": 18.8555,
+      "psnr_sd": 0.6465,
+      "coh_mean": 0.70713,
+      "delta_vs_matched_db": -0.0,
+      "wilcoxon_p_vs_matched": 0.039987
+    },
+    {
+      "condition": "mismatched_perm_only",
+      "model": "C1_DAS",
+      "psnr_mean": 11.6565,
+      "psnr_sd": 0.9494,
+      "coh_mean": 0.05543,
+      "delta_vs_matched_db": -5.3289,
+      "wilcoxon_p_vs_matched": 0.0
+    },
+    {
+      "condition": "mismatched_perm_only",
+      "model": "B0a_PooledFixedRFUNet",
+      "psnr_mean": 9.9152,
+      "psnr_sd": 0.9971,
+      "coh_mean": 0.03436,
+      "delta_vs_matched_db": 0.0073,
+      "wilcoxon_p_vs_matched": 0.575138
+    },
+    {
+      "condition": "mismatched_perm_only",
+      "model": "S1_FiLM2610",
+      "psnr_mean": 14.3502,
+      "psnr_sd": 1.2516,
+      "coh_mean": 0.07916,
+      "delta_vs_matched_db": -6.8224,
+      "wilcoxon_p_vs_matched": 0.0
+    },
+    {
+      "condition": "mismatched_perm_only",
+      "model": "S2_IQJEPA2607",
+      "psnr_mean": 11.5476,
+      "psnr_sd": 1.1205,
+      "coh_mean": 0.05483,
+      "delta_vs_matched_db": -5.4028,
+      "wilcoxon_p_vs_matched": 0.0
+    },
+    {
+      "condition": "mismatched_perm_only",
+      "model": "S5_BINN25",
+      "psnr_mean": 13.5128,
+      "psnr_sd": 1.6253,
+      "coh_mean": 0.07601,
+      "delta_vs_matched_db": -5.9594,
+      "wilcoxon_p_vs_matched": 0.0
+    },
+    {
+      "condition": "mismatched_perm_only",
+      "model": "AOERL_L0",
+      "psnr_mean": 11.9583,
+      "psnr_sd": 1.0257,
+      "coh_mean": 0.05725,
+      "delta_vs_matched_db": -6.6868,
+      "wilcoxon_p_vs_matched": 0.0
+    },
+    {
+      "condition": "mismatched_perm_only",
+      "model": "AOERL_L1",
+      "psnr_mean": 12.3982,
+      "psnr_sd": 1.0376,
+      "coh_mean": 0.05847,
+      "delta_vs_matched_db": -6.3544,
+      "wilcoxon_p_vs_matched": 0.0
+    },
+    {
+      "condition": "mismatched_perm_only",
+      "model": "AOERL_L2",
+      "psnr_mean": 12.5682,
+      "psnr_sd": 1.0439,
+      "coh_mean": 0.05984,
+      "delta_vs_matched_db": -6.2657,
+      "wilcoxon_p_vs_matched": 0.0
+    },
+    {
+      "condition": "mismatched_perm_only",
+      "model": "AOERL_L3",
+      "psnr_mean": 12.5711,
+      "psnr_sd": 1.0571,
+      "coh_mean": 0.06244,
+      "delta_vs_matched_db": -6.2843,
+      "wilcoxon_p_vs_matched": 0.0
+    },
+    {
+      "condition": "mismatched_probe_curved",
+      "model": "C1_DAS",
+      "psnr_mean": 9.71,
+      "psnr_sd": 0.9721,
+      "coh_mean": 0.01433,
+      "delta_vs_matched_db": -7.2754,
+      "wilcoxon_p_vs_matched": 0.0
+    },
+    {
+      "condition": "mismatched_probe_curved",
+      "model": "B0a_PooledFixedRFUNet",
+      "psnr_mean": 9.908,
+      "psnr_sd": 1.0163,
+      "coh_mean": 0.03432,
+      "delta_vs_matched_db": 0.0,
+      "wilcoxon_p_vs_matched": NaN
+    },
+    {
+      "condition": "mismatched_probe_curved",
+      "model": "S1_FiLM2610",
+      "psnr_mean": 8.6472,
+      "psnr_sd": 0.7569,
+      "coh_mean": 0.02755,
+      "delta_vs_matched_db": -12.5254,
+      "wilcoxon_p_vs_matched": 0.0
+    },
+    {
+      "condition": "mismatched_probe_curved",
+      "model": "S2_IQJEPA2607",
+      "psnr_mean": 9.7049,
+      "psnr_sd": 0.977,
+      "coh_mean": 0.0143,
+      "delta_vs_matched_db": -7.2454,
+      "wilcoxon_p_vs_matched": 0.0
+    },
+    {
+      "condition": "mismatched_probe_curved",
+      "model": "S5_BINN25",
+      "psnr_mean": 9.3537,
+      "psnr_sd": 1.0877,
+      "coh_mean": 0.01789,
+      "delta_vs_matched_db": -10.1185,
+      "wilcoxon_p_vs_matched": 0.0
+    },
+    {
+      "condition": "mismatched_probe_curved",
+      "model": "AOERL_L0",
+      "psnr_mean": 10.5396,
+      "psnr_sd": 1.1268,
+      "coh_mean": 0.01334,
+      "delta_vs_matched_db": -8.1054,
+      "wilcoxon_p_vs_matched": 0.0
+    },
+    {
+      "condition": "mismatched_probe_curved",
+      "model": "AOERL_L1",
+      "psnr_mean": 10.8905,
+      "psnr_sd": 1.0933,
+      "coh_mean": 0.01353,
+      "delta_vs_matched_db": -7.8621,
+      "wilcoxon_p_vs_matched": 0.0
+    },
+    {
+      "condition": "mismatched_probe_curved",
+      "model": "AOERL_L2",
+      "psnr_mean": 10.511,
+      "psnr_sd": 1.1531,
+      "coh_mean": 0.01348,
+      "delta_vs_matched_db": -8.3229,
+      "wilcoxon_p_vs_matched": 0.0
+    },
+    {
+      "condition": "mismatched_probe_curved",
+      "model": "AOERL_L3",
+      "psnr_mean": 10.4889,
+      "psnr_sd": 1.2062,
+      "coh_mean": 0.01375,
+      "delta_vs_matched_db": -8.3666,
+      "wilcoxon_p_vs_matched": 0.0
+    },
+    {
+      "condition": "mismatched_probe_phased",
+      "model": "C1_DAS",
+      "psnr_mean": 7.2763,
+      "psnr_sd": 0.4644,
+      "coh_mean": 0.00941,
+      "delta_vs_matched_db": -9.7091,
+      "wilcoxon_p_vs_matched": 0.0
+    },
+    {
+      "condition": "mismatched_probe_phased",
+      "model": "B0a_PooledFixedRFUNet",
+      "psnr_mean": 9.908,
+      "psnr_sd": 1.0163,
+      "coh_mean": 0.03432,
+      "delta_vs_matched_db": 0.0,
+      "wilcoxon_p_vs_matched": NaN
+    },
+    {
+      "condition": "mismatched_probe_phased",
+      "model": "S1_FiLM2610",
+      "psnr_mean": 7.0696,
+      "psnr_sd": 0.6212,
+      "coh_mean": 0.01203,
+      "delta_vs_matched_db": -14.103,
+      "wilcoxon_p_vs_matched": 0.0
+    },
+    {
+      "condition": "mismatched_probe_phased",
+      "model": "S2_IQJEPA2607",
+      "psnr_mean": 7.2781,
+      "psnr_sd": 0.4654,
+      "coh_mean": 0.00946,
+      "delta_vs_matched_db": -9.6722,
+      "wilcoxon_p_vs_matched": 0.0
+    },
+    {
+      "condition": "mismatched_probe_phased",
+      "model": "S5_BINN25",
+      "psnr_mean": 7.2022,
+      "psnr_sd": 0.7024,
+      "coh_mean": 0.01291,
+      "delta_vs_matched_db": -12.27,
+      "wilcoxon_p_vs_matched": 0.0
+    },
+    {
+      "condition": "mismatched_probe_phased",
+      "model": "AOERL_L0",
+      "psnr_mean": 8.0324,
+      "psnr_sd": 0.7105,
+      "coh_mean": 0.0082,
+      "delta_vs_matched_db": -10.6127,
+      "wilcoxon_p_vs_matched": 0.0
+    },
+    {
+      "condition": "mismatched_probe_phased",
+      "model": "AOERL_L1",
+      "psnr_mean": 8.6784,
+      "psnr_sd": 0.7022,
+      "coh_mean": 0.00795,
+      "delta_vs_matched_db": -10.0743,
+      "wilcoxon_p_vs_matched": 0.0
+    },
+    {
+      "condition": "mismatched_probe_phased",
+      "model": "AOERL_L2",
+      "psnr_mean": 8.4534,
+      "psnr_sd": 0.7195,
+      "coh_mean": 0.00853,
+      "delta_vs_matched_db": -10.3805,
+      "wilcoxon_p_vs_matched": 0.0
+    },
+    {
+      "condition": "mismatched_probe_phased",
+      "model": "AOERL_L3",
+      "psnr_mean": 8.5254,
+      "psnr_sd": 0.7766,
+      "coh_mean": 0.00859,
+      "delta_vs_matched_db": -10.3301,
+      "wilcoxon_p_vs_matched": 0.0
+    }
+  ],
+  "xrender_target_control": [
+    {
+      "task": "xrender_lin2curv_matched_vs_wrong_target_theta",
+      "matched_bf_psnr_mean": 15.858,
+      "mismatched_bf_psnr_mean": 12.844,
+      "delta_db": 3.014,
+      "wilcoxon_p": 0.0
+    }
+  ]
+}
